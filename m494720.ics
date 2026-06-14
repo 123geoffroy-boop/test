@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220125T083000Z
+DTEND:20220125T100000Z
+UID:CELCAT -  Département Génie Civil (496996-21)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220125T100000Z
+DTEND:20220125T113000Z
+UID:CELCAT -  Département Génie Civil (496999-21)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220126T123000Z
+DTEND:20220126T140000Z
+UID:CELCAT -  Département Génie Civil (496997-21)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220126T140000Z
+DTEND:20220126T153000Z
+UID:CELCAT -  Département Génie Civil (497000-21)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220128T070000Z
+DTEND:20220128T083000Z
+UID:CELCAT -  Département Génie Civil (497001-21)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220211T070000Z
+DTEND:20220211T083000Z
+UID:CELCAT -  Département Génie Civil (497001-23)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220128T083000Z
+DTEND:20220128T100000Z
+UID:CELCAT -  Département Génie Civil (496998-21)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220211T083000Z
+DTEND:20220211T100000Z
+UID:CELCAT -  Département Génie Civil (496998-23)
+SUMMARY:CM - GC-S2_BC3_R2.8_MecaStruct2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-CM\nPersonnel : BALAYSSAC
+ Jean-Paul\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

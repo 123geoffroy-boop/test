@@ -1,0 +1,1341 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241028T063000Z
+DTEND:20241028T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657878-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241111T063000Z
+DTEND:20241111T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657893-11)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241223T063000Z
+DTEND:20241223T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241230T063000Z
+DTEND:20241230T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250224T063000Z
+DTEND:20250224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657894-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250414T053000Z
+DTEND:20250414T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657907-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250421T053000Z
+DTEND:20250421T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657908-34)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250609T053000Z
+DTEND:20250609T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657913-41)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240902T060000Z
+DTEND:20240902T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671628-1)
+SUMMARY:CM - Reunion de rentree S3\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Reunion de rentree S3\nPersonnel : BERNADY Gaelle\,
+ COUSTURIAN Claude\, DELAUZUN Damien\, GILLIARD Hugues\, GUIOCHET
+ Jeremie\, ROUX Gilles\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T060000Z
+DTEND:20240909T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671837-2)
+SUMMARY:CM - Réseaux/Cybersécurité\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : LATU
+ Philippe\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T060000Z
+DTEND:20240916T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671837-3)
+SUMMARY:CM - Réseaux/Cybersécurité\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : LATU
+ Philippe\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T060000Z
+DTEND:20240923T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671837-4)
+SUMMARY:CM - Electronique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Electronique\nPersonnel : GILLIARD Hugues\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240902T080000Z
+DTEND:20240902T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671138-1)
+SUMMARY:CM - Informatique Embarquée S3\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : NOHE
+ Regis\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T080000Z
+DTEND:20240909T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671138-2)
+SUMMARY:CM - Energie\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T080000Z
+DTEND:20240916T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671138-3)
+SUMMARY:CM - Energie\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Energie\nPersonnel : COUSTURIAN Claude\, LAVADO
+ VILLA Luiz-Fernando\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi
+ BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T080000Z
+DTEND:20240923T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671138-4)
+SUMMARY:CM - Energie\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240902T113000Z
+DTEND:20240902T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671670-1)
+SUMMARY:TD - Anglais\, S3_ESE2
+LOCATION:A06
+DESCRIPTION:Matière : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S3_ESE2\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T113000Z
+DTEND:20240909T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671784-2)
+SUMMARY:TD - Informatique Embarquée S3\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : NOHE
+ Regis\nGroupe : S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T113000Z
+DTEND:20240916T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671784-3)
+SUMMARY:TD - Informatique Embarquée S3\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : NOHE
+ Regis\nGroupe : S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T113000Z
+DTEND:20240923T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671795-4)
+SUMMARY:TP - Informatique Embarquée S3\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : GILLIARD
+ Hugues\, NOHE Regis\nGroupe : S3_ESE2\nSalle : TP Systèmes Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T133000Z
+DTEND:20240909T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671910-2)
+SUMMARY:TD - Electronique\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\nGroupe : S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T133000Z
+DTEND:20240916T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671910-3)
+SUMMARY:TD - Electronique\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\nGroupe : S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T133000Z
+DTEND:20240923T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671910-4)
+SUMMARY:TD - Electronique\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\nGroupe : S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240930T133000Z
+DTEND:20240930T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671910-5)
+SUMMARY:TD - Electronique\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\nGroupe : S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241029T063000Z
+DTEND:20241029T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657879-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241224T063000Z
+DTEND:20241224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241231T063000Z
+DTEND:20241231T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250225T063000Z
+DTEND:20250225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657895-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250415T053000Z
+DTEND:20250415T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250422T053000Z
+DTEND:20250422T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240827T060000Z
+DTEND:20240827T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671135-0)
+SUMMARY:TD - Remise à Niveau Electronique S3\, S3
+LOCATION:
+DESCRIPTION:Matière : Remise à Niveau Electronique S3\nPersonnel : DURAO
+ GONCALVES DOS SANTOS Christophe\nGroupe : S3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240903T060000Z
+DTEND:20240903T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671637-1)
+SUMMARY:CM - Initiation Python\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Initiation Python\nPersonnel : MEDJIAH Samir\nGroupe
+ : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T060000Z
+DTEND:20240910T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671637-2)
+SUMMARY:CM - Outils Math. et Log.\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Outils Math. et Log.\nPersonnel : BERNADY
+ Gaelle\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T060000Z
+DTEND:20240917T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671637-3)
+SUMMARY:CM - Outils Math. et Log.\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Outils Math. et Log.\nPersonnel : BERNADY
+ Gaelle\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240924T060000Z
+DTEND:20240924T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671783-4)
+SUMMARY:TD - Informatique Embarquée S3\, S3_ESE2
+LOCATION:A07
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : DELAUZUN
+ Damien\nGroupe : S3_ESE2\nSalle : A07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240903T080000Z
+DTEND:20240903T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671735-1)
+SUMMARY:TD - Informatique Embarquée S3\, S3_ESE2
+LOCATION:B06
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_ESE2\nSalle : B06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T080000Z
+DTEND:20240910T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671867-2)
+SUMMARY:CM - Propagation\, S3_ESE
+LOCATION:A05
+DESCRIPTION:Matière : Propagation\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_ESE\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T080000Z
+DTEND:20240917T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671866-3)
+SUMMARY:TD - Réseaux/Cybersécurité\, S3_ESE2
+LOCATION:Info 3 (F02)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : DELAUZUN
+ Damien\nGroupe : S3_ESE2\nSalle : Info 3 (F02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240924T080000Z
+DTEND:20240924T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671866-4)
+SUMMARY:TD - Réseaux/Cybersécurité\, S3_ESE2
+LOCATION:Info 2 (E02)\, TP Robotique (C04)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : COMBETTES
+ Stephanie\, DELAUZUN Damien\nGroupe : S3_ESE2\nSalle : Info 2 (E02)\, TP
+ Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240827T113000Z
+DTEND:20240827T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671132-0)
+SUMMARY:TD - Remise à Niveau IE S3\, S3
+LOCATION:TP Informatique Embarquée (E03)
+DESCRIPTION:Matière : Remise à Niveau IE S3\nPersonnel : NOHE
+ Regis\nGroupe : S3\nSalle : TP Informatique Embarquée (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240903T113000Z
+DTEND:20240903T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671654-1)
+SUMMARY:TD - Initiation Python\, S3_ESE2
+LOCATION:Info 1 (E01)
+DESCRIPTION:Matière : Initiation Python\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_ESE2\nSalle : Info 1 (E01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T113000Z
+DTEND:20240910T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671907-2)
+SUMMARY:TD - Propagation\, S3_ESE2
+LOCATION:Info 2 (E02)
+DESCRIPTION:Matière : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_ESE2\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T113000Z
+DTEND:20240917T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671993-3)
+SUMMARY:TP - Propagation\, S3_ESE2
+LOCATION:TP Hyperfréquences (D01)
+DESCRIPTION:Matière : Propagation\nPersonnel : BARY Laurent\, COUSTURIAN
+ Claude\nGroupe : S3_ESE2\nSalle : TP Hyperfréquences (D01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240924T113000Z
+DTEND:20240924T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671993-4)
+SUMMARY:TP - Propagation\, S3_ESE2
+LOCATION:TP Hyperfréquences (D01)
+DESCRIPTION:Matière : Propagation\nPersonnel : BARY Laurent\, MOUTIER
+ Frederic\nGroupe : S3_ESE2\nSalle : TP Hyperfréquences (D01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T133000Z
+DTEND:20240910T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679564-2)
+SUMMARY:TP - Electronique\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\, ROUX Sylvie\nGroupe : S3_ESE2\nSalle : TP Systèmes
+ Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T133000Z
+DTEND:20240917T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679564-3)
+SUMMARY:TP - Electronique\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\, ROUX Sylvie\nGroupe : S3_ESE2\nSalle : TP Systèmes
+ Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240924T133000Z
+DTEND:20240924T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679564-4)
+SUMMARY:TP - Electronique\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Electronique\nPersonnel : BOURENNANE Abdelhakim\,
+ DURAO GONCALVES DOS SANTOS Christophe\nGroupe : S3_ESE2\nSalle : TP
+ Systèmes Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241001T133000Z
+DTEND:20241001T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679564-5)
+SUMMARY:TP - Electronique\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Electronique\nPersonnel : ARDOUIN Manuel\, DURAO
+ GONCALVES DOS SANTOS Christophe\nGroupe : S3_ESE2\nSalle : TP Systèmes
+ Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241030T063000Z
+DTEND:20241030T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657880-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T063000Z
+DTEND:20241225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657891-17)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250101T063000Z
+DTEND:20250101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657892-18)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250226T063000Z
+DTEND:20250226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657896-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250416T053000Z
+DTEND:20250416T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250423T053000Z
+DTEND:20250423T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240828T060000Z
+DTEND:20240828T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671136-0)
+SUMMARY:TD - Remise à Niveau Electronique S3\, S3
+LOCATION:
+DESCRIPTION:Matière : Remise à Niveau Electronique S3\nPersonnel : DURAO
+ GONCALVES DOS SANTOS Christophe\nGroupe : S3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240904T060000Z
+DTEND:20240904T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671644-1)
+SUMMARY:CM - Electronique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T060000Z
+DTEND:20241009T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671694-6)
+SUMMARY:TD - Culture et Com.\, S3_ESE1\, S3_ESE2
+LOCATION:A06
+DESCRIPTION:Matière : Culture et Com.\nPersonnel : BACHIR Leila\nGroupe :
+ S3_ESE1\, S3_ESE2\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240918T060000Z
+DTEND:20240918T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671998-3)
+SUMMARY:TD - Outils Math. et Log.\, S3_ESE2
+LOCATION:A07
+DESCRIPTION:Matière : Outils Math. et Log.\nPersonnel : BERNADY
+ Gaelle\nGroupe : S3_ESE2\nSalle : A07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T060000Z
+DTEND:20240925T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671998-4)
+SUMMARY:TD - Outils Math. et Log.\, S3_ESE2
+LOCATION:A07
+DESCRIPTION:Matière : Outils Math. et Log.\nPersonnel : BERNADY
+ Gaelle\nGroupe : S3_ESE2\nSalle : A07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241002T060000Z
+DTEND:20241002T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672104-5)
+SUMMARY:TP - Outils Math. et Log.\, S3_ESE2
+LOCATION:Info 3 (F02)
+DESCRIPTION:Matière : Outils Math. et Log.\nPersonnel : BERNADY Gaelle\,
+ ROUX Sylvie\nGroupe : S3_ESE2\nSalle : Info 3 (F02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T060000Z
+DTEND:20241009T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672104-6)
+SUMMARY:TP - Outils Math. et Log.\, S3_ESE2
+LOCATION:Info 3 (F02)
+DESCRIPTION:Matière : Outils Math. et Log.\nPersonnel : BERNADY Gaelle\,
+ ROUX Sylvie\nGroupe : S3_ESE2\nSalle : Info 3 (F02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240904T080000Z
+DTEND:20240904T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671815-1)
+SUMMARY:TD - Electronique\, S3_ESE2
+LOCATION:A07
+DESCRIPTION:Matière : Electronique\nPersonnel : DURAO GONCALVES DOS SANTOS
+ Christophe\nGroupe : S3_ESE2\nSalle : A07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240911T080000Z
+DTEND:20240911T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671699-2)
+SUMMARY:TD - Culture et Com.\, S3_ESE2
+LOCATION:A06
+DESCRIPTION:Matière : Culture et Com.\nPersonnel : BOURDIN Sylvie\nGroupe
+ : S3_ESE2\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240918T080000Z
+DTEND:20240918T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671699-3)
+SUMMARY:TD - Culture et Com.\, S3_ESE2
+LOCATION:A06
+DESCRIPTION:Matière : Culture et Com.\nPersonnel : BOURDIN Sylvie\nGroupe
+ : S3_ESE2\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T080000Z
+DTEND:20240925T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671699-4)
+SUMMARY:TD - Culture et Com.\, S3_ESE2
+LOCATION:A06
+DESCRIPTION:Matière : Culture et Com.\nPersonnel : BOURDIN Sylvie\nGroupe
+ : S3_ESE2\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241002T080000Z
+DTEND:20241002T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671699-5)
+SUMMARY:TD - Culture et Com.\, S3_ESE2
+LOCATION:A06
+DESCRIPTION:Matière : Culture et Com.\nPersonnel : BOURDIN Sylvie\nGroupe
+ : S3_ESE2\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T080000Z
+DTEND:20241009T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671699-6)
+SUMMARY:TD - Culture et Com.\, S3_ESE1\, S3_ESE2
+LOCATION:A06
+DESCRIPTION:Matière : Culture et Com.\nPersonnel : BOURDIN Sylvie\nGroupe
+ : S3_ESE1\, S3_ESE2\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240828T113000Z
+DTEND:20240828T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671133-0)
+SUMMARY:TD - Remise à Niveau IE S3\, S3
+LOCATION:TP Informatique Embarquée (E03)
+DESCRIPTION:Matière : Remise à Niveau IE S3\nPersonnel : NOHE
+ Regis\nGroupe : S3\nSalle : TP Informatique Embarquée (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240904T113000Z
+DTEND:20240904T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671738-1)
+SUMMARY:TP - Informatique Embarquée S3\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : FOUCHER
+ Clement\, GILLIARD Hugues\nGroupe : S3_ESE2\nSalle : TP Systèmes Embarqués
+ (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T113000Z
+DTEND:20240925T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671958-4)
+SUMMARY:TD - Energie\, S3_ESE2
+LOCATION:B06
+DESCRIPTION:Matière : Energie\nPersonnel : BOURENNANE Abdelhakim\nGroupe :
+ S3_ESE2\nSalle : B06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241002T113000Z
+DTEND:20241002T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671977-5)
+SUMMARY:TD - Energie\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Energie\nPersonnel : BOURENNANE Abdelhakim\nGroupe :
+ S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241003T053000Z
+DTEND:20241003T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669591-5)
+SUMMARY:Atelier - journée campus en transition\, S1\, S3\, S5
+LOCATION:
+DESCRIPTION:Matière : journée campus en transition\nGroupe : S1\, S3\, S5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241031T063000Z
+DTEND:20241031T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657881-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241226T063000Z
+DTEND:20241226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250102T063000Z
+DTEND:20250102T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250227T063000Z
+DTEND:20250227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657897-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250417T053000Z
+DTEND:20250417T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250424T053000Z
+DTEND:20250424T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250501T053000Z
+DTEND:20250501T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657909-35)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250508T053000Z
+DTEND:20250508T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657910-36)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250529T053000Z
+DTEND:20250529T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657911-39)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240905T060000Z
+DTEND:20240905T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671823-1)
+SUMMARY:CM - Propagation\, S3_ESE
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Propagation\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_ESE\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T060000Z
+DTEND:20240912T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671681-2)
+SUMMARY:TD - Anglais\, S3_ESE2
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Matière : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S3_ESE2\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240919T060000Z
+DTEND:20240919T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671681-3)
+SUMMARY:TD - Anglais\, S3_ESE2
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Matière : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S3_ESE2\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240926T060000Z
+DTEND:20240926T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671681-4)
+SUMMARY:TD - Anglais\, S3_ESE2
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Matière : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S3_ESE2\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241017T060000Z
+DTEND:20241017T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (685262-7)
+SUMMARY:TP - Energie\, S3_ESE2
+LOCATION:TP Energie (D05)
+DESCRIPTION:Matière : Energie\nGroupe : S3_ESE2\nSalle : TP Energie (D05)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240905T080000Z
+DTEND:20240905T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671645-1)
+SUMMARY:CM - Réseaux/Cybersécurité\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : LATU
+ Philippe\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T080000Z
+DTEND:20240912T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671666-2)
+SUMMARY:TP - Initiation Python\, S3_ESE2
+LOCATION:Info 2 (E02)\, TP Automatismes (C02)
+DESCRIPTION:Matière : Initiation Python\nPersonnel : COMBETTES Stephanie\,
+ GILLIARD Hugues\nGroupe : S3_ESE2\nSalle : Info 2 (E02)\, TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240919T080000Z
+DTEND:20240919T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671666-3)
+SUMMARY:TP - Initiation Python\, S3_ESE2
+LOCATION:Info 1 (E01)\, Info 2 (E02)
+DESCRIPTION:Matière : Initiation Python\nPersonnel : GILLIARD Hugues\,
+ Intervenant GEII 1\nGroupe : S3_ESE2\nSalle : Info 1 (E01)\, Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240926T080000Z
+DTEND:20240926T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671960-4)
+SUMMARY:TD - Energie\, S3_ESE2
+LOCATION:A08
+DESCRIPTION:Matière : Energie\nPersonnel : BOURENNANE Abdelhakim\nGroupe :
+ S3_ESE2\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240829T113000Z
+DTEND:20240829T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671134-0)
+SUMMARY:TD - Remise à Niveau IE S3\, S3
+LOCATION:TP Informatique Embarquée (E03)
+DESCRIPTION:Matière : Remise à Niveau IE S3\nPersonnel : NOHE
+ Regis\nGroupe : S3\nSalle : TP Informatique Embarquée (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240905T113000Z
+DTEND:20240905T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671849-1)
+SUMMARY:TD - Remise à Niveau Mathématiques S3\, S3
+LOCATION:B07
+DESCRIPTION:Matière : Remise à Niveau Mathématiques S3\nPersonnel :
+ BERNADY Gaelle\nGroupe : S3\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T113000Z
+DTEND:20240912T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671849-2)
+SUMMARY:TD - Remise à Niveau Mathématiques S3\, S3
+LOCATION:B07
+DESCRIPTION:Matière : Remise à Niveau Mathématiques S3\nPersonnel :
+ BERNADY Gaelle\nGroupe : S3\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240926T113000Z
+DTEND:20240926T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679540-4)
+SUMMARY:TD - Remise à Niveau Automatismes S3\, S3
+LOCATION:
+DESCRIPTION:Matière : Remise à Niveau Automatismes S3\nPersonnel :
+ DELAUZUN Damien\nGroupe : S3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241010T113000Z
+DTEND:20241010T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679540-6)
+SUMMARY:TD - Remise à Niveau Automatismes S3\, S3
+LOCATION:
+DESCRIPTION:Matière : Remise à Niveau Automatismes S3\nPersonnel :
+ DELAUZUN Damien\nGroupe : S3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241017T113000Z
+DTEND:20241017T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679540-7)
+SUMMARY:TD - Remise à Niveau Automatismes S3\, S3
+LOCATION:
+DESCRIPTION:Matière : Remise à Niveau Automatismes S3\nPersonnel :
+ DELAUZUN Damien\nGroupe : S3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241010T113000Z
+DTEND:20241010T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679563-6)
+SUMMARY:TP - Electronique\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Electronique\nPersonnel : ARDOUIN Manuel\, DURAO
+ GONCALVES DOS SANTOS Christophe\nGroupe : S3_ESE2\nSalle : TP Systèmes
+ Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240905T133000Z
+DTEND:20240905T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671851-1)
+SUMMARY:TD - Remise à Niveau Mathématiques S3\, S3
+LOCATION:B07
+DESCRIPTION:Matière : Remise à Niveau Mathématiques S3\nPersonnel :
+ BERNADY Gaelle\nGroupe : S3\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T133000Z
+DTEND:20240912T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671851-2)
+SUMMARY:TD - Remise à Niveau Mathématiques S3\, S3
+LOCATION:B07
+DESCRIPTION:Matière : Remise à Niveau Mathématiques S3\nPersonnel :
+ BERNADY Gaelle\nGroupe : S3\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241101T063000Z
+DTEND:20241101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657882-9)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241227T063000Z
+DTEND:20241227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250103T063000Z
+DTEND:20250103T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250228T063000Z
+DTEND:20250228T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657898-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250418T053000Z
+DTEND:20250418T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250425T053000Z
+DTEND:20250425T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250530T053000Z
+DTEND:20250530T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657912-39)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240830T060000Z
+DTEND:20240830T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671137-0)
+SUMMARY:TD - Remise à Niveau Electronique S3\, S3
+LOCATION:
+DESCRIPTION:Matière : Remise à Niveau Electronique S3\nPersonnel : DURAO
+ GONCALVES DOS SANTOS Christophe\nGroupe : S3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240906T060000Z
+DTEND:20240906T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671657-1)
+SUMMARY:TD - Initiation Python\, S3_ESE2
+LOCATION:Info 1 (E01)
+DESCRIPTION:Matière : Initiation Python\nPersonnel : COMBETTES
+ Stephanie\nGroupe : S3_ESE2\nSalle : Info 1 (E01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T060000Z
+DTEND:20240913T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671796-2)
+SUMMARY:TP - Informatique Embarquée S3\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : FOUCHER
+ Clement\, MEDJIAH Samir\nGroupe : S3_ESE2\nSalle : TP Systèmes Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T060000Z
+DTEND:20240920T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671796-3)
+SUMMARY:TP - Informatique Embarquée S3\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : ARDOUIN
+ Manuel\, GILLIARD Hugues\nGroupe : S3_ESE2\nSalle : TP Systèmes Embarqués
+ (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240927T060000Z
+DTEND:20240927T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671796-4)
+SUMMARY:TP - Informatique Embarquée S3\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : GILLIARD
+ Hugues\, NOHE Regis\nGroupe : S3_ESE2\nSalle : TP Systèmes Embarqués (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241004T060000Z
+DTEND:20241004T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671796-5)
+SUMMARY:TP - Informatique Embarquée S3\, S3_ESE2
+LOCATION:TP Systèmes Embarqués (C01)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : FOUCHER
+ Clement\, GILLIARD Hugues\nGroupe : S3_ESE2\nSalle : TP Systèmes Embarqués
+ (C01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240906T080000Z
+DTEND:20240906T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671836-1)
+SUMMARY:TD - Propagation\, S3_ESE2
+LOCATION:B06
+DESCRIPTION:Matière : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_ESE2\nSalle : B06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T080000Z
+DTEND:20240913T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671865-2)
+SUMMARY:TD - Réseaux/Cybersécurité\, S3_ESE2
+LOCATION:A08
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : COMBETTES
+ Stephanie\nGroupe : S3_ESE2\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T080000Z
+DTEND:20240920T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671883-3)
+SUMMARY:TP - Réseaux/Cybersécurité\, S3_ESE2
+LOCATION:Info 1 (E01)\, TP Robotique (C04)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : COMBETTES
+ Stephanie\nGroupe : S3_ESE2\nSalle : Info 1 (E01)\, TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240927T080000Z
+DTEND:20240927T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671883-4)
+SUMMARY:TP - Réseaux/Cybersécurité\, S3_ESE2
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : COMBETTES
+ Stephanie\, LATU Philippe\nGroupe : S3_ESE2\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241004T080000Z
+DTEND:20241004T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671883-5)
+SUMMARY:TP - Réseaux/Cybersécurité\, S3_ESE2
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : LATU Philippe\,
+ NOHE Regis\nGroupe : S3_ESE2\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241011T080000Z
+DTEND:20241011T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671883-6)
+SUMMARY:TP - Réseaux/Cybersécurité\, S3_ESE2
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Matière : Réseaux/Cybersécurité\nPersonnel : LATU Philippe\,
+ NOHE Regis\nGroupe : S3_ESE2\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T113000Z
+DTEND:20240913T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671139-2)
+SUMMARY:CM - Informatique Embarquée S3\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Matière : Informatique Embarquée S3\nPersonnel : NOHE
+ Regis\nGroupe : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T113000Z
+DTEND:20240920T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671947-3)
+SUMMARY:TD - Energie\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Energie\nPersonnel : BOURENNANE Abdelhakim\nGroupe :
+ S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240927T113000Z
+DTEND:20240927T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671969-4)
+SUMMARY:TP - Energie\, S3_ESE2
+LOCATION:TP Energie (D05)
+DESCRIPTION:Matière : Energie\nGroupe : S3_ESE2\nSalle : TP Energie (D05)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241004T113000Z
+DTEND:20241004T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671969-5)
+SUMMARY:TP - Energie\, S3_ESE2
+LOCATION:TP Energie (D05)
+DESCRIPTION:Matière : Energie\nGroupe : S3_ESE2\nSalle : TP Energie (D05)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241011T113000Z
+DTEND:20241011T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671988-6)
+SUMMARY:TP - Energie\, S3_ESE2
+LOCATION:TP Energie (D05)
+DESCRIPTION:Matière : Energie\nGroupe : S3_ESE2\nSalle : TP Energie (D05)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T133000Z
+DTEND:20240913T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671948-2)
+SUMMARY:TD - Energie\, S3_ESE2
+LOCATION:B07
+DESCRIPTION:Matière : Energie\nPersonnel : BOURENNANE Abdelhakim\nGroupe :
+ S3_ESE2\nSalle : B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR

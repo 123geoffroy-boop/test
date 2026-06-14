@@ -1,0 +1,5287 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ttss.xsl"?>
+
+<timetable>
+<option combined="0" totalweeks="0" showemptydays="1" dayclass="reverse">
+<link href="p686516.xml" class="xml">Version HTML imprimable</link>
+<weeks>Semaines</weeks>
+<dates>Dates</dates>
+<week>Semaine</week>
+<date>Date</date>
+<all>Toutes les semaines</all>
+<notes>Remarques</notes>
+<id>ID</id>
+<eventname>Nom de l'événement</eventname>
+<selectwk>Sélectionner une semaine</selectwk>
+<day>Jour</day>
+<timeevent>Heure / événement</timeevent>
+<weekind>Semaine(s)</weekind>
+<details>Détails</details>
+<custom1>Custom 1</custom1>
+<custom2>Custom 2</custom2>
+<custom3>Custom 3</custom3>
+<footer>Publié 09/09/2024 00:53:11, par sandrine.geoffroy (Universite Toulouse III - Paul Sabatier)<br />Créé par CELCAT Web Publisher</footer>
+<subheading>Emploi du temps Étudiant - Bernardi Lise</subheading></option>
+<property />
+<span id="0" date="26/08/2024" rawix="1" rawlen="1">
+<description>Semaine 35, Semaine commençant le 26/08/2024</description>
+<title>35</title>
+<alleventweeks>YNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="1" date="02/09/2024" rawix="2" rawlen="1">
+<description>Semaine 36, Semaine commençant le 02/09/2024</description>
+<title>36</title>
+<alleventweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="2" date="09/09/2024" rawix="3" rawlen="1">
+<description>Semaine 37, Semaine commençant le 09/09/2024</description>
+<title>37</title>
+<alleventweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="3" date="16/09/2024" rawix="4" rawlen="1">
+<description>Semaine 38, Semaine commençant le 16/09/2024</description>
+<title>38</title>
+<alleventweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="4" date="23/09/2024" rawix="5" rawlen="1">
+<description>Semaine 39, Semaine commençant le 23/09/2024</description>
+<title>39</title>
+<alleventweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="5" date="30/09/2024" rawix="6" rawlen="1">
+<description>Semaine 40, Semaine commençant le 30/09/2024</description>
+<title>40</title>
+<alleventweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="6" date="07/10/2024" rawix="7" rawlen="1">
+<description>Semaine 41, Semaine commençant le 07/10/2024</description>
+<title>41</title>
+<alleventweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="7" date="14/10/2024" rawix="8" rawlen="1">
+<description>Semaine 42, Semaine commençant le 14/10/2024</description>
+<title>42</title>
+<alleventweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="8" date="21/10/2024" rawix="9" rawlen="1">
+<description>Semaine 43, Semaine commençant le 21/10/2024</description>
+<title>43</title>
+<alleventweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="9" date="28/10/2024" rawix="10" rawlen="1">
+<description>Semaine 44, Semaine commençant le 28/10/2024</description>
+<title>44</title>
+<alleventweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="10" date="04/11/2024" rawix="11" rawlen="1">
+<description>Semaine 45, Semaine commençant le 04/11/2024</description>
+<title>45</title>
+<alleventweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="11" date="11/11/2024" rawix="12" rawlen="1">
+<description>Semaine 46, Semaine commençant le 11/11/2024</description>
+<title>46</title>
+<alleventweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="12" date="18/11/2024" rawix="13" rawlen="1">
+<description>Semaine 47, Semaine commençant le 18/11/2024</description>
+<title>47</title>
+<alleventweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="13" date="25/11/2024" rawix="14" rawlen="1">
+<description>Semaine 48, Semaine commençant le 25/11/2024</description>
+<title>48</title>
+<alleventweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="14" date="02/12/2024" rawix="15" rawlen="1">
+<description>Semaine 49, Semaine commençant le 02/12/2024</description>
+<title>49</title>
+<alleventweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="15" date="09/12/2024" rawix="16" rawlen="1">
+<description>Semaine 50, Semaine commençant le 09/12/2024</description>
+<title>50</title>
+<alleventweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="16" date="16/12/2024" rawix="17" rawlen="1">
+<description>Semaine 51, Semaine commençant le 16/12/2024</description>
+<title>51</title>
+<alleventweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="17" date="23/12/2024" rawix="18" rawlen="1">
+<description>Semaine 52, Semaine commençant le 23/12/2024</description>
+<title>52</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="18" date="30/12/2024" rawix="19" rawlen="1">
+<description>Semaine 1, Semaine commençant le 30/12/2024</description>
+<title>1</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="19" date="06/01/2025" rawix="20" rawlen="1">
+<description>Semaine 2, Semaine commençant le 06/01/2025</description>
+<title>2</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="20" date="13/01/2025" rawix="21" rawlen="1">
+<description>Semaine 3, Semaine commençant le 13/01/2025</description>
+<title>3</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="21" date="20/01/2025" rawix="22" rawlen="1">
+<description>Semaine 4, Semaine commençant le 20/01/2025</description>
+<title>4</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="22" date="27/01/2025" rawix="23" rawlen="1">
+<description>Semaine 5, Semaine commençant le 27/01/2025</description>
+<title>5</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="23" date="03/02/2025" rawix="24" rawlen="1">
+<description>Semaine 6, Semaine commençant le 03/02/2025</description>
+<title>6</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="24" date="10/02/2025" rawix="25" rawlen="1">
+<description>Semaine 7, Semaine commençant le 10/02/2025</description>
+<title>7</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="25" date="17/02/2025" rawix="26" rawlen="1">
+<description>Semaine 8, Semaine commençant le 17/02/2025</description>
+<title>8</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="26" date="24/02/2025" rawix="27" rawlen="1">
+<description>Semaine 9, Semaine commençant le 24/02/2025</description>
+<title>9</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="27" date="03/03/2025" rawix="28" rawlen="1">
+<description>Semaine 10, Semaine commençant le 03/03/2025</description>
+<title>10</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="28" date="10/03/2025" rawix="29" rawlen="1">
+<description>Semaine 11, Semaine commençant le 10/03/2025</description>
+<title>11</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="29" date="17/03/2025" rawix="30" rawlen="1">
+<description>Semaine 12, Semaine commençant le 17/03/2025</description>
+<title>12</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="30" date="24/03/2025" rawix="31" rawlen="1">
+<description>Semaine 13, Semaine commençant le 24/03/2025</description>
+<title>13</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="31" date="31/03/2025" rawix="32" rawlen="1">
+<description>Semaine 14, Semaine commençant le 31/03/2025</description>
+<title>14</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="32" date="07/04/2025" rawix="33" rawlen="1">
+<description>Semaine 15, Semaine commençant le 07/04/2025</description>
+<title>15</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="33" date="14/04/2025" rawix="34" rawlen="1">
+<description>Semaine 16, Semaine commençant le 14/04/2025</description>
+<title>16</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="34" date="21/04/2025" rawix="35" rawlen="1">
+<description>Semaine 17, Semaine commençant le 21/04/2025</description>
+<title>17</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="35" date="28/04/2025" rawix="36" rawlen="1">
+<description>Semaine 18, Semaine commençant le 28/04/2025</description>
+<title>18</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="36" date="05/05/2025" rawix="37" rawlen="1">
+<description>Semaine 19, Semaine commençant le 05/05/2025</description>
+<title>19</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="37" date="12/05/2025" rawix="38" rawlen="1">
+<description>Semaine 20, Semaine commençant le 12/05/2025</description>
+<title>20</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="38" date="19/05/2025" rawix="39" rawlen="1">
+<description>Semaine 21, Semaine commençant le 19/05/2025</description>
+<title>21</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="39" date="26/05/2025" rawix="40" rawlen="1">
+<description>Semaine 22, Semaine commençant le 26/05/2025</description>
+<title>22</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="40" date="02/06/2025" rawix="41" rawlen="1">
+<description>Semaine 23, Semaine commençant le 02/06/2025</description>
+<title>23</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="41" date="09/06/2025" rawix="42" rawlen="1">
+<description>Semaine 24, Semaine commençant le 09/06/2025</description>
+<title>24</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="42" date="16/06/2025" rawix="43" rawlen="1">
+<description>Semaine 25, Semaine commençant le 16/06/2025</description>
+<title>25</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="43" date="23/06/2025" rawix="44" rawlen="1">
+<description>Semaine 26, Semaine commençant le 23/06/2025</description>
+<title>26</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="44" date="30/06/2025" rawix="45" rawlen="1">
+<description>Semaine 27, Semaine commençant le 30/06/2025</description>
+<title>27</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="45" date="07/07/2025" rawix="46" rawlen="1">
+<description>Semaine 28, Semaine commençant le 07/07/2025</description>
+<title>28</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="46" date="14/07/2025" rawix="47" rawlen="1">
+<description>Semaine 29, Semaine commençant le 14/07/2025</description>
+<title>29</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="47" date="21/07/2025" rawix="48" rawlen="1">
+<description>Semaine 30, Semaine commençant le 21/07/2025</description>
+<title>30</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="48" date="28/07/2025" rawix="49" rawlen="1">
+<description>Semaine 31, Semaine commençant le 28/07/2025</description>
+<title>31</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="49" date="04/08/2025" rawix="50" rawlen="1">
+<description>Semaine 32, Semaine commençant le 04/08/2025</description>
+<title>32</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="50" date="11/08/2025" rawix="51" rawlen="1">
+<description>Semaine 33, Semaine commençant le 11/08/2025</description>
+<title>33</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="51" date="18/08/2025" rawix="52" rawlen="1">
+<description>Semaine 34, Semaine commençant le 18/08/2025</description>
+<title>34</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNY</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<event id="657878" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657893" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657887" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657887" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657894" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657907" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657908" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657913" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="670943" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_MARKETING_DOC</item></module>
+<staff>
+<item>CRAMPE Joelle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="666111" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-SEMIOLOGIE_CC-TD</item></module>
+<staff>
+<item>COURBIERES Caroline</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="670214" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-DEMATERIALISATION_AM-TD</item></module>
+<staff>
+<item>MAZAS Audrey</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="670214" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-DEMATERIALISATION_AM-TD</item></module>
+<staff>
+<item>MAZAS Audrey</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="670214" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-DEMATERIALISATION_AM-TD</item></module>
+<staff>
+<item>MAZAS Audrey</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="670214" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-DEMATERIALISATION_AM-TD</item></module>
+<staff>
+<item>MAZAS Audrey</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="670214" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-DEMATERIALISATION_AM-TD</item></module>
+<staff>
+<item>MAZAS Audrey</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="672896" timesort="09001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PUBLICS_ET ACCESSIBILITE</item></module>
+<staff>
+<item>SCHOSMANN Noemi</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="672903" timesort="09001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="670690" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>REDAC_WEB_INO</item></module>
+<staff>
+<item>DILE-TOUSTOU Jules</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="660346" timesort="09001600" colour="ECFFCD">
+<day>0</day>
+<prettytimes>09:00-16:00 SAE</prettytimes>
+<starttime>09:00</starttime>
+<endtime>16:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>POULANGES Mariane</item></staff>
+<room>
+<item>202</item>
+<item>203</item></room></resources></event>
+<event id="672877" timesort="09001100" colour="FFFFBF">
+<day>0</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="666139" timesort="09001300" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-13:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_ANALYSE_SI</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>PC4</item></room></resources></event>
+<event id="672915" timesort="09001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATIONS_SONORES-TP</item></module>
+<staff>
+<item>MONNIER Paul</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="670940" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-REDACTION_WEB_JL-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="672898" timesort="09001100" colour="FFFFBF">
+<day>0</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="669863" timesort="11001300" colour="FFD7B0">
+<day>0</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PHOTOTHEQUE-TD</item></module>
+<staff>
+<item>MALBOSC Carine</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="672884" timesort="11001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>205</item></room></resources></event>
+<event id="670221" timesort="11001300" colour="FFD7B0">
+<day>0</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-DEMATERIALISATION_AM-TD</item></module>
+<staff>
+<item>MAZAS Audrey</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672882" timesort="11001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="673049" timesort="11001300" colour="FF7FFF">
+<day>0</day>
+<prettytimes>11:00-13:00 TP Libre</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672886" timesort="11001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="672886" timesort="11001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="682076" timesort="11001300" colour="FFD7B0">
+<day>0</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DATA_DOCUMENTS_TD</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="670920" timesort="11001300" colour="FFD7B0">
+<day>0</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>Salle BC 70-B</item></room></resources></event>
+<event id="670671" timesort="11001300" colour="FFD7B0">
+<day>0</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>REDAC_WEB_INO</item></module>
+<staff>
+<item>DILE-TOUSTOU Jules</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="666135" timesort="11001300" colour="FFD7B0">
+<day>0</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DATA_DOCUMENTS_TD</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="666137" timesort="11001300" colour="BEEAFF">
+<day>0</day>
+<prettytimes>11:00-13:00 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_ANALYSE_SI</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672862" timesort="11001300" colour="ECFFCD">
+<day>0</day>
+<prettytimes>11:00-13:00 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_REAL_UNE_MEDIATION</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="672867" timesort="11001300" colour="FFFFBF">
+<day>0</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PPP_2A</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="672856" timesort="14001600" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672856" timesort="14001600" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672856" timesort="14001600" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="666123" timesort="14001600" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC-DATA-DOCUMENTS-CM</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672893" timesort="14001800" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PUBLICS_ET ACCESSIBILITE</item></module>
+<staff>
+<item>SCHOSMANN Noemi</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="669815" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DOC_ET_COM_SCIENTIFIQUE</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="669815" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DOC_ET_COM_SCIENTIFIQUE</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="673122" timesort="14001800" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="666131" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DATA_DOCUMENTS_TD</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="672854" timesort="14001600" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="669818" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DOC_ET_COM_SCIENTIFIQUE</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="673118" timesort="14001800" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672897" timesort="14001800" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PUBLICS_ET ACCESSIBILITE</item></module>
+<staff>
+<item>SCHOSMANN Noemi</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="669776" timesort="14001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-18:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PPP_INO_2A-TD</item></module>
+<staff>
+<item>SCHMITSDORF Paul</item>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="673089" timesort="14001600" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673109" timesort="14001800" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673107" timesort="14001800" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673093" timesort="14001800" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673105" timesort="14001800" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673095" timesort="14001600" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673104" timesort="14001600" colour="FF7FFF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="657876" timesort="14001600" colour="9FBFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 Partiels</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>Partiels</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="666141" timesort="16001800" colour="BEEAFF">
+<day>0</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_ANALYSE_SI</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="666141" timesort="16001800" colour="BEEAFF">
+<day>0</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_ANALYSE_SI</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="666129" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DATA_DOCUMENTS_TD</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>PC5</item></room></resources>
+<notes>cours 14 10 deplace au  &amp;8  10 14 à 16H</notes></event>
+<event id="666129" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DATA_DOCUMENTS_TD</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>PC5</item></room></resources>
+<notes>cours 14 10 deplace au  &amp;8  10 14 à 16H</notes></event>
+<event id="665938" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-EXP_2A_PR-TD</item></module>
+<staff>
+<item>RONDET Patricia</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="669823" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DOC_ET_COM_SCIENTIFIQUE</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="673115" timesort="16001800" colour="FF7FFF">
+<day>0</day>
+<prettytimes>16:00-18:00 TP Libre</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="666015" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-LINGUISTIQUE_JTJ-TD</item></module>
+<staff>
+<item>JULIA Jean-Thierry</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="657879" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657888" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657888" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657895" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657903" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657903" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657775" timesort="09001100" colour="DFDFDF">
+<day>1</day>
+<prettytimes>09:00-11:00 Réunion</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>Réunion</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC-ACCUEIL_INO_2A-CM</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="657776" timesort="09001100" colour="DFDFDF">
+<day>1</day>
+<prettytimes>09:00-11:00 Réunion</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>Réunion</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ACCUEIL_MLP_2A-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="673129" timesort="09001300" colour="FF7FFF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672872" timesort="09001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_MEDIATION_NUMERIQUE</item></module>
+<staff>
+<item>GOLONKA Janaine</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672872" timesort="09001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_MEDIATION_NUMERIQUE</item></module>
+<staff>
+<item>GOLONKA Janaine</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="670952" timesort="09001300" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:00-13:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_MARKETING_DOC</item></module>
+<staff>
+<item>CRAMPE Joelle</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="670956" timesort="09001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_MARKETING_DOC</item></module>
+<staff>
+<item>CRAMPE Joelle</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="673120" timesort="09001300" colour="FF7FFF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673069" timesort="09001300" colour="FF7FFF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672874" timesort="09001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_MEDIATION_NUMERIQUE</item></module>
+<staff>
+<item>GOLONKA Janaine</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="670142" timesort="09001100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VEILLE_2A-TD</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="672889" timesort="09001100" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="666027" timesort="09001100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-LINGUISTIQUE_JTJ-TD</item></module>
+<staff>
+<item>JULIA Jean-Thierry</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672912" timesort="09001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATIONS_SONORES-TP</item></module>
+<staff>
+<item>MONNIER Paul</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="673087" timesort="09001300" colour="FF7FFF">
+<day>1</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672900" timesort="09001100" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE_AB-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="660347" timesort="09001300" colour="ECFFCD">
+<day>1</day>
+<prettytimes>09:00-13:00 SAE</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>POULANGES Mariane</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="669871" timesort="09001100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VEILLE_2A-TD</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="672899" timesort="09001100" colour="FFFFBF">
+<day>1</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="680089" timesort="10001100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>10:00-11:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_SAE_INO_MAG</item></module>
+<staff>
+<item>LEROY Julien</item>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672533" timesort="11001300" colour="DFDFDF">
+<day>1</day>
+<prettytimes>11:00-13:00 Réunion</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>Réunion</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>POULANGES Mariane</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672883" timesort="11001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="672887" timesort="11001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>Salle BC 70-B</item></room></resources></event>
+<event id="666031" timesort="11001300" colour="FFD7B0">
+<day>1</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-LINGUISTIQUE_JTJ-TD</item></module>
+<staff>
+<item>JULIA Jean-Thierry</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="670140" timesort="11001300" colour="FFD7B0">
+<day>1</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VEILLE_2A-TD</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>PC4</item></room></resources></event>
+<event id="672890" timesort="11001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff></resources></event>
+<event id="672868" timesort="11001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PPP_2A</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="666019" timesort="11001300" colour="FFD7B0">
+<day>1</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-LINGUISTIQUE_JTJ-TD</item></module>
+<staff>
+<item>JULIA Jean-Thierry</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="669892" timesort="11001300" colour="FFD7B0">
+<day>1</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VEILLE_2A-TD</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672879" timesort="11001300" colour="FFFFBF">
+<day>1</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="670946" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_MARKETING_DOC</item></module>
+<staff>
+<item>CRAMPE Joelle</item></staff>
+<room>
+<item>205</item></room></resources></event>
+<event id="673127" timesort="14001600" colour="FF7FFF">
+<day>1</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672857" timesort="14001600" colour="FFFFBF">
+<day>1</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672857" timesort="14001600" colour="FFFFBF">
+<day>1</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672857" timesort="14001600" colour="FFFFBF">
+<day>1</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="670873" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>POULANGES Mariane</item></staff>
+<room>
+<item>Salle BC 70-B</item></room></resources></event>
+<event id="673050" timesort="14001600" colour="FF7FFF">
+<day>1</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="664963" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-EXP_2A_PR-TD</item></module>
+<staff>
+<item>RONDET Patricia</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="657875" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources>
+<notes>2H CM a replacer enlevé du 26 11 </notes></event>
+<event id="657875" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources>
+<notes>2H CM a replacer enlevé du 26 11 </notes></event>
+<event id="657875" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources>
+<notes>2H CM a replacer enlevé du 26 11 </notes></event>
+<event id="657875" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources>
+<notes>2H CM a replacer enlevé du 26 11 </notes></event>
+<event id="673072" timesort="14001800" colour="FF7FFF">
+<day>1</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="670679" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>REDAC_WEB_INO</item></module>
+<staff>
+<item>DILE-TOUSTOU Jules</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="672860" timesort="14001800" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-18:00 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_REAL_UNE_MEDIATION</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="670296" timesort="14001800" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-18:00 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_SAE_INO_MAG</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672866" timesort="14001800" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-18:00 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_REAL_UNE_MEDIATION</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="670121" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VEILLE_2A-TD</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="666117" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-SEMIOLOGIE_CC-TD</item></module>
+<staff>
+<item>COURBIERES Caroline</item></staff>
+<room>
+<item>205</item></room></resources></event>
+<event id="657874" timesort="16001800" colour="BEEAFF">
+<day>1</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657874" timesort="16001800" colour="BEEAFF">
+<day>1</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="672904" timesort="16001800" colour="FFFFBF">
+<day>1</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="688890" timesort="16001800" colour="FFFFBF">
+<day>1</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D1-INO</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672888" timesort="16001800" colour="FFFFBF">
+<day>1</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672901" timesort="16001800" colour="FFFFBF">
+<day>1</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="670285" timesort="16001800" colour="9FBFBF">
+<day>1</day>
+<prettytimes>16:00-18:00 Partiels</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>Partiels</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="666102" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-LINGUISTIQUE_JTJ-TD</item></module>
+<staff>
+<item>JULIA Jean-Thierry</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="657880" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657891" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657892" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657896" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657904" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657904" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="670902" timesort="09001100" colour="FFD7B0">
+<day>2</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>PC4</item></room></resources></event>
+<event id="673125" timesort="09001300" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="669860" timesort="09001100" colour="FFD7B0">
+<day>2</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PHOTOTHEQUE-TD</item></module>
+<staff>
+<item>MALBOSC Carine</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="669860" timesort="09001100" colour="FFD7B0">
+<day>2</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PHOTOTHEQUE-TD</item></module>
+<staff>
+<item>MALBOSC Carine</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="669860" timesort="09001100" colour="FFD7B0">
+<day>2</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PHOTOTHEQUE-TD</item></module>
+<staff>
+<item>MALBOSC Carine</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="673123" timesort="09001100" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-11:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673121" timesort="09001300" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="665950" timesort="09001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-EXP_2A_PR-TD</item></module>
+<staff>
+<item>RONDET Patricia</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="672909" timesort="09001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CAPSULES_RADIO-TP</item></module>
+<staff>
+<item>MATHON Hélène</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="672907" timesort="09001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CAPSULES_RADIO-TP</item></module>
+<staff>
+<item>MATHON Hélène</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="670923" timesort="09001100" colour="FFD7B0">
+<day>2</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="673113" timesort="09001300" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673083" timesort="09001100" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-11:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672875" timesort="09001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_MEDIATION_NUMERIQUE</item></module>
+<staff>
+<item>GOLONKA Janaine</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="670136" timesort="09001100" colour="FFD7B0">
+<day>2</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VEILLE_2A-TD</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="672911" timesort="09001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CAPSULES_RADIO-TP</item></module>
+<staff>
+<item>MATHON Hélène</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672913" timesort="09001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATIONS_SONORES-TP</item></module>
+<staff>
+<item>MONNIER Paul</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="660348" timesort="09001800" colour="ECFFCD">
+<day>2</day>
+<prettytimes>09:00-18:00 SAE</prettytimes>
+<starttime>09:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>POULANGES Mariane</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672876" timesort="09001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_MEDIATION_NUMERIQUE</item></module>
+<staff>
+<item>GOLONKA Janaine</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="673092" timesort="09001300" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673094" timesort="09001300" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673102" timesort="09001800" colour="FF7FFF">
+<day>2</day>
+<prettytimes>09:00-18:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672878" timesort="09001100" colour="FFFFBF">
+<day>2</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672885" timesort="11001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-HISTOIRE_ART_DM-TP</item></module>
+<staff>
+<item>MANGUIN Diane</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="657873" timesort="11001300" colour="BEEAFF">
+<day>2</day>
+<prettytimes>11:00-13:00 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SHS-CM</item></module>
+<staff>
+<item>SEBBAH Brigitte</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="669850" timesort="11001300" colour="FFD7B0">
+<day>2</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PHOTOTHEQUE-TD</item></module>
+<staff>
+<item>MALBOSC Carine</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="666121" timesort="11001300" colour="FFD7B0">
+<day>2</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-SEMIOLOGIE_CC-TD</item></module>
+<staff>
+<item>COURBIERES Caroline</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="670912" timesort="11001300" colour="FFD7B0">
+<day>2</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>Salle BC 70-B</item></room></resources></event>
+<event id="670912" timesort="11001300" colour="FFD7B0">
+<day>2</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="670912" timesort="11001300" colour="FFD7B0">
+<day>2</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="671695" timesort="11001300" colour="FFD7B0">
+<day>2</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-RGPD_FM-TD</item></module>
+<staff>
+<item>MAGNAN Francois</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="670963" timesort="11001300" colour="FFFFBF">
+<day>2</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_MARKETING_DOC</item></module>
+<staff>
+<item>CRAMPE Joelle</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="670971" timesort="11001300" colour="FFD7B0">
+<day>2</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-RGPD_FM-TD</item></module>
+<staff>
+<item>MAGNAN Francois</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="657834" timesort="11001300" colour="9FBFBF">
+<day>2</day>
+<prettytimes>11:00-13:00 Partiels</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>Partiels</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-LINGUISTIQUE_JTJ-CM</item></module>
+<staff>
+<item>JULIA Jean-Thierry</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="683441" timesort="13301530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>13:30-15:30 CM</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SEMIOLOGIE_CC-CM</item></module>
+<staff>
+<item>COURBIERES Caroline</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="669846" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PHOTOTHEQUE-TD</item></module>
+<staff>
+<item>MALBOSC Carine</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657827" timesort="14001600" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="665960" timesort="14001800" colour="FFFFBF">
+<day>2</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-EXP_2A_PR-TD</item></module>
+<staff>
+<item>RONDET Patricia</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="670926" timesort="14001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-18:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>Salle BC 70-B</item></room></resources></event>
+<event id="673108" timesort="14001800" colour="FF7FFF">
+<day>2</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="670936" timesort="14001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-18:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-REDACTION_WEB_JL-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="673106" timesort="14001800" colour="FF7FFF">
+<day>2</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="670939" timesort="14001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-18:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-REDACTION_WEB_JL-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="666106" timesort="16001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-SEMIOLOGIE_CC-TD</item></module>
+<staff>
+<item>COURBIERES Caroline</item></staff>
+<room>
+<item>205</item></room></resources></event>
+<event id="666113" timesort="16001800" colour="BEEAFF">
+<day>2</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SEMIOLOGIE_CC-CM</item></module>
+<staff>
+<item>COURBIERES Caroline</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="673052" timesort="16001800" colour="FF7FFF">
+<day>2</day>
+<prettytimes>16:00-18:00 TP Libre</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="666122" timesort="16001800" colour="9FBFBF">
+<day>2</day>
+<prettytimes>16:00-18:00 Partiels</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>Partiels</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-SEMIOLOGIE_CC-CM</item></module>
+<staff>
+<item>COURBIERES Caroline</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="673073" timesort="16001800" colour="FF7FFF">
+<day>2</day>
+<prettytimes>16:00-18:00 TP Libre</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="680084" timesort="16001800" colour="BEEAFF">
+<day>2</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3</item>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CULTURE_NUMERIQUE_NS-CM</item></module>
+<staff>
+<item>SMYRNAIOS Nikolaos</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="657881" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657889" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657889" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657897" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657905" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657905" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657909" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657910" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657911" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="660239" timesort="09001100" colour="FFD7B0">
+<day>3</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660239" timesort="09001100" colour="FFD7B0">
+<day>3</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660239" timesort="09001100" colour="FFD7B0">
+<day>3</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660239" timesort="09001100" colour="FFD7B0">
+<day>3</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660239" timesort="09001100" colour="FFD7B0">
+<day>3</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="673124" timesort="09001100" colour="FF7FFF">
+<day>3</day>
+<prettytimes>09:00-11:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="657953" timesort="09001800" colour="BFBF7F">
+<day>3</day>
+<prettytimes>09:00-18:00 Atelier</prettytimes>
+<starttime>09:00</starttime>
+<endtime>18:00</endtime>
+<category>Atelier</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC1</item>
+<item>IC1D2-MLP</item>
+<item>IC3</item>
+<item>IC3D2-MLP</item>
+<item>IC5</item>
+<item>IC5D2-MLP</item></group>
+<module>
+<item>IC_journée_environnement</item></module></resources></event>
+<event id="672881" timesort="09001100" colour="FFFFBF">
+<day>3</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>205</item></room></resources></event>
+<event id="672881" timesort="09001100" colour="FFFFBF">
+<day>3</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672881" timesort="09001100" colour="FFFFBF">
+<day>3</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="672881" timesort="09001100" colour="FFFFBF">
+<day>3</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="672881" timesort="09001100" colour="FFFFBF">
+<day>3</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="673070" timesort="09001100" colour="FF7FFF">
+<day>3</day>
+<prettytimes>09:00-11:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources>
+<notes>2 H TP libre enlevé de 11H à 13H</notes></event>
+<event id="670928" timesort="09001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>09:00-13:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-REDACTION_WEB_JL-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>PC3</item></room></resources></event>
+<event id="673110" timesort="09001800" colour="FF7FFF">
+<day>3</day>
+<prettytimes>09:00-18:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="660349" timesort="09001800" colour="ECFFCD">
+<day>3</day>
+<prettytimes>09:00-18:00 SAE</prettytimes>
+<starttime>09:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>POULANGES Mariane</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="670713" timesort="09001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>09:00-13:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>REDAC_WEB_INO</item></module>
+<staff>
+<item>DILE-TOUSTOU Jules</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="673103" timesort="09001300" colour="FF7FFF">
+<day>3</day>
+<prettytimes>09:00-13:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="670300" timesort="09001800" colour="ECFFCD">
+<day>3</day>
+<prettytimes>09:00-18:00 SAE</prettytimes>
+<starttime>09:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_SAE_INO_MAG</item></module>
+<staff>
+<item>SLOUMA Maher</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="672855" timesort="11001300" colour="FFFFBF">
+<day>3</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="657799" timesort="11001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="657799" timesort="11001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="657799" timesort="11001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="657799" timesort="11001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="657799" timesort="11001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="672871" timesort="11001300" colour="FFFFBF">
+<day>3</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PPP_2A</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="666133" timesort="11001300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DATA_DOCUMENTS_TD</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="672870" timesort="11001300" colour="FFFFBF">
+<day>3</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PPP_2A</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672859" timesort="11001300" colour="FFFFBF">
+<day>3</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATION_ET_COM_EL-TP</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672880" timesort="11001300" colour="FFFFBF">
+<day>3</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_POLITIQUES_CULTURELLES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672863" timesort="11001300" colour="ECFFCD">
+<day>3</day>
+<prettytimes>11:00-13:00 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_REAL_UNE_MEDIATION</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672910" timesort="14001800" colour="FFFFBF">
+<day>3</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CAPSULES_RADIO-TP</item></module>
+<staff>
+<item>MATHON Hélène</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="670844" timesort="14001800" colour="BFBF7F">
+<day>3</day>
+<prettytimes>14:00-18:00 Atelier</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>Atelier</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_CINEMATHEQUE_INA</item></module>
+<staff>
+<item>FOUCHER Arnaud</item></staff></resources></event>
+<event id="673126" timesort="14001800" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="670905" timesort="14001600" colour="FFD7B0">
+<day>3</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="672906" timesort="14001600" colour="FFFFBF">
+<day>3</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>PC4</item></room></resources></event>
+<event id="662156" timesort="14001800" colour="BFBF7F">
+<day>3</day>
+<prettytimes>14:00-18:00 Atelier</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>Atelier</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_EXPO_CATHARES</item></module>
+<staff>
+<item>FRAYSSE Patrick</item></staff></resources></event>
+<event id="673071" timesort="14001600" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3-INO</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673119" timesort="14001800" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673116" timesort="14001755" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-17:55 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>17:55</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673114" timesort="14001600" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673084" timesort="14001800" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673111" timesort="14001800" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673088" timesort="14001600" colour="FF7FFF">
+<day>3</day>
+<prettytimes>14:00-16:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672861" timesort="14001800" colour="ECFFCD">
+<day>3</day>
+<prettytimes>14:00-18:00 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_REAL_UNE_MEDIATION</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="671677" timesort="14001800" colour="FFD7B0">
+<day>3</day>
+<prettytimes>14:00-18:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-RGPD_FM-TD</item></module>
+<staff>
+<item>MAGNAN Francois</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="672914" timesort="14001800" colour="FFFFBF">
+<day>3</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-MEDIATIONS_SONORES-TP</item></module>
+<staff>
+<item>MONNIER Paul</item></staff>
+<room>
+<item>IC_VIDEO</item></room></resources></event>
+<event id="669772" timesort="16001800" colour="FFD7B0">
+<day>3</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PPP_INO_2A-TD</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="669772" timesort="16001800" colour="FFD7B0">
+<day>3</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-PPP_INO_2A-TD</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="672869" timesort="16001800" colour="FFFFBF">
+<day>3</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PPP_2A</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="657882" timesort="07302100" colour="BF7F7F" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657890" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657890" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657898" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657906" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657906" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657912" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="670900" timesort="09001100" colour="FFD7B0">
+<day>4</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-VIDEOTHEQUE-TD</item></module>
+<staff>
+<item>LEROY Julien</item></staff>
+<room>
+<item>Salle BC 70-B</item></room></resources></event>
+<event id="673128" timesort="09001100" colour="FF7FFF">
+<day>4</day>
+<prettytimes>09:00-11:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="673051" timesort="09001100" colour="FF7FFF">
+<day>4</day>
+<prettytimes>09:00-11:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672905" timesort="09001100" colour="FFFFBF">
+<day>4</day>
+<prettytimes>09:00-11:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="672894" timesort="09001300" colour="FFFFBF">
+<day>4</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PUBLICS_ET ACCESSIBILITE</item></module>
+<staff>
+<item>SCHOSMANN Noemi</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="673117" timesort="09001600" colour="FF7FFF">
+<day>4</day>
+<prettytimes>09:00-16:00 TP Libre</prettytimes>
+<starttime>09:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672902" timesort="09001300" colour="FFFFBF">
+<day>4</day>
+<prettytimes>09:00-13:00 TP</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-ENQUETE-TP</item></module>
+<staff>
+<item>BURGUET Anne</item></staff>
+<room>
+<item>PC5</item></room></resources></event>
+<event id="669833" timesort="09001100" colour="FFD7B0">
+<day>4</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DOC_ET_COM_SCIENTIFIQUE</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="670128" timesort="09001300" colour="ECFFCD">
+<day>4</day>
+<prettytimes>09:00-13:00 SAE</prettytimes>
+<starttime>09:00</starttime>
+<endtime>13:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3C-INO</item>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<room>
+<item>104</item></room></resources></event>
+<event id="660420" timesort="11001300" colour="FFFFBF">
+<day>4</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="660420" timesort="11001300" colour="FFFFBF">
+<day>4</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="660420" timesort="11001300" colour="FFFFBF">
+<day>4</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="660420" timesort="11001300" colour="FFFFBF">
+<day>4</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="660420" timesort="11001300" colour="FFFFBF">
+<day>4</day>
+<prettytimes>11:00-13:00 TP</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_ANGLAIS</item></module>
+<staff>
+<item>CASTILLON Marie-Ange</item></staff></resources></event>
+<event id="664957" timesort="11001300" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-EXP_2A_PR-TD</item></module>
+<staff>
+<item>RONDET Patricia</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="673044" timesort="11001600" colour="FF7FFF">
+<day>4</day>
+<prettytimes>11:00-16:00 TP Libre</prettytimes>
+<starttime>11:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="664962" timesort="11001300" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-EXP_2A_PR-TD</item></module>
+<staff>
+<item>RONDET Patricia</item></staff>
+<room>
+<item>203</item></room></resources></event>
+<event id="673062" timesort="11001600" colour="FF7FFF">
+<day>4</day>
+<prettytimes>11:00-16:00 TP Libre</prettytimes>
+<starttime>11:00</starttime>
+<endtime>16:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="666024" timesort="11001300" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-13:00 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-LINGUISTIQUE_JTJ-TD</item></module>
+<staff>
+<item>JULIA Jean-Thierry</item></staff>
+<room>
+<item>202</item></room></resources></event>
+<event id="660244" timesort="14001600" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660244" timesort="14001600" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660244" timesort="14001600" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660244" timesort="14001600" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="660244" timesort="14001600" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_LV2_ESPAGNOL</item></module>
+<staff>
+<item>GABAUDE Magali</item></staff></resources></event>
+<event id="670955" timesort="14001600" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_MARKETING_DOC</item></module>
+<staff>
+<item>CRAMPE Joelle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="672908" timesort="14001800" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC-CAPSULES_RADIO-TP</item></module>
+<staff>
+<item>MATHON Hélène</item></staff>
+<room>
+<item>PC1</item></room></resources></event>
+<event id="672895" timesort="14001800" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PUBLICS_ET ACCESSIBILITE</item></module>
+<staff>
+<item>SCHOSMANN Noemi</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="682073" timesort="14001600" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-DATA-DOCUMENTS-CM</item></module>
+<staff>
+<item>BERGE Maryline</item></staff>
+<room>
+<item>PC5</item></room></resources>
+<notes>cours replacé du 14 10<br /></notes></event>
+<event id="669826" timesort="14001600" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_DOC_ET_COM_SCIENTIFIQUE</item></module>
+<staff>
+<item>SURAUD Marie-Gabrielle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="673112" timesort="14001800" colour="FF7FFF">
+<day>4</day>
+<prettytimes>14:00-18:00 TP Libre</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP Libre</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_PROJET_AUTONOMIE</item></module></resources></event>
+<event id="672865" timesort="14001800" colour="ECFFCD">
+<day>4</day>
+<prettytimes>14:00-18:00 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D2-MLP</item></group>
+<module>
+<item>IC_REAL_UNE_MEDIATION</item></module>
+<staff>
+<item>LAMBERT Emmanuelle</item></staff>
+<room>
+<item>IC_106</item></room></resources></event>
+<event id="670133" timesort="14001800" colour="ECFFCD">
+<day>4</day>
+<prettytimes>14:00-18:00 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3C-INO</item>
+<item>IC3-INO</item></group>
+<module>
+<item>ic-SAE-cinematheque</item></module>
+<staff>
+<item>FOUCHER Arnaud</item>
+<item>POULANGES Mariane</item></staff>
+<room>
+<item>104</item></room></resources></event>
+<event id="671668" timesort="14001800" colour="FFFFBF">
+<day>4</day>
+<prettytimes>14:00-18:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-RGPD_FM-TP</item></module>
+<staff>
+<item>MAGNAN Francois</item></staff>
+<room>
+<item>PC2</item></room></resources></event>
+<event id="670948" timesort="16001800" colour="FFD7B0">
+<day>4</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC_MARKETING_DOC</item></module>
+<staff>
+<item>CRAMPE Joelle</item></staff>
+<room>
+<item>201</item></room></resources></event>
+<event id="670970" timesort="16001800" colour="FFD7B0">
+<day>4</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>IC3D-INP</item></group>
+<module>
+<item>IC-RGPD_FM-TD</item></module>
+<staff>
+<item>MAGNAN Francois</item></staff>
+<room>
+<item>PC5</item></room></resources></event></timetable>

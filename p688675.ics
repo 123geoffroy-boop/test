@@ -1,0 +1,3633 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241028T063000Z
+DTEND:20241028T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657878-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241111T063000Z
+DTEND:20241111T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657893-11)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241223T063000Z
+DTEND:20241223T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241230T063000Z
+DTEND:20241230T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250224T063000Z
+DTEND:20250224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657894-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250414T053000Z
+DTEND:20250414T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657907-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250421T053000Z
+DTEND:20250421T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657908-34)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250609T053000Z
+DTEND:20250609T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657913-41)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T060000Z
+DTEND:20240916T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673253-3)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Bases BP\, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases BP\nGroupe : 1A M\nSalle : 022
+ Hall standard\nRemarques : TP  MF 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T060000Z
+DTEND:20240916T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673278-3)
+SUMMARY:TP - S1 Saé 1.1 TP Bases \, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases \nPersonnel : ESTINGOY
+ Jean-Philippe\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP  MF 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241104T070000Z
+DTEND:20241104T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (682220-10)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle : 105\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241125T070000Z
+DTEND:20241125T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673311-13)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle : 113
+ Salle info\nRemarques : Préparation des projets chimie 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241209T070000Z
+DTEND:20241209T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673332-15)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle :
+ 105\nRemarques : retour expérience 1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241216T070000Z
+DTEND:20241216T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673337-16)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Retour d'expériences 2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241223T070000Z
+DTEND:20241223T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673334-17)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 105\nRemarques : Biblio Robinets3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250113T070000Z
+DTEND:20250113T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676486-20)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Retour d'expérience \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250120T070000Z
+DTEND:20250120T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676485-21)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Retour d'expérience \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T063000Z
+DTEND:20240909T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674577-2)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : BORDEAU Guillaume\, LE SAUZE Nathalie\nGroupe : 1A
+ M\nSalle : 105\nRemarques : accueil \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T063000Z
+DTEND:20240923T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673234-4)
+SUMMARY:TD - S1 Electricité\, 1A M
+LOCATION:102
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 102\nRemarques : TD   1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240930T063000Z
+DTEND:20240930T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673367-5)
+SUMMARY:TD - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : 5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241007T063000Z
+DTEND:20241007T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673289-6)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Prop. matière BP\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop. matière BP\nPersonnel : HANIN
+ Alexandra\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques : TP 
+ PROP MAT 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241007T063000Z
+DTEND:20241007T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673290-6)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Prop. matière BP\, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop. matière BP\nGroupe : 1A M\nSalle
+ : 022 Hall standard\nRemarques : TP  PROP MAT 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241007T063000Z
+DTEND:20241007T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674393-6)
+SUMMARY:TP - S1 Saé 1.1 TP Prop matière\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop matière\nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques : 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241014T063000Z
+DTEND:20241014T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674394-7)
+SUMMARY:TP - S1 Saé 1.1 TP Prop matière\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop matière\nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques : 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241021T063000Z
+DTEND:20241021T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679087-8)
+SUMMARY:cours de soutien - S1 Mécanique des Fluides I BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I BP\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241111T073000Z
+DTEND:20241111T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673384-11)
+SUMMARY:TP - S1 Conception des Procédés I : DT \, 1A M
+LOCATION:001
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \nGroupe : 1A
+ M\nSalle : 001\nRemarques : TP  DI  7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241202T073000Z
+DTEND:20241202T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673348-14)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : Salle du Conseil GCGP\nRemarques : 5/8  refléxion essais
+ autonomie \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241104T080000Z
+DTEND:20241104T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (682197-10)
+SUMMARY:TP - S1 Saé 1.3 TP Chimie solutions\, 1A M
+LOCATION:006 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 TP Chimie solutions\nPersonnel :
+ VIROULAUD Rémi\nGroupe : 1A M\nSalle : 006 TP Chimie\nRemarques : TP CHIMIE 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T081500Z
+DTEND:20240909T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673282-2)
+SUMMARY:CM - S1 Propriétés thermo\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Propriétés thermo\nPersonnel : GERBAUD
+ Delphine\nGroupe : 1A M\nSalle : 105\nRemarques : CM 1/2Thermo \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T081500Z
+DTEND:20240923T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673770-4)
+SUMMARY:TD - S1 COM : Méthodologie \, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 COM : Méthodologie \nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 114 Salle info\nRemarques : TD COM 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240930T081500Z
+DTEND:20240930T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673247-5)
+SUMMARY:TD - S1 Propriétés thermo\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Propriétés thermo\nPersonnel : GERBAUD
+ Delphine\nGroupe : 1A M\nSalle : 105\nRemarques : TD  Thermo 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241021T081500Z
+DTEND:20241021T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674800-8)
+SUMMARY:TD - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nPersonnel :
+ CHAUMAT Helene\nGroupe : 1A M\nSalle : 105\nRemarques : TD  3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241202T091500Z
+DTEND:20241202T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673305-14)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nGroupe : 1A M\nSalle :
+ Salle du Conseil GCGP\nRemarques : TD MATHS 13/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241209T091500Z
+DTEND:20241209T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673330-15)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 10/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241216T091500Z
+DTEND:20241216T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673331-16)
+SUMMARY:TP - S1 Conception des procédés I : DAO\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 Conception des procédés I : DAO\nGroupe : 1A
+ M\nSalle : 112 Salle info\nRemarques : TP DAO 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T110000Z
+DTEND:20240909T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673207-2)
+SUMMARY:CM - S1 Métrologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Métrologie\nPersonnel : ANDRIANTSIFERANA
+ Caroline\nGroupe : 1A M\nSalle : 105\nRemarques : CM 1/2 Métrologie \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T110000Z
+DTEND:20240916T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673228-3)
+SUMMARY:TD - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T110000Z
+DTEND:20240923T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673273-4)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD MATHS 4/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240930T110000Z
+DTEND:20240930T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673249-5)
+SUMMARY:CM - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : CM 3/4Electricité-Electrotechnique \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241007T110000Z
+DTEND:20241007T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (680388-6)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : BORDEAU
+ Guillaume\nGroupe : 1A M\nSalle : 105\nRemarques : TD 4/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241014T110000Z
+DTEND:20241014T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674523-7)
+SUMMARY:TP - S1 Conception des procédés I : schéma\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des procédés I : schéma\nPersonnel :
+ DINIS Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TP 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241021T110000Z
+DTEND:20241021T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673194-8)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 OIS\nPersonnel : HILD Patrick\nGroupe : 1A
+ M\nSalle : Salle du Conseil GCGP\nRemarques : 7/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241111T120000Z
+DTEND:20241111T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673270-11)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 11/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241118T120000Z
+DTEND:20241118T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673372-12)
+SUMMARY:TD - S1 COM :Théorie et pratique \, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 COM :Théorie et pratique \nGroupe : 1A M\nSalle :
+ 112 Salle info\nRemarques : TD 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241125T120000Z
+DTEND:20241125T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673201-13)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD MATHS 12/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241202T120000Z
+DTEND:20241202T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673346-14)
+SUMMARY:TP - S1 Saé 1.3 Dosage\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage\nGroupe : 1A M\nSalle : 005 TP
+ Chimie\nRemarques : TP 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241209T120000Z
+DTEND:20241209T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673379-15)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : 105\nRemarques : 7/8  tableuramener ordinateur \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241216T120000Z
+DTEND:20241216T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673298-16)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 114 Salle
+ info\nRemarques : OIS TP 14/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241223T120000Z
+DTEND:20241223T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673319-17)
+SUMMARY:TP - S1 TP Electricité - Electrotechnique\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 TP Electricité - Electrotechnique\nPersonnel :
+ GRISERI Virginie\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques
+ : TP elec 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250113T120000Z
+DTEND:20250113T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673341-20)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 105\nRemarques : pompes biblio5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T124500Z
+DTEND:20240909T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673360-2)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S1 OIS\nPersonnel : ESTINGOY Jean-Philippe\nGroupe :
+ 1A M\nSalle : 113 Salle info\nRemarques : TP 1/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T124500Z
+DTEND:20240916T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673190-3)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 OIS\nPersonnel : ESTINGOY Jean-Philippe\nGroupe :
+ 1A M\nSalle : 112 Salle info\nRemarques : TP 3/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240930T124500Z
+DTEND:20240930T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673203-5)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD  5/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241007T124500Z
+DTEND:20241007T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673275-6)
+SUMMARY:TP - S1 Conception des Procédés I : DT \, 1A M
+LOCATION:001
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \nPersonnel :
+ ESTINGOY Jean-Philippe\nGroupe : 1A M\nSalle : 001\nRemarques : TP  DI 1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241014T124500Z
+DTEND:20241014T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673349-7)
+SUMMARY:cours de soutien - S1 Conception des Procédés: schéma BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des Procédés: schéma BP\nPersonnel :
+ DINIS Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : Soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241021T124500Z
+DTEND:20241021T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673243-8)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : Salle du Conseil GCGP\nRemarques : TD 9/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241111T134500Z
+DTEND:20241111T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674801-11)
+SUMMARY:TD - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nGroupe : 1A
+ M\nSalle : 105\nRemarques : TD  5/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241118T134500Z
+DTEND:20241118T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675972-12)
+SUMMARY:cours de soutien - S1 Mécanique des Fluides I BP\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Mécanique des Fluides I BP\nGroupe : 1A M\nSalle
+ : Salle du Conseil GCGP\nRemarques : soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241125T134500Z
+DTEND:20241125T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673314-13)
+SUMMARY:CM - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 1A M\nSalle : 105\nRemarques : 3/3 cours \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241216T134500Z
+DTEND:20241216T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675964-16)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 114 Salle
+ info\nRemarques : OIS TP  15/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240923T130000Z
+DTEND:20240923T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673295-4)
+SUMMARY:cours de soutien - S1 Mécanique des Fluides I BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I BP\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : Soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241223T151500Z
+DTEND:20241223T164500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673389-17)
+SUMMARY:cours de soutien - S1 Mathématiques niveau 1 BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1 BP\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240909T143000Z
+DTEND:20240909T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673291-2)
+SUMMARY:cours de soutien - S1 OIS BP\, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 OIS BP\nGroupe : 1A M\nSalle : 114 Salle
+ info\nRemarques : OIS TP 1/13soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240916T143000Z
+DTEND:20240916T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673271-3)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD 2/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240930T143000Z
+DTEND:20240930T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674522-5)
+SUMMARY:TD - S1 Conception des procédés I : schéma\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des procédés I : schéma\nPersonnel :
+ DINIS Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241007T143000Z
+DTEND:20241007T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673297-6)
+SUMMARY:cours de soutien - S1 Propriétés Thermo BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Propriétés Thermo BP\nPersonnel : GERBAUD
+ Delphine\nGroupe : 1A M\nSalle : 105\nRemarques : soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241111T153000Z
+DTEND:20241111T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673308-11)
+SUMMARY:CM - S1 Conception des procédés I : Matériaux \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des procédés I : Matériaux \nPersonnel
+ : TAILLADE Stephanie\nGroupe : 1A M\nSalle : 105\nRemarques : 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241125T153000Z
+DTEND:20241125T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673343-13)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 114 Salle
+ info\nRemarques : TP 10/13 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241216T153000Z
+DTEND:20241216T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673198-16)
+SUMMARY:TP - S1 PPP\, 1A M
+LOCATION:002
+DESCRIPTION:Matière : S1 PPP\nGroupe : 1A M\nSalle : 002\nRemarques : TP
+ PPP 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241029T063000Z
+DTEND:20241029T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657879-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241224T063000Z
+DTEND:20241224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241231T063000Z
+DTEND:20241231T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250225T063000Z
+DTEND:20250225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657895-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250415T053000Z
+DTEND:20250415T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250422T053000Z
+DTEND:20250422T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240924T060000Z
+DTEND:20240924T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673210-4)
+SUMMARY:TP - S1 Saé 1.3 TP Chimie solutions\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 TP Chimie solutions\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 1A M\nSalle : 005 TP Chimie\nRemarques : TP CHIMIE
+ 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241022T060000Z
+DTEND:20241022T070000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678961-8)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Préparation 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241126T070000Z
+DTEND:20241126T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675511-13)
+SUMMARY:CM - S1 Qualité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Qualité\nGroupe : 1A M\nSalle : 105\nRemarques :
+ CM 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T063000Z
+DTEND:20240910T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673189-2)
+SUMMARY:TD - S1 Sécurité-Qualité-Environnement\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Sécurité-Qualité-Environnement\nPersonnel : HANIN
+ Alexandra\nGroupe : 1A M\nSalle : 105\nRemarques : Sécurité TD 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T063000Z
+DTEND:20240917T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674521-3)
+SUMMARY:CM - S1 COM : Méthodologie \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 COM : Méthodologie \nPersonnel : MASSON
+ Sylvie\nGroupe : 1A M\nSalle : 105\nRemarques : Cours 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241001T063000Z
+DTEND:20241001T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673242-5)
+SUMMARY:TD - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : TD  2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241008T063000Z
+DTEND:20241008T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673202-6)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD MATHS 6/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241015T063000Z
+DTEND:20241015T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673371-7)
+SUMMARY:TP - S1 COM : Méthodologie \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 COM : Méthodologie \nPersonnel : MASSON
+ Sylvie\nGroupe : 1A M\nSalle : 105\nRemarques : TP COM 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241119T073000Z
+DTEND:20241119T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673284-12)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 105\nRemarques : OIS
+ TP 9/139-13 Hild \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241203T073000Z
+DTEND:20241203T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673345-14)
+SUMMARY:TP - S1 Conception des procédés I : DAO\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 Conception des procédés I : DAO\nGroupe : 1A
+ M\nSalle : 112 Salle info\nRemarques : DAO TP 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241210T073000Z
+DTEND:20241210T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673317-15)
+SUMMARY:TP - S1 TP Electricité - Electrotechnique\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 TP Electricité - Electrotechnique\nGroupe : 1A
+ M\nSalle : 010 TP Génie chimique\nRemarques : TP elec 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241217T073000Z
+DTEND:20241217T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673318-16)
+SUMMARY:TP - S1 TP Electricité - Electrotechnique\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 TP Electricité - Electrotechnique\nGroupe : 1A
+ M\nSalle : 010 TP Génie chimique\nRemarques : TP elec 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250121T073000Z
+DTEND:20250121T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673397-21)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques :
+ Réseau projet 39 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241022T070000Z
+DTEND:20241022T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (682204-8)
+SUMMARY:TP - S1 Saé 1.3 TP Chimie solutions\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 TP Chimie solutions\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 1A M\nSalle : 005 TP Chimie\nRemarques : TP CHIMIE
+ 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241126T084500Z
+DTEND:20241126T114500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673381-13)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:023 Hall standard\, 024 Salle de contrôle
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : 023 Hall standard\, 024 Salle de contrôle\nRemarques : 2/8
+ découverte installation \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T081000Z
+DTEND:20240917T094000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673771-3)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 OIS\nPersonnel : HILD Patrick\nGroupe : 1A
+ M\nSalle : 105\nRemarques : 4/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T081500Z
+DTEND:20240910T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673213-2)
+SUMMARY:CM - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A M\nSalle : 105\nRemarques : CM 1/7Atomistique \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241001T081500Z
+DTEND:20241001T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673217-5)
+SUMMARY:CM - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : 4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241008T081500Z
+DTEND:20241008T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673221-6)
+SUMMARY:CM - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nPersonnel :
+ CHAUMAT Helene\nGroupe : 1A M\nSalle : 105\nRemarques : CM 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241203T091500Z
+DTEND:20241203T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674999-14)
+SUMMARY:TD - S1 Conception des procédés I : Matériaux \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des procédés I : Matériaux \nGroupe :
+ 1A M\nSalle : 105\nRemarques : TD 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T110000Z
+DTEND:20240910T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673237-2)
+SUMMARY:CM - S1 Caractérisation fluides\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Caractérisation fluides\nPersonnel : GUILET
+ Richard\nGroupe : 1A M\nSalle : 105\nRemarques : CM 1/3 Caractérisation
+ Physico-Chimique des fluides \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T110000Z
+DTEND:20240917T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673227-3)
+SUMMARY:TD - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240924T110000Z
+DTEND:20240924T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673245-4)
+SUMMARY:TD - S1 Propriétés thermo\, 1A M
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S1 Propriétés thermo\nPersonnel : GERBAUD
+ Delphine\nGroupe : 1A M\nSalle : amphi GCGP\nRemarques : TD  Thermo 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241001T110000Z
+DTEND:20241001T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673219-5)
+SUMMARY:CM - S1 Conception des Procédés I : DT \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \nPersonnel :
+ VINCENT Sebastien\nGroupe : 1A M\nSalle : 105\nRemarques : DI 1/1 cours \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241008T110000Z
+DTEND:20241008T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673241-6)
+SUMMARY:TD - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : TD 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241015T110000Z
+DTEND:20241015T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673263-7)
+SUMMARY:TP - S1 Conception des Procédés I : DT \, 1A M
+LOCATION:001
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \nPersonnel :
+ ESTINGOY Jean-Philippe\nGroupe : 1A M\nSalle : 001\nRemarques : TP  DI 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241022T110000Z
+DTEND:20241022T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673192-8)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 OIS\nPersonnel : RICHARD Romain\nGroupe : 1A
+ M\nSalle : 105\nRemarques : 8/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241112T120000Z
+DTEND:20241112T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673310-11)
+SUMMARY:TD - S1 Saé 1.1 Conduite install. simple\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple\nGroupe : 1A
+ M\nSalle : 112 Salle info\nRemarques : 1/1  TD  présentation \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241119T120000Z
+DTEND:20241119T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675510-12)
+SUMMARY:CM - S1 Qualité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Qualité\nGroupe : 1A M\nSalle : 105\nRemarques :
+ CM 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241203T120000Z
+DTEND:20241203T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673326-14)
+SUMMARY:TD - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241210T120000Z
+DTEND:20241210T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673313-15)
+SUMMARY:TD - S1 Qualité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Qualité\nGroupe : 1A M\nSalle : 105\nRemarques :
+ TD 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241224T120000Z
+DTEND:20241224T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673393-17)
+SUMMARY:TP - S1 Saé 1.2 TP Technologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.2 TP Technologie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TP Robinets- exposé5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250114T120000Z
+DTEND:20250114T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673342-20)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques :
+ réseau projet 24 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241217T130000Z
+DTEND:20241217T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673336-16)
+SUMMARY:TP - S1 Saé 1.3 Dosage\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage\nGroupe : 1A M\nSalle : 005 TP
+ Chimie\nRemarques : TP 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241112T133000Z
+DTEND:20241112T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673398-11)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : 113 Salle info\nRemarques : 1/8 recherche bibliographique:
+ autonomieamenez votre ordinateur \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T124500Z
+DTEND:20240910T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673283-2)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD MATHS 1/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T124500Z
+DTEND:20240917T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673370-3)
+SUMMARY:TD - S1 COM : Méthodologie \, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 COM : Méthodologie \nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 114 Salle info\nRemarques : TD COM 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240924T124500Z
+DTEND:20240924T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673200-4)
+SUMMARY:CM - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : CM 2/4Electricité-Electrotechnique \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241001T124500Z
+DTEND:20241001T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673193-5)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 OIS\nPersonnel : BUCHOT Jean-Marie\nGroupe : 1A
+ M\nSalle : 105\nRemarques : TP 6/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241008T124500Z
+DTEND:20241008T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673204-6)
+SUMMARY:cours de soutien - S1 Mathématiques niveau 1 BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1 BP\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241015T124500Z
+DTEND:20241015T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673264-7)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : BORDEAU
+ Guillaume\nGroupe : 1A M\nSalle : 105\nRemarques : TD 5/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241022T124500Z
+DTEND:20241022T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673232-8)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : TD 6/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241119T134500Z
+DTEND:20241119T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673344-12)
+SUMMARY:TD - S1 Conception des procédés I : Matériaux \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des procédés I : Matériaux \nGroupe :
+ 1A M\nSalle : 105\nRemarques : TD 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241203T134500Z
+DTEND:20241203T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673324-14)
+SUMMARY:TD - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241210T134500Z
+DTEND:20241210T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673306-15)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD MATHS 15/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250121T134500Z
+DTEND:20250121T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676490-21)
+SUMMARY:TP - S1 Conception des procédés I : DAO\, 1A M
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S1 Conception des procédés I : DAO\nGroupe : 1A
+ M\nSalle : 113 Salle info\nRemarques : TP DAO 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240910T143000Z
+DTEND:20240910T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673188-2)
+SUMMARY:cours de soutien - S1 Transfert Thermique I BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I BP\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Accueil \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240917T143000Z
+DTEND:20240917T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673224-3)
+SUMMARY:TD - S1 Métrologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Métrologie\nPersonnel : ANDRIANTSIFERANA
+ Caroline\nGroupe : 1A M\nSalle : 105\nRemarques : TD Métrologie 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241001T143000Z
+DTEND:20241001T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673254-5)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Préparation 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241008T143000Z
+DTEND:20241008T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673255-6)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Préparation 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241022T143000Z
+DTEND:20241022T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674180-8)
+SUMMARY:Réunion - 1A\, 1A M
+LOCATION:amphi GCGP
+DESCRIPTION:Groupe : 1A\, 1A M\nSalle : amphi GCGP\nRemarques :
+ Information élections \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250114T153000Z
+DTEND:20250114T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673390-20)
+SUMMARY:cours de soutien - S1 Transfert Thermique I BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I BP\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241030T063000Z
+DTEND:20241030T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657880-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T063000Z
+DTEND:20241225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657891-17)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250101T063000Z
+DTEND:20250101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657892-18)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250226T063000Z
+DTEND:20250226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657896-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250416T053000Z
+DTEND:20250416T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250423T053000Z
+DTEND:20250423T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T054500Z
+DTEND:20240925T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673292-4)
+SUMMARY:Examen - Contrôle\, S1 Mécanique des Fluides I\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Mécanique des Fluides I\nPersonnel :
+ ESTINGOY Jean-Philippe\, GUILET Richard\nGroupe : 1A\, 1A M\nSalle :
+ Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T054500Z
+DTEND:20240925T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674775-4)
+SUMMARY:Examen - S1 Mécanique des Fluides I\, Surveillance 1/3 tps\, 1A\,
+ 1A M
+LOCATION:001
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\, Surveillance 1/3
+ tps\nPersonnel : DINIS Maria-Julia\nGroupe : 1A\, 1A M\nSalle : 001\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T054500Z
+DTEND:20241009T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673294-6)
+SUMMARY:Examen - Contrôle\, S1 Propriétés thermo\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Propriétés thermo\nPersonnel : GERBAUD
+ Delphine\, RAIMONDI Nathalie\nGroupe : 1A\, 1A M\nSalle : Salle Examen
+ Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T054500Z
+DTEND:20241009T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674781-6)
+SUMMARY:Examen - S1 Propriétés thermo\, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Propriétés thermo\, Surveillance 1/3
+ tps\nPersonnel : TAILLADE Stephanie\nGroupe : 1A\, 1A M\nSalle : Salle du Conseil
+ GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241106T064500Z
+DTEND:20241106T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674846-10)
+SUMMARY:Examen - Contrôle\, S1 Caractérisation fluides\, S1 Mécanique des
+ Fluides I\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Caractérisation fluides\, S1 Mécanique
+ des Fluides I\nPersonnel : DINIS Maria-Julia\nGroupe : 1A\, 1A M\nSalle
+ : Salle Examen Technopolis\nRemarques : Caracterisation des fluides (20
+ minutes) \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241106T064500Z
+DTEND:20241106T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675507-10)
+SUMMARY:Examen - S1 Caractérisation fluides\, S1 Mécanique des Fluides I\,
+ Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Caractérisation fluides\, S1 Mécanique des
+ Fluides I\, Surveillance 1/3 tps\nPersonnel : GUILET Richard\, VINCENT
+ Sebastien\nGroupe : 1A\, 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241127T064500Z
+DTEND:20241127T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674848-13)
+SUMMARY:Examen - Contrôle\, S1 Initiation Procédés et Bilans\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Initiation Procédés et Bilans\nGroupe
+ : 1A\, 1A M\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241211T064500Z
+DTEND:20241211T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675529-15)
+SUMMARY:Examen - Contrôle\, S1 Electricité\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Electricité\nGroupe : 1A\, 1A M\nSalle
+ : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241211T064500Z
+DTEND:20241211T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676027-15)
+SUMMARY:Examen - S1 Electricité\, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Electricité\, Surveillance 1/3 tps\nGroupe : 1A\,
+ 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T064500Z
+DTEND:20241225T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675530-17)
+SUMMARY:Examen - Contrôle\, S1 Chimie Génerale \, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Chimie Génerale \nGroupe : 1A\, 1A
+ M\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T064500Z
+DTEND:20241225T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676030-17)
+SUMMARY:Examen - S1 Chimie Génerale \, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Chimie Génerale \, Surveillance 1/3 tps\nGroupe :
+ 1A\, 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250115T064500Z
+DTEND:20250115T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673352-20)
+SUMMARY:Examen - Contrôle\, S1 Transfert Thermique I \, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Transfert Thermique I \nGroupe : 1A\,
+ 1A M\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250115T064500Z
+DTEND:20250115T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676702-20)
+SUMMARY:Examen - S1 Transfert Thermique I \, Surveillance 1/3 tps\, 1A\,
+ 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Transfert Thermique I \, Surveillance 1/3
+ tps\nGroupe : 1A\, 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250122T064500Z
+DTEND:20250122T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676033-21)
+SUMMARY:Examen - Contrôle\, S1 OIS\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 OIS\nGroupe : 1A\, 1A M\nSalle : Salle
+ Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250122T064500Z
+DTEND:20250122T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676564-21)
+SUMMARY:Examen - S1 OIS\, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 OIS\, Surveillance 1/3 tps\nGroupe : 1A\, 1A
+ M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240911T063000Z
+DTEND:20240911T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673196-2)
+SUMMARY:CM - S1 Caractérisation fluides\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Caractérisation fluides\nPersonnel : GUILET
+ Richard\nGroupe : 1A M\nSalle : 105\nRemarques : CM 2/3 Caractérisation
+ Physico-Chimique des fluides \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240918T063000Z
+DTEND:20240918T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673223-3)
+SUMMARY:TD - S1 Métrologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Métrologie\nPersonnel : ANDRIANTSIFERANA
+ Caroline\nGroupe : 1A M\nSalle : 105\nRemarques : TD Métrologie 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241002T063000Z
+DTEND:20241002T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673218-5)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : 3/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241016T063000Z
+DTEND:20241016T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673230-7)
+SUMMARY:TD - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241023T063000Z
+DTEND:20241023T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674798-8)
+SUMMARY:TP - S1 COM : Méthodologie \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 COM : Méthodologie \nPersonnel : MASSON
+ Sylvie\nGroupe : 1A M\nSalle : 105\nRemarques : TP COM 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241204T073000Z
+DTEND:20241204T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673206-14)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 14/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T074500Z
+DTEND:20240925T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673293-4)
+SUMMARY:Examen - Contrôle\, S1 Métrologie\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Métrologie\nPersonnel :
+ ANDRIANTSIFERANA Caroline\, RAIMONDI Nathalie\nGroupe : 1A\, 1A M\nSalle : Salle
+ Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T074500Z
+DTEND:20241009T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673800-6)
+SUMMARY:Examen - Contrôle\, S1 Mathématiques niveau 1\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Mathématiques niveau 1\nPersonnel :
+ BUCHOT Jean-Marie\, HILD Patrick\nGroupe : 1A\, 1A M\nSalle : Salle Examen
+ Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241106T084500Z
+DTEND:20241106T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674847-10)
+SUMMARY:Examen - Contrôle\, S1 Chimie Génerale \, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Chimie Génerale \nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A\, 1A M\nSalle : Salle Examen
+ Technopolis\nRemarques : +Arthur \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241127T084500Z
+DTEND:20241127T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674849-13)
+SUMMARY:Examen - Contrôle\, S1 Conception des Procédés I : DT \, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Conception des Procédés I : DT
+ \nGroupe : 1A\, 1A M\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T084500Z
+DTEND:20241225T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675531-17)
+SUMMARY:Examen - Contrôle\, S1 Mathématiques niveau 1\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Mathématiques niveau 1\nGroupe : 1A\,
+ 1A M\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250115T084500Z
+DTEND:20250115T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673396-20)
+SUMMARY:Examen - Contrôle\, S1 Electricité\, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Electricité\nGroupe : 1A\, 1A M\nSalle
+ : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250122T084500Z
+DTEND:20250122T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676034-21)
+SUMMARY:Examen - Contrôle\, S1 Anglais : Ecrits \, 1A\, 1A M
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S1 Anglais : Ecrits \nGroupe : 1A\, 1A
+ M\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T080000Z
+DTEND:20240925T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674776-4)
+SUMMARY:Examen - S1 Métrologie\, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:001
+DESCRIPTION:Matière : S1 Métrologie\, Surveillance 1/3 tps\nPersonnel :
+ TRIQUET Thibaut\nGroupe : 1A\, 1A M\nSalle : 001\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T080000Z
+DTEND:20241009T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674782-6)
+SUMMARY:Examen - S1 Mathématiques niveau 1\, Surveillance 1/3 tps\, 1A\,
+ 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\, Surveillance 1/3
+ tps\nPersonnel : MAZOIN Jean-Francois\nGroupe : 1A\, 1A M\nSalle : Salle du
+ Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241106T090000Z
+DTEND:20241106T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675508-10)
+SUMMARY:Examen - S1 Chimie Génerale \, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Chimie Génerale \, Surveillance 1/3
+ tps\nPersonnel : BORDEAU Guillaume\nGroupe : 1A\, 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241120T090000Z
+DTEND:20241120T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673322-12)
+SUMMARY:TD - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241127T090000Z
+DTEND:20241127T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675614-13)
+SUMMARY:Examen - S1 Conception des Procédés I : DT \, Surveillance 1/3
+ tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \, Surveillance
+ 1/3 tps\nGroupe : 1A\, 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T090000Z
+DTEND:20241225T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676031-17)
+SUMMARY:Examen - S1 Mathématiques niveau 1\, Surveillance 1/3 tps\, 1A\,
+ 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\, Surveillance 1/3
+ tps\nGroupe : 1A\, 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250115T090000Z
+DTEND:20250115T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676703-20)
+SUMMARY:Examen - S1 Electricité\, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Electricité\, Surveillance 1/3 tps\nGroupe : 1A\,
+ 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250122T090000Z
+DTEND:20250122T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676704-21)
+SUMMARY:Examen - S1 Anglais : Ecrits \, Surveillance 1/3 tps\, 1A\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Anglais : Ecrits \, Surveillance 1/3 tps\nGroupe
+ : 1A\, 1A M\nSalle : Salle du Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240911T081500Z
+DTEND:20240911T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673236-2)
+SUMMARY:CM - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : CM 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240918T081500Z
+DTEND:20240918T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673277-3)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A M\nSalle : 105\nRemarques : TD 2/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241002T081500Z
+DTEND:20241002T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674520-5)
+SUMMARY:TD - S1 Propriétés thermo\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Propriétés thermo\nPersonnel : TAILLADE
+ Stephanie\nGroupe : 1A M\nSalle : 105\nRemarques : TD  Thermo 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241016T081500Z
+DTEND:20241016T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678964-7)
+SUMMARY:CM - S1 Portfolio 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Portfolio 1\nPersonnel : GHOSN Catherine\nGroupe
+ : 1A M\nSalle : 105\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241204T091500Z
+DTEND:20241204T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673329-14)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 9/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241211T091500Z
+DTEND:20241211T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675963-15)
+SUMMARY:TP - S1 Qualité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Qualité\nGroupe : 1A M\nSalle : 105\nRemarques :
+ TD 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240911T110000Z
+DTEND:20240911T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673366-2)
+SUMMARY:TD - S1 Caractérisation fluides\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Caractérisation fluides\nPersonnel : GUILET
+ Richard\nGroupe : 1A M\nSalle : 105\nRemarques : TD 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240918T110000Z
+DTEND:20240918T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673199-3)
+SUMMARY:CM - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : CM 1/4Electricité-Electrotechnique \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T110000Z
+DTEND:20240925T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673260-4)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Bases BP\, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases BP\nPersonnel : RICHARD
+ Romain\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP  MF 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T110000Z
+DTEND:20240925T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673279-4)
+SUMMARY:TP - S1 Saé 1.1 TP Bases \, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases \nPersonnel : MAZOIN
+ Jean-Francois\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP  MF 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241002T110000Z
+DTEND:20241002T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673257-5)
+SUMMARY:TP - S1 Saé 1.3 TP Chimie solutions\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 TP Chimie solutions\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 1A M\nSalle : 005 TP Chimie\nRemarques : TP CHIMIE
+ 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T110000Z
+DTEND:20241009T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674396-6)
+SUMMARY:TP - S1 Saé 1.1 TP Bases \, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases \nPersonnel : MAZOIN
+ Jean-Francois\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP  MF 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241016T110000Z
+DTEND:20241016T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673267-7)
+SUMMARY:CM - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : CM 6/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241023T110000Z
+DTEND:20241023T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674524-8)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD 10/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241113T120000Z
+DTEND:20241113T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674799-11)
+SUMMARY:TP - S1 COM :Théorie et pratique \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 COM :Théorie et pratique \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TP COM 2 et 3/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241120T120000Z
+DTEND:20241120T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675001-12)
+SUMMARY:TD - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nGroupe : 1A
+ M\nSalle : 105\nRemarques : TD 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241127T120000Z
+DTEND:20241127T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673233-13)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 8/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241204T120000Z
+DTEND:20241204T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673374-14)
+SUMMARY:TP - S1 PPP\, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 PPP\nGroupe : 1A M\nSalle : 114 Salle
+ info\nRemarques : TP PPP 2/5 et 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241211T120000Z
+DTEND:20241211T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673375-15)
+SUMMARY:TP - S1 COM :Théorie et pratique \, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S1 COM :Théorie et pratique \nGroupe : 1A M\nSalle :
+ 114 Salle info\nRemarques : TP 4/9 et 5/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241218T120000Z
+DTEND:20241218T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673231-16)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Chimie Génerale \nGroupe : 1A M\nSalle : Salle du
+ Conseil GCGP\nRemarques : TD 11/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T120000Z
+DTEND:20241225T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676487-17)
+SUMMARY:TP - S1 COM :Théorie et pratique \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 COM :Théorie et pratique \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TP6/9 et 7/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250115T120000Z
+DTEND:20250115T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673340-20)
+SUMMARY:TP - S1 TP Electricité - Electrotechnique\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 TP Electricité - Electrotechnique\nPersonnel :
+ GRISERI Virginie\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques
+ : TP elec 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250122T120000Z
+DTEND:20250122T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673338-21)
+SUMMARY:TP - S1 Saé 1.2 TP Technologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.2 TP Technologie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TP Compresseur-exposé12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240911T124500Z
+DTEND:20240911T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673246-2)
+SUMMARY:TD - S1 Propriétés thermo\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Propriétés thermo\nPersonnel : GERBAUD
+ Delphine\nGroupe : 1A M\nSalle : 105\nRemarques : TD  Thermo 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240918T124500Z
+DTEND:20240918T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673209-3)
+SUMMARY:TD - S1 Saé 1.3 Dosage\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage\nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A M\nSalle : 105\nRemarques : 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241016T124500Z
+DTEND:20241016T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673303-7)
+SUMMARY:TD - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : TD   5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241023T124500Z
+DTEND:20241023T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673262-8)
+SUMMARY:TP - S1 Conception des Procédés I : DT \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \nPersonnel :
+ GERBAUD Delphine\nGroupe : 1A M\nSalle : 105\nRemarques : TP  DI  5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241120T134500Z
+DTEND:20241120T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674884-12)
+SUMMARY:TD - S1 COM :Théorie et pratique \, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 COM :Théorie et pratique \nGroupe : 1A M\nSalle :
+ 112 Salle info\nRemarques : TD 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241127T134500Z
+DTEND:20241127T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673373-13)
+SUMMARY:TP - S1 COM :Théorie et pratique \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 COM :Théorie et pratique \nGroupe : 1A M\nSalle :
+ 105\nRemarques : 1/9 TP \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241218T134500Z
+DTEND:20241218T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673339-16)
+SUMMARY:TD - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 5/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241106T151500Z
+DTEND:20241106T171500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674519-10)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241113T151500Z
+DTEND:20241113T171500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674570-11)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241204T151500Z
+DTEND:20241204T171500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674573-14)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241211T151500Z
+DTEND:20241211T171500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674574-15)
+SUMMARY:travail libre - 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle : Salle du
+ Conseil GCGP\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240911T143000Z
+DTEND:20240911T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673354-2)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240925T143000Z
+DTEND:20240925T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673355-4)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241002T143000Z
+DTEND:20241002T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674515-5)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241009T143000Z
+DTEND:20241009T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674516-6)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241016T143000Z
+DTEND:20241016T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674517-7)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241023T143000Z
+DTEND:20241023T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674518-8)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241120T153000Z
+DTEND:20241120T173000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674571-12)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241127T153000Z
+DTEND:20241127T173000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674572-13)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241218T153000Z
+DTEND:20241218T173000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674575-16)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241225T153000Z
+DTEND:20241225T173000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674576-17)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Personnel : MASSON Sylvie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250115T153000Z
+DTEND:20250115T173000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673356-20)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Groupe : 1A M\nSalle : 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250122T153000Z
+DTEND:20250122T173000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673357-21)
+SUMMARY:travail libre - 1A M
+LOCATION:105
+DESCRIPTION:Groupe : 1A M\nSalle : 105\nRemarques : FLE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241003T053000Z
+DTEND:20241003T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678717-5)
+SUMMARY:Réunion - 1A\, 1A M\, 2A\, 3A
+LOCATION:
+DESCRIPTION:Personnel : ANDRIANTSIFERANA Caroline\, BAILLERES Nicolas\,
+ BAUDOIN Fulbert\, BORDEAU Guillaume\, BUCHOT Jean-Marie\, BUMBER Ana\,
+ CHAUMAT Helene\, DINIS Maria-Julia\, ESTINGOY Jean-Philippe\, FOUCHER
+ Laurent\, FRANKENBERG Eric\, GERBAUD Delphine\, GHOSN Catherine\, GUILET
+ Richard\, HANIN Alexandra\, HILD Patrick\, LASBLEIZ Arthur\, LE SAUZE
+ Nathalie\, MANERO Marie-Helene\, MAZOIN Jean-Francois\, PAGES Anne\, RAIMONDI
+ Nathalie\, RICHARD Romain\, TAILLADE Stephanie\, TEUMA Emmanuelle\,
+ TRIQUET Thibaut\, VINCENT Sebastien\nGroupe : 1A\, 1A M\, 2A\, 3A\nRemarques
+ : Journée Transitions Ecologique et Sociétale \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241031T063000Z
+DTEND:20241031T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657881-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241226T063000Z
+DTEND:20241226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250102T063000Z
+DTEND:20250102T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250227T063000Z
+DTEND:20250227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657897-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250417T053000Z
+DTEND:20250417T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250424T053000Z
+DTEND:20250424T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250501T053000Z
+DTEND:20250501T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657909-35)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250508T053000Z
+DTEND:20250508T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657910-36)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250529T053000Z
+DTEND:20250529T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657911-39)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241128T064500Z
+DTEND:20241128T081500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673380-13)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : Salle du Conseil GCGP\nRemarques : 3/8  Réflexion/Risques et
+ procéduresautonomie \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T060000Z
+DTEND:20240912T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673276-2)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A M\nSalle : 105\nRemarques : TD 1/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240919T060000Z
+DTEND:20240919T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673399-3)
+SUMMARY:TD - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240926T060000Z
+DTEND:20240926T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673240-4)
+SUMMARY:CM - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : CM 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241010T060000Z
+DTEND:20241010T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673215-6)
+SUMMARY:CM - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : CM 5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241017T060000Z
+DTEND:20241017T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673216-7)
+SUMMARY:CM - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : CM 7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241024T060000Z
+DTEND:20241024T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673304-8)
+SUMMARY:TD - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : TD   6/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241114T070000Z
+DTEND:20241114T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673307-11)
+SUMMARY:CM - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 1A M\nSalle : 105\nRemarques : 1/3 cours \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241114T070000Z
+DTEND:20241114T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673361-11)
+SUMMARY:TP - S1 Saé 1.1 TP Bases \, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases \nPersonnel : MAZOIN
+ Jean-Francois\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP Bases
+ Evaluation \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241212T070000Z
+DTEND:20241212T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673325-15)
+SUMMARY:TD - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241226T070000Z
+DTEND:20241226T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675966-17)
+SUMMARY:TP - S1 Conception des procédés I : DAO\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 Conception des procédés I : DAO\nGroupe : 1A
+ M\nSalle : 112 Salle info\nRemarques : TP DAO 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241121T071500Z
+DTEND:20241121T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674844-12)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A\,
+ 1A M
+LOCATION:
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A\, 1A M\nRemarques : Ateliers climat \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241219T073000Z
+DTEND:20241219T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673335-16)
+SUMMARY:TP - S1 Saé 1.1 Conduite install. simple\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard\, 114 Salle info
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple\nGroupe : 1A
+ M\nSalle : 022 Hall standard\, 023 Hall standard\, 114 Salle
+ info\nRemarques : Evaluation TP \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241128T083000Z
+DTEND:20241128T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673376-13)
+SUMMARY:TD - S1 Qualité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Qualité\nGroupe : 1A M\nSalle : 105\nRemarques :
+ 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T074500Z
+DTEND:20240912T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673208-2)
+SUMMARY:CM - S1 Métrologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Métrologie\nPersonnel : ANDRIANTSIFERANA
+ Caroline\nGroupe : 1A M\nSalle : 105\nRemarques : CM 2/2 Métrologie \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240919T074500Z
+DTEND:20240919T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673229-3)
+SUMMARY:TD - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240926T074500Z
+DTEND:20240926T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673239-4)
+SUMMARY:CM - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : CM 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241010T074500Z
+DTEND:20241010T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673235-6)
+SUMMARY:TD - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : TD  4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241017T074500Z
+DTEND:20241017T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673205-7)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD 8/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241024T074500Z
+DTEND:20241024T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673312-8)
+SUMMARY:TD - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : TD 7/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241114T084500Z
+DTEND:20241114T101500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673309-11)
+SUMMARY:CM - S1 Conception des procédés I : Matériaux \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Conception des procédés I : Matériaux \nPersonnel
+ : TAILLADE Stephanie\nGroupe : 1A M\nSalle : 105\nRemarques : 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241205T084500Z
+DTEND:20241205T101500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673377-14)
+SUMMARY:TD - S1 Qualité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Qualité\nGroupe : 1A M\nSalle : 105\nRemarques :
+ 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241212T084500Z
+DTEND:20241212T101500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673321-15)
+SUMMARY:TD - S1 Saé 1.2 Description réseaux utilités\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.2 Description réseaux utilités\nGroupe : 1A
+ M\nSalle : 105\nRemarques : Prsésentation Réseau TD 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T093000Z
+DTEND:20240912T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673222-2)
+SUMMARY:TD - S1 Métrologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Métrologie\nPersonnel : ANDRIANTSIFERANA
+ Caroline\nGroupe : 1A M\nSalle : 105\nRemarques : TD Métrologie 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241114T103000Z
+DTEND:20241114T120000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673269-11)
+SUMMARY:CM - S1 Qualité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Qualité\nGroupe : 1A M\nSalle : 105\nRemarques :
+ CM1/3Qualité \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240905T110000Z
+DTEND:20240905T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673401-1)
+SUMMARY:Réunion - 1A\, 1A M
+LOCATION:
+DESCRIPTION:Groupe : 1A\, 1A M\nRemarques : BDE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240919T110000Z
+DTEND:20240919T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673281-3)
+SUMMARY:TP - S1 Saé 1.1 TP Prop matière\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop matière\nPersonnel : MAZOIN
+ Jean-Francois\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques : TP 
+ PROP MAT 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240919T110000Z
+DTEND:20240919T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673287-3)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Prop. matière BP\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop. matière BP\nPersonnel : HANIN
+ Alexandra\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques : TP 
+ PROP MAT 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240926T110000Z
+DTEND:20240926T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673261-4)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Bases BP\, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases BP\nPersonnel : TAILLADE
+ Stephanie\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP  MF3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240926T110000Z
+DTEND:20240926T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673280-4)
+SUMMARY:TP - S1 Saé 1.1 TP Bases \, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases \nPersonnel : RICHARD
+ Romain\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP  MF 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241010T110000Z
+DTEND:20241010T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673258-6)
+SUMMARY:TP - S1 Saé 1.3 TP Chimie solutions\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 TP Chimie solutions\nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 005 TP Chimie\nRemarques : TP CHIMIE
+ 3/6AL \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241017T110000Z
+DTEND:20241017T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673362-7)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Prop. matière BP\, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop. matière BP\nPersonnel : MAZOIN
+ Jean-Francois\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP 
+ PROP MAT 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241017T110000Z
+DTEND:20241017T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673363-7)
+SUMMARY:TP - S1 Saé 1.1 TP Prop matière\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop matière\nGroupe : 1A M\nSalle :
+ 010 TP Génie chimique\nRemarques : TP Prop Mat 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241024T110000Z
+DTEND:20241024T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674395-8)
+SUMMARY:TP - S1 Saé 1.1 TP Bases \, 1A M
+LOCATION:022 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 TP Bases \nPersonnel : ESTINGOY
+ Jean-Philippe\nGroupe : 1A M\nSalle : 022 Hall standard\nRemarques : TP  5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241107T120000Z
+DTEND:20241107T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673386-10)
+SUMMARY:TP - S1 Saé 1.1 TP Prop matière\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop matière\nGroupe : 1A M\nSalle :
+ 010 TP Génie chimique\nRemarques : Evalution \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241114T120000Z
+DTEND:20241114T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673300-11)
+SUMMARY:TP - S1 Saé 1.3 TP Chimie solutions\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 TP Chimie solutions\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 1A M\nSalle : 005 TP Chimie\nRemarques : Evaluation \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241128T120000Z
+DTEND:20241128T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673327-13)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 4/8 
+ finalisation procédures et  mise en oeuvre \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241205T120000Z
+DTEND:20241205T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673316-14)
+SUMMARY:TP - S1 TP Electricité - Electrotechnique\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 TP Electricité - Electrotechnique\nGroupe : 1A
+ M\nSalle : 010 TP Génie chimique\nRemarques : TP elec 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241212T120000Z
+DTEND:20241212T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673347-15)
+SUMMARY:TP - S1 Saé 1.3 Dosage\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage\nGroupe : 1A M\nSalle : 005 TP
+ Chimie\nRemarques : TP 2/3YZ \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241226T120000Z
+DTEND:20241226T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673333-17)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : Shéma
+ elec7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241121T121500Z
+DTEND:20241121T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674845-12)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A\,
+ 1A M
+LOCATION:
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A\, 1A M\nRemarques : Ateliers climat \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250116T123000Z
+DTEND:20250116T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673350-20)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : Salle du Conseil GCGP\nRemarques : Biblio compresseurs8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240912T120000Z
+DTEND:20240912T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673212-2)
+SUMMARY:TP - S1 OIS\, 1A A1\, 1A A2\, 1A B1\, 1A B2\, 1A C1\, 1A C2\, 1A
+ D1\, 1A D2\, 1A M
+LOCATION:112 Salle info\, 113 Salle info\, 114 Salle info
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A A1\, 1A A2\, 1A B1\, 1A B2\, 1A
+ C1\, 1A C2\, 1A D1\, 1A D2\, 1A M\nSalle : 112 Salle info\, 113 Salle
+ info\, 114 Salle info\nRemarques : TP 2/15 AUTONOMIE  (à distance) TEST \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241219T130000Z
+DTEND:20241219T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673320-16)
+SUMMARY:TP - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:023 Hall standard\, 024 Salle de contrôle
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 023 Hall standard\, 024 Salle de contrôle\nRemarques :
+ Réseau TP1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241128T133000Z
+DTEND:20241128T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675594-13)
+SUMMARY:TP - S1 Saé 1.1 Conduite install. simple\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple\nGroupe : 1A
+ M\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 4/8 
+ finalisation procédures et  mise en oeuvre \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241226T134500Z
+DTEND:20241226T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673323-17)
+SUMMARY:TD - S1 Transfert Thermique I \, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Transfert Thermique I \nGroupe : 1A M\nSalle :
+ Salle du Conseil GCGP\nRemarques : TD 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241128T151500Z
+DTEND:20241128T164500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673391-13)
+SUMMARY:TD - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD  7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241205T151500Z
+DTEND:20241205T164500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673392-14)
+SUMMARY:cours de soutien - S1 Electricité BP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité BP\nGroupe : 1A M\nSalle :
+ 105\nRemarques : Soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241101T063000Z
+DTEND:20241101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657882-9)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241227T063000Z
+DTEND:20241227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250103T063000Z
+DTEND:20250103T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250228T063000Z
+DTEND:20250228T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657898-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250418T053000Z
+DTEND:20250418T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250425T053000Z
+DTEND:20250425T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250530T053000Z
+DTEND:20250530T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657912-39)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241025T060000Z
+DTEND:20241025T070000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673256-8)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle : 112
+ Salle info\nRemarques : Préparation 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241122T070000Z
+DTEND:20241122T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673301-12)
+SUMMARY:projet tutoré - S1 Saé 1.3 Dosage PRJ\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 Saé 1.3 Dosage PRJ\nGroupe : 1A M\nSalle : 112
+ Salle info\nRemarques : Prépara des projets de chimie1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T063000Z
+DTEND:20240913T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673225-2)
+SUMMARY:CM - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : CM 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T063000Z
+DTEND:20240920T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673238-3)
+SUMMARY:CM - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : CM 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240927T063000Z
+DTEND:20240927T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673299-4)
+SUMMARY:TD - S1 Propriétés thermo\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Propriétés thermo\nPersonnel : TAILLADE
+ Stephanie\nGroupe : 1A M\nSalle : 105\nRemarques : TD  Thermo 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241004T063000Z
+DTEND:20241004T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673368-5)
+SUMMARY:TP - S1 COM : Méthodologie \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 COM : Méthodologie \nPersonnel : MASSON
+ Sylvie\nGroupe : 1A M\nSalle : 105\nRemarques : TP COM 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241011T063000Z
+DTEND:20241011T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673274-6)
+SUMMARY:TP - S1 Conception des Procédés I : DT \, 1A M
+LOCATION:001
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \nPersonnel :
+ TAILLADE Stephanie\nGroupe : 1A M\nSalle : 001\nRemarques : TP  DI 2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241018T063000Z
+DTEND:20241018T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673302-7)
+SUMMARY:TD - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nPersonnel :
+ GERBAUD Delphine\nGroupe : 1A M\nSalle : 105\nRemarques : TD   2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241206T073000Z
+DTEND:20241206T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673285-14)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 105\nRemarques : OIS
+ T P 11/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241220T073000Z
+DTEND:20241220T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673388-16)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TD MATHS 16/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241227T073000Z
+DTEND:20241227T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673195-17)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 112 Salle
+ info\nRemarques : OIS TP 14/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250117T073000Z
+DTEND:20250117T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673394-20)
+SUMMARY:TP - S1 Saé 1.2 TP Technologie\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.2 TP Technologie\nGroupe : 1A M\nSalle :
+ 105\nRemarques : TP Pompes-exposé7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250124T073000Z
+DTEND:20250124T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673395-21)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : Salle du Conseil GCGP\nRemarques : Finalisation10 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241025T070000Z
+DTEND:20241025T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (682196-8)
+SUMMARY:TP - S1 Saé 1.3 TP Chimie solutions\, 1A M
+LOCATION:005 TP Chimie
+DESCRIPTION:Matière : S1 Saé 1.3 TP Chimie solutions\nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 005 TP Chimie\nRemarques : TP CHIMIE
+ 5/6AL \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250124T083000Z
+DTEND:20250124T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677064-21)
+SUMMARY:cours de soutien - S1 Sae 1.2 Description réseaux utilités PRJ\,
+ 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : Salle du Conseil GCGP\nRemarques : soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241129T090000Z
+DTEND:20241129T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673286-13)
+SUMMARY:TP - Contrôle\, S1 OIS\, 1A M
+LOCATION:114 Salle info
+DESCRIPTION:Matière : Contrôle\, S1 OIS\nGroupe : 1A M\nSalle : 114 Salle
+ info\nRemarques : partiel \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T081500Z
+DTEND:20240913T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673364-2)
+SUMMARY:TD - S1 Sécurité-Qualité-Environnement\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Sécurité-Qualité-Environnement\nPersonnel : HANIN
+ Alexandra\nGroupe : 1A M\nSalle : 105\nRemarques : Sécurité TD 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T081500Z
+DTEND:20240920T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673272-3)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD MATHS 3/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240927T081500Z
+DTEND:20240927T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673191-4)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 113 Salle
+ info\nRemarques : TP 5/15 Autonomie \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241011T081500Z
+DTEND:20241011T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673248-6)
+SUMMARY:TD - S1 Mathématiques niveau 1\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mathématiques niveau 1\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 1A M\nSalle : 105\nRemarques : TD 7/16 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241018T081500Z
+DTEND:20241018T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673369-7)
+SUMMARY:TP - S1 PPP\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 PPP\nPersonnel : GHOSN Catherine\nGroupe : 1A
+ M\nSalle : 105\nRemarques : TP PPP 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241206T091500Z
+DTEND:20241206T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675000-14)
+SUMMARY:TP - S1 Conception des procédés I : DAO\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 Conception des procédés I : DAO\nGroupe : 1A
+ M\nSalle : 112 Salle info\nRemarques : DAO TP 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241220T091500Z
+DTEND:20241220T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675965-16)
+SUMMARY:TP - S1 Conception des procédés I : DAO\, 1A M
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S1 Conception des procédés I : DAO\nGroupe : 1A
+ M\nSalle : 113 Salle info\nRemarques : TP DAO 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241227T091500Z
+DTEND:20241227T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675967-17)
+SUMMARY:TP - S1 OIS\, 1A M
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S1 OIS\nGroupe : 1A M\nSalle : 112 Salle
+ info\nRemarques : OIS TP 15/15 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T110000Z
+DTEND:20240913T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673214-2)
+SUMMARY:CM - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : TEUMA
+ Emmanuelle\nGroupe : 1A M\nSalle : 105\nRemarques : CM 2/7Atomistique \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T110000Z
+DTEND:20240920T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673244-3)
+SUMMARY:CM - S1 Propriétés thermo\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Propriétés thermo\nPersonnel : GERBAUD
+ Delphine\nGroupe : 1A M\nSalle : 105\nRemarques : Cours 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240927T110000Z
+DTEND:20240927T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673251-4)
+SUMMARY:TP - S1 Saé 1.1 TP Prop matière\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop matière\nPersonnel : GUILET
+ Richard\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques : TP Prop
+ Mat 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240927T110000Z
+DTEND:20240927T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673288-4)
+SUMMARY:cours de soutien - S1 Saé 1.1 TP Prop. matière BP\, 1A M
+LOCATION:010 TP Génie chimique
+DESCRIPTION:Matière : S1 Saé 1.1 TP Prop. matière BP\nPersonnel : HANIN
+ Alexandra\nGroupe : 1A M\nSalle : 010 TP Génie chimique\nRemarques : TP 
+ PROP MAT 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241004T110000Z
+DTEND:20241004T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673220-5)
+SUMMARY:CM - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nPersonnel :
+ CHAUMAT Helene\nGroupe : 1A M\nSalle : 105\nRemarques : CM1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241011T110000Z
+DTEND:20241011T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673385-6)
+SUMMARY:TD - S1 Mécanique des Fluides I\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Mécanique des Fluides I\nPersonnel : DINIS
+ Maria-Julia\nGroupe : 1A M\nSalle : 105\nRemarques : TD 6/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241018T110000Z
+DTEND:20241018T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673252-7)
+SUMMARY:TP - S1 Conception des Procédés I : DT \, 1A M
+LOCATION:001
+DESCRIPTION:Matière : S1 Conception des Procédés I : DT \nPersonnel :
+ GERBAUD Delphine\nGroupe : 1A M\nSalle : 001\nRemarques : TP  DI 4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241025T110000Z
+DTEND:20241025T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674525-8)
+SUMMARY:TD - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nPersonnel :
+ GERBAUD Delphine\nGroupe : 1A M\nSalle : Salle du Conseil GCGP\nRemarques : TD
+   4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241115T120000Z
+DTEND:20241115T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673315-11)
+SUMMARY:CM - S1 Transfert Thermique I \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Transfert Thermique I \nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 1A M\nSalle : 105\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241206T120000Z
+DTEND:20241206T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673328-14)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 6/8 
+ Finalisation Essais \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241213T120000Z
+DTEND:20241213T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673382-15)
+SUMMARY:projet tutoré - S1 Saé 1.1 Conduite install. simple PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple PRJ\nGroupe : 1A
+ M\nSalle : 105\nRemarques : 8/8  finalisation \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241220T120000Z
+DTEND:20241220T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673351-16)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 105\nRemarques : Projet 12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250117T120000Z
+DTEND:20250117T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676489-20)
+SUMMARY:projet tutoré - S1 Sae 1.2 Description réseaux utilités PRJ\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Sae 1.2 Description réseaux utilités PRJ\nGroupe
+ : 1A M\nSalle : 105\nRemarques : Schema autocad \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250124T120000Z
+DTEND:20250124T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676488-21)
+SUMMARY:projet tutoré - S1 Portfolio 1\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Portfolio 1\nGroupe : 1A M\nSalle : Salle du
+ Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20250124T120000Z
+DTEND:20250124T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677065-21)
+SUMMARY:cours de soutien - S1 Portfolio 1\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Portfolio 1\nGroupe : 1A M\nSalle : Salle du
+ Conseil GCGP\nRemarques : soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241129T123000Z
+DTEND:20241129T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673226-13)
+SUMMARY:Atelier - 1A M
+LOCATION:
+DESCRIPTION:Groupe : 1A M\nRemarques : Journée des métiers \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241206T133000Z
+DTEND:20241206T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675604-14)
+SUMMARY:TP - S1 Saé 1.1 Conduite install. simple\, 1A M
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S1 Saé 1.1 Conduite install. simple\nGroupe : 1A
+ M\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 6/8 
+ Finalisation Essais \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240913T124500Z
+DTEND:20240913T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673197-2)
+SUMMARY:CM - S1 Caractérisation fluides\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Caractérisation fluides\nPersonnel : GUILET
+ Richard\nGroupe : 1A M\nSalle : 105\nRemarques : CM 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T124500Z
+DTEND:20240920T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673265-3)
+SUMMARY:CM - S1 Chimie Génerale \, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Chimie Génerale \nPersonnel : LASBLEIZ
+ Arthur\nGroupe : 1A M\nSalle : 105\nRemarques : CM 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241004T124500Z
+DTEND:20241004T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673250-5)
+SUMMARY:CM - S1 Electricité\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Electricité\nPersonnel : BAUDOIN Fulbert\nGroupe
+ : 1A M\nSalle : 105\nRemarques : CM 4/4Electricité-Electrotechnique \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241011T124500Z
+DTEND:20241011T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673268-6)
+SUMMARY:TD - S1 Initiation Procédés et Bilans\, 1A M
+LOCATION:105
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\nPersonnel :
+ TAILLADE Stephanie\nGroupe : 1A M\nSalle : 105\nRemarques : TD   1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241018T124500Z
+DTEND:20241018T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673211-7)
+SUMMARY:TD - S1 PPP\, 1A M
+LOCATION:004
+DESCRIPTION:Matière : S1 PPP\nPersonnel : PAULINO Cedric\nGroupe : 1A
+ M\nSalle : 004\nRemarques : TD 1/1  PPP \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20241122T134500Z
+DTEND:20241122T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675002-12)
+SUMMARY:cours de soutien - S1 Initiation Procédés et Bilans BP\, 1A M
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans BP\nGroupe : 1A
+ M\nSalle : Salle du Conseil GCGP\nRemarques : soutien \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125400Z
+DTSTART:20240920T143000Z
+DTEND:20240920T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673296-3)
+SUMMARY:cours de soutien - S1 Métrologie BP\, 1A M
+LOCATION:
+DESCRIPTION:Matière : S1 Métrologie BP\nPersonnel : ANDRIANTSIFERANA
+ Caroline\nGroupe : 1A M\nRemarques : SoutienAller voir Mme Andriantsiferana à
+ son bureau \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,3925 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241028T063000Z
+DTEND:20241028T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657878-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T063000Z
+DTEND:20241111T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657893-11)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241223T063000Z
+DTEND:20241223T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241230T063000Z
+DTEND:20241230T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250224T063000Z
+DTEND:20250224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657894-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250414T053000Z
+DTEND:20250414T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657907-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250421T053000Z
+DTEND:20250421T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657908-34)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250609T053000Z
+DTEND:20250609T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657913-41)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T060000Z
+DTEND:20241021T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670052-8)
+SUMMARY:TD - Management des équipes\, GP5F-GEMA
+LOCATION:A5
+DESCRIPTION:Matière : Management des équipes\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5F-GEMA\nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T070000Z
+DTEND:20241125T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670067-13)
+SUMMARY:CM - Gestion des PMO\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Gestion des PMO\nPersonnel : LOUP Stephanie\nGroupe
+ : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T063000Z
+DTEND:20240909T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661406-2)
+SUMMARY:Réunion - GP5E-GEMA\, GP5F-GEMA
+LOCATION:A5
+DESCRIPTION:Personnel : LOCHE Sophie\, SOMMER Mael\nGroupe : GP5E-GEMA\,
+ GP5F-GEMA\nSalle : A5\nRemarques : Rentrée du BUT3 GEMA \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T073000Z
+DTEND:20240923T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670011-4)
+SUMMARY:TD - Durabilité des PMO\, GP5F-GEMA
+LOCATION:A2\, C9
+DESCRIPTION:Matière : Durabilité des PMO\nPersonnel : FRONTY Juliette\,
+ GATIGNON TURNAU Anne-Laure\nGroupe : GP5F-GEMA\nSalle : A2\, C9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T073000Z
+DTEND:20241021T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670011-8)
+SUMMARY:TD - Durabilité des PMO\, GP5F-GEMA
+LOCATION:C9
+DESCRIPTION:Matière : Durabilité des PMO\nPersonnel : Intervenant GEAP
+ 3\nGroupe : GP5F-GEMA\nSalle : C9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T083000Z
+DTEND:20241209T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670092-15)
+SUMMARY:TD - Gestion des PMO\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Gestion des PMO\nPersonnel : TERESI Laurent\nGroupe
+ : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250106T083000Z
+DTEND:20250106T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670092-19)
+SUMMARY:TD - Gestion des PMO\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Gestion des PMO\nPersonnel : TERESI Laurent\nGroupe
+ : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T090000Z
+DTEND:20240909T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-2)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T090000Z
+DTEND:20240916T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-3)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T090000Z
+DTEND:20240923T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-4)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T090000Z
+DTEND:20240930T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-5)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T090000Z
+DTEND:20241007T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-6)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241014T090000Z
+DTEND:20241014T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-7)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T090000Z
+DTEND:20241021T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-8)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241104T100000Z
+DTEND:20241104T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671605-10)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : BOUDOU Anne-Severine\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T100000Z
+DTEND:20241118T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672648-12)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : MALAS Ziad\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T100000Z
+DTEND:20241125T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672648-13)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : MALAS Ziad\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T100000Z
+DTEND:20241209T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672648-15)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : MALAS Ziad\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T100000Z
+DTEND:20241125T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670252-13)
+SUMMARY:TD - Méthdologie du travail universitaire\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Méthdologie du travail universitaire\nPersonnel :
+ LOUP Stephanie\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T113000Z
+DTEND:20240909T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-2)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T113000Z
+DTEND:20240916T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-3)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T113000Z
+DTEND:20240923T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-4)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T113000Z
+DTEND:20240930T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-5)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T113000Z
+DTEND:20241007T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-6)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241014T113000Z
+DTEND:20241014T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-7)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T113000Z
+DTEND:20241021T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-8)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241104T123000Z
+DTEND:20241104T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-10)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T123000Z
+DTEND:20241118T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-12)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T123000Z
+DTEND:20241125T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-13)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T123000Z
+DTEND:20241209T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671600-15)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T113000Z
+DTEND:20240909T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-2)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T113000Z
+DTEND:20240923T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-4)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T113000Z
+DTEND:20241007T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-6)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T113000Z
+DTEND:20241021T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-8)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T123000Z
+DTEND:20241111T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-11)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T123000Z
+DTEND:20241125T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-13)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T123000Z
+DTEND:20241209T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-15)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250106T123000Z
+DTEND:20250106T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670058-19)
+SUMMARY:TD - LV2 Espagnol\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : RENNES Sylvia\nGroupe :
+ GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T130000Z
+DTEND:20240909T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-2)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T130000Z
+DTEND:20240916T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-3)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T130000Z
+DTEND:20240923T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-4)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T130000Z
+DTEND:20240930T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-5)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T130000Z
+DTEND:20241007T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-6)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241014T130000Z
+DTEND:20241014T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-7)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T130000Z
+DTEND:20241021T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-8)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241104T140000Z
+DTEND:20241104T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-10)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T140000Z
+DTEND:20241118T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-12)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T140000Z
+DTEND:20241125T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-13)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T140000Z
+DTEND:20241209T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671522-15)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T140000Z
+DTEND:20241125T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679868-13)
+SUMMARY:TD - LV1 anglais\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : TORRERO Taskeen\nGroupe :
+ GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T140000Z
+DTEND:20241209T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679865-15)
+SUMMARY:TD - LV1 anglais\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : TORRERO Taskeen\nGroupe :
+ GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T143000Z
+DTEND:20241021T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679470-8)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Emile Baudot (Amphi AIP)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Emile Baudot
+ (Amphi AIP)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T153000Z
+DTEND:20241125T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (680115-13)
+SUMMARY:TD - LV1 anglais\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : TORRERO Taskeen\nGroupe :
+ GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T153000Z
+DTEND:20241209T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (680115-15)
+SUMMARY:TD - LV1 anglais\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : TORRERO Taskeen\nGroupe :
+ GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241029T063000Z
+DTEND:20241029T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657879-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241224T063000Z
+DTEND:20241224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241231T063000Z
+DTEND:20241231T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250225T063000Z
+DTEND:20250225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657895-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250415T053000Z
+DTEND:20250415T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250422T053000Z
+DTEND:20250422T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T060000Z
+DTEND:20241022T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670051-8)
+SUMMARY:TD - Management des équipes\, GP5F-GEMA
+LOCATION:C4
+DESCRIPTION:Matière : Management des équipes\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5F-GEMA\nSalle : C4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T070000Z
+DTEND:20241112T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670050-11)
+SUMMARY:TD - Management des équipes\, GP5F-GEMA
+LOCATION:A3
+DESCRIPTION:Matière : Management des équipes\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5F-GEMA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T070000Z
+DTEND:20241126T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670050-13)
+SUMMARY:TD - Durabilité des PMO\, GP5F-GEMA
+LOCATION:A3
+DESCRIPTION:Matière : Durabilité des PMO\nPersonnel : FRONTY
+ Juliette\nGroupe : GP5F-GEMA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T070000Z
+DTEND:20241210T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670050-15)
+SUMMARY:TD - Management des équipes\, GP5F-GEMA
+LOCATION:A3
+DESCRIPTION:Matière : Management des équipes\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5F-GEMA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250107T070000Z
+DTEND:20250107T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670050-19)
+SUMMARY:TD - Management des équipes\, GP5F-GEMA
+LOCATION:A3
+DESCRIPTION:Matière : Management des équipes\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5F-GEMA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T073000Z
+DTEND:20240910T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670055-2)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ ANDRE Virginie\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T073000Z
+DTEND:20240924T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670055-4)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ ANDRE Virginie\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T073000Z
+DTEND:20241008T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670055-6)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ ANDRE Virginie\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T073000Z
+DTEND:20241022T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684371-8)
+SUMMARY:TD - LV1 anglais\, GP5F-GEMA
+LOCATION:A3
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : TORRERO Taskeen\nGroupe :
+ GP5F-GEMA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T090000Z
+DTEND:20240903T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-1)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T090000Z
+DTEND:20240910T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-2)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T090000Z
+DTEND:20240917T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-3)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T090000Z
+DTEND:20240924T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-4)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T090000Z
+DTEND:20241001T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-5)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T090000Z
+DTEND:20241008T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-6)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241015T090000Z
+DTEND:20241015T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-7)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T090000Z
+DTEND:20241022T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671608-8)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP3G-HA 
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : CATTEAU Olivier\nGroupe : GP3G-HA \nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T090000Z
+DTEND:20240910T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-2)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T090000Z
+DTEND:20240924T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-4)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T090000Z
+DTEND:20241008T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-6)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T090000Z
+DTEND:20241022T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-8)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T100000Z
+DTEND:20241112T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-11)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T100000Z
+DTEND:20241126T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-13)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T100000Z
+DTEND:20241210T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-15)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250107T100000Z
+DTEND:20250107T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (668988-19)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241105T100000Z
+DTEND:20241105T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672676-10)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T100000Z
+DTEND:20241112T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672637-11)
+SUMMARY:TD - Dispositif aide entrepreneuriat et écosystème\, GP3G-HA 
+LOCATION:
+DESCRIPTION:Matière : Dispositif aide entrepreneuriat et
+ écosystème\nPersonnel : RASTEIRO Julien\nGroupe : GP3G-HA \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T100000Z
+DTEND:20241119T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672647-12)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : MALAS Ziad\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T100000Z
+DTEND:20241126T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672647-13)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : MALAS Ziad\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T100000Z
+DTEND:20241210T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672647-15)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : MALAS Ziad\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T113000Z
+DTEND:20240903T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-1)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T113000Z
+DTEND:20240910T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-2)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T113000Z
+DTEND:20240917T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-3)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T113000Z
+DTEND:20240924T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-4)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T113000Z
+DTEND:20241001T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-5)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T113000Z
+DTEND:20241008T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-6)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241015T113000Z
+DTEND:20241015T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-7)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T113000Z
+DTEND:20241022T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-8)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T123000Z
+DTEND:20241112T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-11)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T123000Z
+DTEND:20241119T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-12)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T123000Z
+DTEND:20241210T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671468-15)
+SUMMARY:TD - LV1 anglais\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T113000Z
+DTEND:20241022T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679548-8)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ CALLAREC Erwan\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241105T123000Z
+DTEND:20241105T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672675-10)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T123000Z
+DTEND:20241126T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669094-13)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard
+ Maris (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T123000Z
+DTEND:20241210T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669094-15)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard
+ Maris (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250107T123000Z
+DTEND:20250107T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669094-19)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard
+ Maris (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T123000Z
+DTEND:20241126T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672664-13)
+SUMMARY:TD - Expression - Communication\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T130000Z
+DTEND:20240903T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-1)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T130000Z
+DTEND:20240910T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-2)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T130000Z
+DTEND:20240924T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-4)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T130000Z
+DTEND:20241008T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-6)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T130000Z
+DTEND:20241022T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-8)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T140000Z
+DTEND:20241112T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-11)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T140000Z
+DTEND:20241126T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-13)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T140000Z
+DTEND:20241210T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (661941-15)
+SUMMARY:TD - LV2 ESP Gd DEb\, GP3D-CG2P\, GP3E-GEMA\, GP3G-HA 
+LOCATION:B9
+DESCRIPTION:Matière : LV2 ESP Gd DEb\nPersonnel : GRIMAL Isabelle\nGroupe
+ : GP3D-CG2P\, GP3E-GEMA\, GP3G-HA \nSalle : B9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T130000Z
+DTEND:20240910T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-2)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T130000Z
+DTEND:20240924T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-4)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T130000Z
+DTEND:20241008T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-6)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T130000Z
+DTEND:20241022T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-8)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T140000Z
+DTEND:20241112T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-11)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T140000Z
+DTEND:20241126T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-13)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T140000Z
+DTEND:20241210T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-15)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250107T140000Z
+DTEND:20250107T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662122-19)
+SUMMARY:CM - Environnement juridique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement juridique\nPersonnel : TERESI
+ Laurent\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T130000Z
+DTEND:20240917T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672643-3)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T130000Z
+DTEND:20241001T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672643-5)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241015T130000Z
+DTEND:20241015T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672643-7)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241105T140000Z
+DTEND:20241105T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672636-10)
+SUMMARY:TD - Dispositif aide entrepreneuriat et écosystème\, GP3G-HA 
+LOCATION:
+DESCRIPTION:Matière : Dispositif aide entrepreneuriat et
+ écosystème\nPersonnel : RASTEIRO Julien\nGroupe : GP3G-HA \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T140000Z
+DTEND:20241119T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672636-12)
+SUMMARY:TD - Dispositif aide entrepreneuriat et écosystème\, GP3G-HA 
+LOCATION:
+DESCRIPTION:Matière : Dispositif aide entrepreneuriat et
+ écosystème\nPersonnel : RASTEIRO Julien\nGroupe : GP3G-HA \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T143000Z
+DTEND:20240910T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669228-2)
+SUMMARY:TD - Expression - Communication\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T143000Z
+DTEND:20240924T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669228-4)
+SUMMARY:TD - Expression - Communication\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T143000Z
+DTEND:20241008T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669228-6)
+SUMMARY:TD - Expression - Communication\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T143000Z
+DTEND:20241022T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669228-8)
+SUMMARY:TD - Expression - Communication\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T153000Z
+DTEND:20241112T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669228-11)
+SUMMARY:TD - Expression - Communication\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T153000Z
+DTEND:20241126T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669228-13)
+SUMMARY:TD - Expression - Communication\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Expression - Communication\nPersonnel :
+ HADNA-BREMAND Saliha\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241030T063000Z
+DTEND:20241030T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657880-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241225T063000Z
+DTEND:20241225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657891-17)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250101T063000Z
+DTEND:20250101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657892-18)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250226T063000Z
+DTEND:20250226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657896-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250416T053000Z
+DTEND:20250416T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250423T053000Z
+DTEND:20250423T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T060000Z
+DTEND:20240904T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670964-1)
+SUMMARY:TD - Management d'activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management d'activités\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T060000Z
+DTEND:20240911T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670964-2)
+SUMMARY:TD - Management d'activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management d'activités\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T060000Z
+DTEND:20240918T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670964-3)
+SUMMARY:TD - Management d'activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management d'activités\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T060000Z
+DTEND:20240925T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670964-4)
+SUMMARY:TD - Management d'activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management d'activités\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T060000Z
+DTEND:20240911T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669049-2)
+SUMMARY:CM - Méthdologie du travail universitaire\, GP5-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Méthdologie du travail universitaire\nPersonnel :
+ SOMMER Mael\nGroupe : GP5-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T060000Z
+DTEND:20240925T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669049-4)
+SUMMARY:CM - Droit du numérique approfondi\, GP5-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Droit du numérique approfondi\nPersonnel : TERESI
+ Laurent\nGroupe : GP5-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T060000Z
+DTEND:20241009T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669049-6)
+SUMMARY:CM - Droit du numérique approfondi\, GP5-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Droit du numérique approfondi\nPersonnel : TERESI
+ Laurent\nGroupe : GP5-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T060000Z
+DTEND:20241023T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669049-8)
+SUMMARY:CM - Méthdologie du travail universitaire\, GP5-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Méthdologie du travail universitaire\nPersonnel :
+ TERESI Laurent\nGroupe : GP5-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T060000Z
+DTEND:20241002T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (683563-5)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : LOUP Stephanie\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T060000Z
+DTEND:20241009T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672656-6)
+SUMMARY:TD - LV2 Espagnol\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : ALAEZ GALAN Monica\nGroupe
+ : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T060000Z
+DTEND:20241016T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672650-7)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : LOUP Stephanie\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T070000Z
+DTEND:20241113T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672650-11)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : LOUP Stephanie\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T070000Z
+DTEND:20241127T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (683566-13)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : LOUP Stephanie\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T070000Z
+DTEND:20241127T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684165-13)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : TKHAYYARE Said\nGroupe : GP5F-GEMA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T070000Z
+DTEND:20241211T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670066-15)
+SUMMARY:TD - Gestion des PMO\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Gestion des PMO\nPersonnel : LOUP Stephanie\nGroupe
+ : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250108T070000Z
+DTEND:20250108T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670064-19)
+SUMMARY:Examen - Gestion des PMO\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Gestion des PMO\nPersonnel : LOUP Stephanie\nGroupe
+ : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T073000Z
+DTEND:20240904T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671245-1)
+SUMMARY:TD - Mathématiques financières\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Mathématiques financières\nPersonnel : TURMO
+ Annie\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T073000Z
+DTEND:20240911T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671245-2)
+SUMMARY:TD - Mathématiques financières\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Mathématiques financières\nPersonnel : TURMO
+ Annie\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T073000Z
+DTEND:20240918T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671245-3)
+SUMMARY:TD - Mathématiques financières\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Mathématiques financières\nPersonnel : TURMO
+ Annie\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T073000Z
+DTEND:20240925T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671245-4)
+SUMMARY:TD - Mathématiques financières\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Mathématiques financières\nPersonnel : TURMO
+ Annie\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T073000Z
+DTEND:20241002T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671245-5)
+SUMMARY:TD - Mathématiques financières\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Mathématiques financières\nPersonnel : TURMO
+ Annie\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T073000Z
+DTEND:20241009T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671245-6)
+SUMMARY:TD - Mathématiques financières\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Mathématiques financières\nPersonnel : TURMO
+ Annie\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T073000Z
+DTEND:20240911T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (680863-2)
+SUMMARY:TD - Méthdologie du travail universitaire\, GP5F-GEMA
+LOCATION:C9
+DESCRIPTION:Matière : Méthdologie du travail universitaire\nPersonnel :
+ SOMMER Mael\nGroupe : GP5F-GEMA\nSalle : C9\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T073000Z
+DTEND:20240925T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669998-4)
+SUMMARY:TD - Outils de gestion du Manager\, GP5F-GEMA
+LOCATION:C7
+DESCRIPTION:Matière : Outils de gestion du Manager\nPersonnel : CHENEL
+ Corinne\nGroupe : GP5F-GEMA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T073000Z
+DTEND:20241009T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669998-6)
+SUMMARY:TD - Outils de gestion du Manager\, GP5F-GEMA
+LOCATION:C7
+DESCRIPTION:Matière : Outils de gestion du Manager\nPersonnel : CHENEL
+ Corinne\nGroupe : GP5F-GEMA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T073000Z
+DTEND:20241023T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669998-8)
+SUMMARY:TD - Outils de gestion du Manager\, GP5F-GEMA
+LOCATION:C7
+DESCRIPTION:Matière : Outils de gestion du Manager\nPersonnel : CHENEL
+ Corinne\nGroupe : GP5F-GEMA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T083000Z
+DTEND:20241113T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669998-11)
+SUMMARY:TD - Outils de gestion du Manager\, GP5F-GEMA
+LOCATION:C7
+DESCRIPTION:Matière : Outils de gestion du Manager\nPersonnel : CHENEL
+ Corinne\nGroupe : GP5F-GEMA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T083000Z
+DTEND:20241127T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669998-13)
+SUMMARY:TD - Outils de gestion du Manager\, GP5F-GEMA
+LOCATION:C7
+DESCRIPTION:Matière : Outils de gestion du Manager\nPersonnel : CHENEL
+ Corinne\nGroupe : GP5F-GEMA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T083000Z
+DTEND:20241211T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669998-15)
+SUMMARY:TD - Outils de gestion du Manager\, GP5F-GEMA
+LOCATION:C7
+DESCRIPTION:Matière : Outils de gestion du Manager\nPersonnel : CHENEL
+ Corinne\nGroupe : GP5F-GEMA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T073000Z
+DTEND:20241016T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672654-7)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : LOUP Stephanie\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241106T083000Z
+DTEND:20241106T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672654-10)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : LOUP Stephanie\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T073000Z
+DTEND:20241023T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672645-8)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T083000Z
+DTEND:20241120T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672645-12)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T083000Z
+DTEND:20241127T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672645-13)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T083000Z
+DTEND:20241113T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672662-11)
+SUMMARY:TD - Business Model\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Business Model\nPersonnel : LOUP Stephanie\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T090000Z
+DTEND:20240904T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670968-1)
+SUMMARY:TD - LV2 Espagnol\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : ALAEZ GALAN Monica\nGroupe
+ : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T090000Z
+DTEND:20240911T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670968-2)
+SUMMARY:TD - LV2 Espagnol\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : ALAEZ GALAN Monica\nGroupe
+ : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T090000Z
+DTEND:20240918T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670968-3)
+SUMMARY:TD - LV2 Espagnol\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : ALAEZ GALAN Monica\nGroupe
+ : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T090000Z
+DTEND:20240925T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670968-4)
+SUMMARY:TD - LV2 Espagnol\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : ALAEZ GALAN Monica\nGroupe
+ : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T090000Z
+DTEND:20241002T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670968-5)
+SUMMARY:TD - LV2 Espagnol\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : ALAEZ GALAN Monica\nGroupe
+ : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T090000Z
+DTEND:20241016T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670968-7)
+SUMMARY:TD - LV2 Espagnol\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : LV2 Espagnol\nPersonnel : ALAEZ GALAN Monica\nGroupe
+ : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T090000Z
+DTEND:20240911T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (680865-2)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:C6
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ CALLAREC Erwan\nGroupe : GP5F-GEMA\nSalle : C6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T090000Z
+DTEND:20241009T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672657-6)
+SUMMARY:TD - Diagnostic financier\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Diagnostic financier\nPersonnel : LOCHE
+ Sophie\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T090000Z
+DTEND:20241023T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672646-8)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241106T100000Z
+DTEND:20241106T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672646-10)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T100000Z
+DTEND:20241120T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672646-12)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T100000Z
+DTEND:20241127T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672646-13)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T100000Z
+DTEND:20241113T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672663-11)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T100000Z
+DTEND:20241211T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672671-15)
+SUMMARY:TD - Environnement économique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250108T100000Z
+DTEND:20250108T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669053-19)
+SUMMARY:CM - Durabilité des PMO\, GP5-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Durabilité des PMO\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T113000Z
+DTEND:20240904T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670967-1)
+SUMMARY:TD - Management d'activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management d'activités\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T113000Z
+DTEND:20240911T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-2)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T113000Z
+DTEND:20240918T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-3)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T113000Z
+DTEND:20240925T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-4)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T113000Z
+DTEND:20241002T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-5)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T113000Z
+DTEND:20241009T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-6)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T113000Z
+DTEND:20241016T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-7)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T113000Z
+DTEND:20241023T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-8)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241106T123000Z
+DTEND:20241106T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-10)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T123000Z
+DTEND:20241113T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670924-11)
+SUMMARY:TD - Droit des affaires\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit des affaires\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T113000Z
+DTEND:20240911T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679538-2)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T113000Z
+DTEND:20241009T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669540-6)
+SUMMARY:TD - LV1 anglais\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : LV1 anglais\nPersonnel : TORRERO Taskeen\nGroupe :
+ GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T123000Z
+DTEND:20241120T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671519-12)
+SUMMARY:TD - Droit et entrepreneuriat\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Droit et entrepreneuriat\nPersonnel : M'BARKI
+ Kader\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T123000Z
+DTEND:20241127T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671519-13)
+SUMMARY:TD - Droit et entrepreneuriat\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Droit et entrepreneuriat\nPersonnel : M'BARKI
+ Kader\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T123000Z
+DTEND:20241127T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670053-13)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T123000Z
+DTEND:20241211T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670053-15)
+SUMMARY:CM - Droit de la concurrence et de la consommation\, GP5E-GEMA\,
+ GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : Droit de la concurrence et de la
+ consommation\nPersonnel : COLLANGE Helene\nGroupe : GP5E-GEMA\, GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T123000Z
+DTEND:20241211T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672649-15)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250108T123000Z
+DTEND:20250108T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (683580-19)
+SUMMARY:CM - Durabilité des PMO\, GP5-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Durabilité des PMO\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T130000Z
+DTEND:20240904T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671585-1)
+SUMMARY:TD - Diagnostic financier\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Diagnostic financier\nPersonnel : LOCHE
+ Sophie\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T130000Z
+DTEND:20240911T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671585-2)
+SUMMARY:TD - Diagnostic financier\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Diagnostic financier\nPersonnel : LOCHE
+ Sophie\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T130000Z
+DTEND:20240918T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671585-3)
+SUMMARY:TD - Diagnostic financier\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Diagnostic financier\nPersonnel : LOCHE
+ Sophie\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T130000Z
+DTEND:20240925T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671585-4)
+SUMMARY:TD - Diagnostic financier\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Diagnostic financier\nPersonnel : LOCHE
+ Sophie\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T130000Z
+DTEND:20241002T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671585-5)
+SUMMARY:TD - Diagnostic financier\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Diagnostic financier\nPersonnel : LOCHE
+ Sophie\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T130000Z
+DTEND:20240911T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-2)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T130000Z
+DTEND:20240925T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-4)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T130000Z
+DTEND:20241009T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-6)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T130000Z
+DTEND:20241023T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-8)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T140000Z
+DTEND:20241113T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-11)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T140000Z
+DTEND:20241127T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-13)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T140000Z
+DTEND:20241211T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-15)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250108T140000Z
+DTEND:20250108T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669056-19)
+SUMMARY:CM - Management d'activités\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Management d'activités\nPersonnel : ANDRE
+ Virginie\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard Maris
+ (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T130000Z
+DTEND:20241009T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672655-6)
+SUMMARY:TD - Economie de la firme\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Economie de la firme\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T130000Z
+DTEND:20241016T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671610-7)
+SUMMARY:TD - Management d'activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management d'activités\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T130000Z
+DTEND:20241023T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671518-8)
+SUMMARY:TD - Droit et entrepreneuriat\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Droit et entrepreneuriat\nPersonnel : M'BARKI
+ Kader\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241106T140000Z
+DTEND:20241106T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671518-10)
+SUMMARY:TD - Droit et entrepreneuriat\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Droit et entrepreneuriat\nPersonnel : M'BARKI
+ Kader\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T140000Z
+DTEND:20241113T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671518-11)
+SUMMARY:TD - Droit et entrepreneuriat\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Droit et entrepreneuriat\nPersonnel : M'BARKI
+ Kader\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T143000Z
+DTEND:20240911T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671599-2)
+SUMMARY:TD - Contrôle de gestion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Contrôle de gestion\nPersonnel : PAQUIOT
+ Hugues\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T143000Z
+DTEND:20240918T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671599-3)
+SUMMARY:TD - Contrôle de gestion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Contrôle de gestion\nPersonnel : PAQUIOT
+ Hugues\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T143000Z
+DTEND:20240925T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671599-4)
+SUMMARY:TD - Contrôle de gestion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Contrôle de gestion\nPersonnel : PAQUIOT
+ Hugues\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T143000Z
+DTEND:20241002T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671599-5)
+SUMMARY:TD - Contrôle de gestion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Contrôle de gestion\nPersonnel : PAQUIOT
+ Hugues\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T143000Z
+DTEND:20241009T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671599-6)
+SUMMARY:TD - Contrôle de gestion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Contrôle de gestion\nPersonnel : PAQUIOT
+ Hugues\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T143000Z
+DTEND:20241023T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671599-8)
+SUMMARY:TD - Contrôle de gestion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Contrôle de gestion\nPersonnel : PAQUIOT
+ Hugues\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241106T153000Z
+DTEND:20241106T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671599-10)
+SUMMARY:TD - Contrôle de gestion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Contrôle de gestion\nPersonnel : PAQUIOT
+ Hugues\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T143000Z
+DTEND:20241016T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672677-7)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T150000Z
+DTEND:20241009T163000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (664872-6)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Bernard
+ Maris (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250108T160000Z
+DTEND:20250108T173000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (683581-19)
+SUMMARY:CM - Durabilité des PMO\, GP5-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Durabilité des PMO\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241031T063000Z
+DTEND:20241031T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657881-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241226T063000Z
+DTEND:20241226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250102T063000Z
+DTEND:20250102T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250227T063000Z
+DTEND:20250227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657897-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250417T053000Z
+DTEND:20250417T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250424T053000Z
+DTEND:20250424T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250501T053000Z
+DTEND:20250501T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657909-35)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250508T053000Z
+DTEND:20250508T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657910-36)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250529T053000Z
+DTEND:20250529T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657911-39)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T060000Z
+DTEND:20240912T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (680836-2)
+SUMMARY:TD - Outils de gestion du Manager\, GP5F-GEMA
+LOCATION:C3
+DESCRIPTION:Matière : Outils de gestion du Manager\nPersonnel : CHENEL
+ Corinne\nGroupe : GP5F-GEMA\nSalle : C3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241003T060000Z
+DTEND:20241003T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662140-5)
+SUMMARY:Indisponibilité - GP1\, GP3\, GP5A-GC2F\, GP5B-GC2F\, GP5C-GPRH\,
+ GP5D-CG2P\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:
+DESCRIPTION:Groupe : GP1\, GP3\, GP5A-GC2F\, GP5B-GC2F\, GP5C-GPRH\,
+ GP5D-CG2P\, GP5E-GEMA\, GP5F-GEMA\nRemarques : Journée banalisée
+ environnement \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T060000Z
+DTEND:20241010T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670062-6)
+SUMMARY:TD - Droit du numérique approfondi\, GP5F-GEMA
+LOCATION:C1
+DESCRIPTION:Matière : Droit du numérique approfondi\nPersonnel : TERESI
+ Laurent\nGroupe : GP5F-GEMA\nSalle : C1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241024T060000Z
+DTEND:20241024T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670062-8)
+SUMMARY:TD - Droit du numérique approfondi\, GP5F-GEMA
+LOCATION:C1
+DESCRIPTION:Matière : Droit du numérique approfondi\nPersonnel : TERESI
+ Laurent\nGroupe : GP5F-GEMA\nSalle : C1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241114T070000Z
+DTEND:20241114T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670062-11)
+SUMMARY:TD - Droit du numérique approfondi\, GP5F-GEMA
+LOCATION:C1
+DESCRIPTION:Matière : Droit du numérique approfondi\nPersonnel : TERESI
+ Laurent\nGroupe : GP5F-GEMA\nSalle : C1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T070000Z
+DTEND:20241128T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670062-13)
+SUMMARY:TD - Droit du numérique approfondi\, GP5F-GEMA
+LOCATION:C1
+DESCRIPTION:Matière : Droit du numérique approfondi\nPersonnel : TERESI
+ Laurent\nGroupe : GP5F-GEMA\nSalle : C1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241212T070000Z
+DTEND:20241212T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670062-15)
+SUMMARY:TD - Droit du numérique approfondi\, GP5F-GEMA
+LOCATION:C1
+DESCRIPTION:Matière : Droit du numérique approfondi\nPersonnel : TERESI
+ Laurent\nGroupe : GP5F-GEMA\nSalle : C1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T073000Z
+DTEND:20240926T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669542-4)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T073000Z
+DTEND:20241010T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669542-6)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241024T073000Z
+DTEND:20241024T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669542-8)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241114T083000Z
+DTEND:20241114T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669542-11)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T083000Z
+DTEND:20241128T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669542-13)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241212T083000Z
+DTEND:20241212T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669542-15)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250109T083000Z
+DTEND:20250109T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669542-19)
+SUMMARY:TD - Mathématiques\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240905T090000Z
+DTEND:20240905T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672652-1)
+SUMMARY:TD - Economie de la firme\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Economie de la firme\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T090000Z
+DTEND:20240912T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672652-2)
+SUMMARY:TD - Economie de la firme\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Economie de la firme\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240919T090000Z
+DTEND:20240919T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672652-3)
+SUMMARY:TD - Economie de la firme\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Economie de la firme\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T090000Z
+DTEND:20240926T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672652-4)
+SUMMARY:TD - Economie de la firme\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Economie de la firme\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241003T090000Z
+DTEND:20241003T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672644-5)
+SUMMARY:TD - Management opérationnel\, GP3G-HA 
+LOCATION:A3
+DESCRIPTION:Matière : Management opérationnel\nPersonnel : Intervenant
+ GEAP 2\nGroupe : GP3G-HA \nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T090000Z
+DTEND:20241010T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670950-6)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241017T090000Z
+DTEND:20241017T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670950-7)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241024T090000Z
+DTEND:20241024T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670950-8)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241107T100000Z
+DTEND:20241107T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670950-10)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241114T100000Z
+DTEND:20241114T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670950-11)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T100000Z
+DTEND:20241121T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670950-12)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T100000Z
+DTEND:20241128T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670951-13)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241212T100000Z
+DTEND:20241212T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670951-15)
+SUMMARY:TD - Fiscalité\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Fiscalité\nPersonnel : LEBEKE Rémi\nGroupe : GP3G-HA
+ \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T100000Z
+DTEND:20241128T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670233-13)
+SUMMARY:TD - Gestion des PMO\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Gestion des PMO\nPersonnel : TERESI Laurent\nGroupe
+ : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T110000Z
+DTEND:20240912T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (688861-2)
+SUMMARY:Réunion - Entrepreunariat\, GP1G-HA\, GP3G-HA 
+LOCATION:B5
+DESCRIPTION:Matière : Entrepreunariat\nPersonnel : LOUP Stephanie\nGroupe
+ : GP1G-HA\, GP3G-HA \nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241024T113000Z
+DTEND:20241024T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684155-8)
+SUMMARY:SAE - SAé S5-Transfo numérique de l'Organisation\, GP5C-GPRH\,
+ GP5E-GEMA\, GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : SAé S5-Transfo numérique de
+ l'Organisation\nPersonnel : CARA Sylvie\, CATTEAU Olivier\, LASBOUYGUES Corinne\, LOUP
+ Stephanie\, TERESI Laurent\, TKHAYYARE Said\nGroupe : GP5C-GPRH\, GP5E-GEMA\,
+ GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241114T123000Z
+DTEND:20241114T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684155-11)
+SUMMARY:SAE - SAé S5-Transfo numérique de l'Organisation\, GP5C-GPRH\,
+ GP5E-GEMA\, GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : SAé S5-Transfo numérique de
+ l'Organisation\nPersonnel : CARA Sylvie\, CATTEAU Olivier\, LASBOUYGUES Corinne\, LOUP
+ Stephanie\, TERESI Laurent\, TKHAYYARE Said\nGroupe : GP5C-GPRH\, GP5E-GEMA\,
+ GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241205T123000Z
+DTEND:20241205T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684155-14)
+SUMMARY:SAE - SAé S5-Transfo numérique de l'Organisation\, GP5C-GPRH\,
+ GP5E-GEMA\, GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : SAé S5-Transfo numérique de
+ l'Organisation\nPersonnel : CARA Sylvie\, CATTEAU Olivier\, LASBOUYGUES Corinne\, LOUP
+ Stephanie\, TERESI Laurent\, TKHAYYARE Said\nGroupe : GP5C-GPRH\, GP5E-GEMA\,
+ GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250109T123000Z
+DTEND:20250109T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684155-19)
+SUMMARY:SAE - SAé S5-Transfo numérique de l'Organisation\, GP5C-GPRH\,
+ GP5E-GEMA\, GP5F-GEMA
+LOCATION:A2
+DESCRIPTION:Matière : SAé S5-Transfo numérique de
+ l'Organisation\nPersonnel : CARA Sylvie\, CATTEAU Olivier\, LASBOUYGUES Corinne\, LOUP
+ Stephanie\, TERESI Laurent\, TKHAYYARE Said\nGroupe : GP5C-GPRH\, GP5E-GEMA\,
+ GP5F-GEMA\nSalle : A2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241101T063000Z
+DTEND:20241101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657882-9)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241227T063000Z
+DTEND:20241227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250103T063000Z
+DTEND:20250103T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250228T063000Z
+DTEND:20250228T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657898-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250418T053000Z
+DTEND:20250418T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250425T053000Z
+DTEND:20250425T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250530T053000Z
+DTEND:20250530T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657912-39)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T060000Z
+DTEND:20240913T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669134-2)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : TKHAYYARE Said\nGroupe : GP5F-GEMA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T060000Z
+DTEND:20240927T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669134-4)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : TKHAYYARE Said\nGroupe : GP5F-GEMA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T060000Z
+DTEND:20241011T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669134-6)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : TKHAYYARE Said\nGroupe : GP5F-GEMA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T060000Z
+DTEND:20241025T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684163-8)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : TKHAYYARE Said\nGroupe : GP5F-GEMA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T070000Z
+DTEND:20241115T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (684163-11)
+SUMMARY:TD - Informatique\, Traitement numérique des données\, GP5F-GEMA
+LOCATION:A4
+DESCRIPTION:Matière : Informatique\, Traitement numérique des
+ données\nPersonnel : TKHAYYARE Said\nGroupe : GP5F-GEMA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T070000Z
+DTEND:20241129T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669103-13)
+SUMMARY:TD - PPP\, GP5F-GEMA
+LOCATION:B3
+DESCRIPTION:Matière : PPP\nPersonnel : MESSIAS Nadine\nGroupe :
+ GP5F-GEMA\nSalle : B3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T070000Z
+DTEND:20241213T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669103-15)
+SUMMARY:TD - PPP\, GP5F-GEMA
+LOCATION:B3
+DESCRIPTION:Matière : PPP\nPersonnel : MESSIAS Nadine\nGroupe :
+ GP5F-GEMA\nSalle : B3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250110T070000Z
+DTEND:20250110T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669103-19)
+SUMMARY:TD - PPP\, GP5F-GEMA
+LOCATION:B3
+DESCRIPTION:Matière : PPP\nPersonnel : MESSIAS Nadine\nGroupe :
+ GP5F-GEMA\nSalle : B3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T073000Z
+DTEND:20241025T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (683582-8)
+SUMMARY:TD - Management des équipes\, GP5F-GEMA
+LOCATION:C2
+DESCRIPTION:Matière : Management des équipes\nPersonnel : GATIGNON TURNAU
+ Anne-Laure\nGroupe : GP5F-GEMA\nSalle : C2\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T083000Z
+DTEND:20241129T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669544-13)
+SUMMARY:TD - Psychologie sociale\, GP5F-GEMA
+LOCATION:C4
+DESCRIPTION:Matière : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP5F-GEMA\nSalle : C4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T083000Z
+DTEND:20241213T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669544-15)
+SUMMARY:TD - Psychologie sociale\, GP5F-GEMA
+LOCATION:C4
+DESCRIPTION:Matière : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP5F-GEMA\nSalle : C4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250110T083000Z
+DTEND:20250110T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669544-19)
+SUMMARY:TD - Psychologie sociale\, GP5F-GEMA
+LOCATION:C4
+DESCRIPTION:Matière : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP5F-GEMA\nSalle : C4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T090000Z
+DTEND:20240906T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-1)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T090000Z
+DTEND:20240913T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-2)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T090000Z
+DTEND:20240920T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-3)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T090000Z
+DTEND:20240927T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-4)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T090000Z
+DTEND:20241004T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-5)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T090000Z
+DTEND:20241011T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-6)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241018T090000Z
+DTEND:20241018T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-7)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T090000Z
+DTEND:20241025T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-8)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241108T100000Z
+DTEND:20241108T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-10)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T100000Z
+DTEND:20241115T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-11)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T100000Z
+DTEND:20241122T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-12)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T100000Z
+DTEND:20241129T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-13)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T100000Z
+DTEND:20241213T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670930-15)
+SUMMARY:TD - Financement des activités\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Financement des activités\nPersonnel : LEBEKE
+ Rémi\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T090000Z
+DTEND:20240913T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662132-2)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Emile Baudot (Amphi AIP)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Emile Baudot
+ (Amphi AIP)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T090000Z
+DTEND:20240927T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662132-4)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Emile Baudot (Amphi AIP)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Emile Baudot
+ (Amphi AIP)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T100000Z
+DTEND:20241115T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (662132-11)
+SUMMARY:CM - Environnement économique\, GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA
+LOCATION:Amphi Emile Baudot (Amphi AIP)
+DESCRIPTION:Matière : Environnement économique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP5C-GPRH\, GP5E-GEMA\, GP5F-GEMA\nSalle : Amphi Emile Baudot
+ (Amphi AIP)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T090000Z
+DTEND:20241011T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679539-6)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ CALLAREC Erwan\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T103000Z
+DTEND:20240906T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (688712-1)
+SUMMARY:Réunion - SAE S3 Immersion\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : SAE S3 Immersion\nPersonnel : SOMMER Mael\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T113000Z
+DTEND:20240913T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-2)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T113000Z
+DTEND:20240920T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-3)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T113000Z
+DTEND:20240927T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-4)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T113000Z
+DTEND:20241004T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-5)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T113000Z
+DTEND:20241011T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-6)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241018T113000Z
+DTEND:20241018T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-7)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T113000Z
+DTEND:20241025T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-8)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241108T123000Z
+DTEND:20241108T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-10)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T123000Z
+DTEND:20241115T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-11)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T123000Z
+DTEND:20241122T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-12)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T123000Z
+DTEND:20241129T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-13)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T123000Z
+DTEND:20241213T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (671520-15)
+SUMMARY:TD - PPP\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T113000Z
+DTEND:20240927T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670042-4)
+SUMMARY:TD - Méthdologie du travail universitaire\, GP5F-GEMA
+LOCATION:C4
+DESCRIPTION:Matière : Méthdologie du travail universitaire\nPersonnel :
+ SOMMER Mael\nGroupe : GP5F-GEMA\nSalle : C4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T123000Z
+DTEND:20241115T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670076-11)
+SUMMARY:TD - Méthdologie du travail universitaire\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Méthdologie du travail universitaire\nPersonnel :
+ TERESI Laurent\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T123000Z
+DTEND:20241129T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670076-13)
+SUMMARY:TD - Méthdologie du travail universitaire\, GP5F-GEMA
+LOCATION:B1
+DESCRIPTION:Matière : Méthdologie du travail universitaire\nPersonnel :
+ TERESI Laurent\nGroupe : GP5F-GEMA\nSalle : B1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250110T123000Z
+DTEND:20250110T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (683989-19)
+SUMMARY:Examen - Mathématiques\, Traitement numérique des données\,
+ GP5F-GEMA
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Mathématiques\, Traitement numérique des
+ données\nPersonnel : RAU Clement\nGroupe : GP5F-GEMA\nSalle : Salle Examen
+ Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T130000Z
+DTEND:20240913T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-2)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T130000Z
+DTEND:20240920T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-3)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T130000Z
+DTEND:20240927T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-4)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T130000Z
+DTEND:20241004T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-5)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T130000Z
+DTEND:20241011T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-6)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241018T130000Z
+DTEND:20241018T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-7)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T130000Z
+DTEND:20241025T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-8)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241108T140000Z
+DTEND:20241108T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-10)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T140000Z
+DTEND:20241115T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (670927-11)
+SUMMARY:TD - Droit du travail\, Environnement juridique\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Droit du travail\, Environnement
+ juridique\nPersonnel : M'BARKI Kader\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T130000Z
+DTEND:20240927T143000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669991-4)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ CALLAREC Erwan\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T140000Z
+DTEND:20241115T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669991-11)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ CALLAREC Erwan\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T140000Z
+DTEND:20241129T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669991-13)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ CALLAREC Erwan\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T140000Z
+DTEND:20241213T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (669991-15)
+SUMMARY:TD - Management des relations commerciales\, GP5F-GEMA
+LOCATION:B5
+DESCRIPTION:Matière : Management des relations commerciales\nPersonnel :
+ CALLAREC Erwan\nGroupe : GP5F-GEMA\nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T140000Z
+DTEND:20241122T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672630-12)
+SUMMARY:TD - Dispositif aide entrepreneuriat et écosystème\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Dispositif aide entrepreneuriat et
+ écosystème\nPersonnel : RASTEIRO Julien\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T140000Z
+DTEND:20241129T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672630-13)
+SUMMARY:TD - Dispositif aide entrepreneuriat et écosystème\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Dispositif aide entrepreneuriat et
+ écosystème\nPersonnel : RASTEIRO Julien\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T140000Z
+DTEND:20241213T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (672630-15)
+SUMMARY:TD - Dispositif aide entrepreneuriat et écosystème\, GP3G-HA 
+LOCATION:A5
+DESCRIPTION:Matière : Dispositif aide entrepreneuriat et
+ écosystème\nPersonnel : RASTEIRO Julien\nGroupe : GP3G-HA \nSalle : A5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR

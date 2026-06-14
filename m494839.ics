@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220125T070000Z
+DTEND:20220125T083000Z
+UID:CELCAT -  Département Génie Civil (497666-21)
+SUMMARY:CM - GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\nPersonnel :
+ BOUTALEB Mohamed\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel
+ (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220208T070000Z
+DTEND:20220208T083000Z
+UID:CELCAT -  Département Génie Civil (497666-23)
+SUMMARY:CM - GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\nPersonnel :
+ BOUTALEB Mohamed\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel
+ (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220125T100000Z
+DTEND:20220125T113000Z
+UID:CELCAT -  Département Génie Civil (496950-21)
+SUMMARY:CM - GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\nPersonnel :
+ BOUTALEB Mohamed\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi
+ 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220201T100000Z
+DTEND:20220201T113000Z
+UID:CELCAT -  Département Génie Civil (496950-22)
+SUMMARY:CM - GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\nPersonnel :
+ BOUTALEB Mohamed\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi
+ 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220208T100000Z
+DTEND:20220208T113000Z
+UID:CELCAT -  Département Génie Civil (496950-23)
+SUMMARY:CM - GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\nPersonnel :
+ BOUTALEB Mohamed\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi
+ 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220225T083000Z
+DTEND:20220225T100000Z
+UID:CELCAT -  Département Génie Civil (497665-25)
+SUMMARY:CM - GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC1_R2.4&2.5_Dessin2_TechnoCES-CM\nPersonnel :
+ BOUTALEB Mohamed\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel
+ (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

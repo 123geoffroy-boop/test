@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220509T080000Z
+DTEND:20220509T100000Z
+UID:CELCAT -  Département Génie Civil (497089-36)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2A
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2A\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220516T080000Z
+DTEND:20220516T100000Z
+UID:CELCAT -  Département Génie Civil (497089-37)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2A
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2A\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220509T113000Z
+DTEND:20220509T133000Z
+UID:CELCAT -  Département Génie Civil (497090-36)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2B
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2B\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220516T113000Z
+DTEND:20220516T133000Z
+UID:CELCAT -  Département Génie Civil (497090-37)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2B
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2B\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220510T113000Z
+DTEND:20220510T133000Z
+UID:CELCAT -  Département Génie Civil (497094-36)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2F
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2F\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220517T113000Z
+DTEND:20220517T133000Z
+UID:CELCAT -  Département Génie Civil (497094-37)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2F
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2F\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220511T060000Z
+DTEND:20220511T080000Z
+UID:CELCAT -  Département Génie Civil (497091-36)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2C
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2C\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220518T060000Z
+DTEND:20220518T080000Z
+UID:CELCAT -  Département Génie Civil (497091-37)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2C
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2C\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20210922T113000Z
+DTEND:20210922T133000Z
+UID:CELCAT -  Département Génie Civil (497092-3)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2D
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2D\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220518T113000Z
+DTEND:20220518T133000Z
+UID:CELCAT -  Département Génie Civil (497092-37)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2D
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2D\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220512T060000Z
+DTEND:20220512T080000Z
+UID:CELCAT -  Département Génie Civil (497095-36)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2G
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2G\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220519T060000Z
+DTEND:20220519T080000Z
+UID:CELCAT -  Département Génie Civil (497095-37)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2G
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2G\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220513T113000Z
+DTEND:20220513T133000Z
+UID:CELCAT -  Département Génie Civil (497093-36)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2E
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2E\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220520T113000Z
+DTEND:20220520T133000Z
+UID:CELCAT -  Département Génie Civil (497093-37)
+SUMMARY:TD - GC-S2_BC5_R2.15_EvalEnv-TD\, GC-S2E
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-TD\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2E\nSalle : GC07\nRemarques : Amener vos ordinateurs
+ personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

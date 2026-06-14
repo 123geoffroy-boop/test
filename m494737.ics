@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220315T070000Z
+DTEND:20220315T083000Z
+UID:CELCAT -  Département Génie Civil (497088-28)
+SUMMARY:CM - GC-S2_BC5_R2.15_EvalEnv-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-CM\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220322T070000Z
+DTEND:20220322T083000Z
+UID:CELCAT -  Département Génie Civil (497088-29)
+SUMMARY:CM - GC-S2_BC5_R2.15_EvalEnv-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-CM\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220329T060000Z
+DTEND:20220329T073000Z
+UID:CELCAT -  Département Génie Civil (497088-30)
+SUMMARY:CM - GC-S2_BC5_R2.15_EvalEnv-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-CM\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220315T100000Z
+DTEND:20220315T113000Z
+UID:CELCAT -  Département Génie Civil (497087-28)
+SUMMARY:CM - GC-S2_BC5_R2.15_EvalEnv-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-CM\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220322T100000Z
+DTEND:20220322T113000Z
+UID:CELCAT -  Département Génie Civil (497087-29)
+SUMMARY:CM - GC-S2_BC5_R2.15_EvalEnv-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-CM\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220329T090000Z
+DTEND:20220329T103000Z
+UID:CELCAT -  Département Génie Civil (497087-30)
+SUMMARY:CM - GC-S2_BC5_R2.15_EvalEnv-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.15_EvalEnv-CM\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

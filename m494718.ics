@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220124T070000Z
+DTEND:20220124T110000Z
+UID:CELCAT -  Département Génie Civil (496978-21)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2F
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2F\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220214T070000Z
+DTEND:20220214T090000Z
+UID:CELCAT -  Département Génie Civil (496979-24)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2F
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2F\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220124T123000Z
+DTEND:20220124T163000Z
+UID:CELCAT -  Département Génie Civil (496974-21)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2D
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2D\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220214T123000Z
+DTEND:20220214T143000Z
+UID:CELCAT -  Département Génie Civil (496975-24)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2D
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2D\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220125T123000Z
+DTEND:20220125T163000Z
+UID:CELCAT -  Département Génie Civil (496968-21)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2A
+LOCATION:GC10
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2A\nSalle : GC10\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220215T123000Z
+DTEND:20220215T143000Z
+UID:CELCAT -  Département Génie Civil (496969-24)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2A
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2A\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220126T070000Z
+DTEND:20220126T110000Z
+UID:CELCAT -  Département Génie Civil (496976-21)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2E
+LOCATION:GC13
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2E\nSalle : GC13\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220216T070000Z
+DTEND:20220216T090000Z
+UID:CELCAT -  Département Génie Civil (496977-24)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2E
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2E\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220202T123000Z
+DTEND:20220202T163000Z
+UID:CELCAT -  Département Génie Civil (496970-22)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2B
+LOCATION:GC20
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2B\nSalle : GC20\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220223T123000Z
+DTEND:20220223T143000Z
+UID:CELCAT -  Département Génie Civil (496971-25)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2B
+LOCATION:GC20
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2B\nSalle : GC20\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220127T070000Z
+DTEND:20220127T110000Z
+UID:CELCAT -  Département Génie Civil (496972-21)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2C
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2C\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220217T070000Z
+DTEND:20220217T090000Z
+UID:CELCAT -  Département Génie Civil (496973-24)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2C
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2C\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220128T123000Z
+DTEND:20220128T163000Z
+UID:CELCAT -  Département Génie Civil (496980-21)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2G
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2G\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220218T123000Z
+DTEND:20220218T143000Z
+UID:CELCAT -  Département Génie Civil (496981-24)
+SUMMARY:TD - GC-S2_BC2_R2.7_TravauxPublics2-TD\, GC-S2G
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-TD\nGroupe :
+ GC-S2G\nSalle : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

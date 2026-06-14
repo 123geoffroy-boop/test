@@ -1,0 +1,5351 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ttss.xsl"?>
+
+<timetable>
+<option combined="0" totalweeks="0" showemptydays="1" dayclass="reverse">
+<link href="g24421.xml" class="xml">Version HTML imprimable</link>
+<weeks>Semaines</weeks>
+<dates>Dates</dates>
+<week>Semaine</week>
+<date>Date</date>
+<all>Toutes les semaines</all>
+<notes>Remarques</notes>
+<id>ID</id>
+<eventname>Nom de l'événement</eventname>
+<selectwk>Sélectionner une semaine</selectwk>
+<day>Jour</day>
+<timeevent>Heure / événement</timeevent>
+<weekind>Semaine(s)</weekind>
+<details>Détails</details>
+<custom1>Custom 1</custom1>
+<custom2>Custom 2</custom2>
+<custom3>Custom 3</custom3>
+<footer>Publié 12/05/2022 08:01:54, par alain.bouyssou (Universite Toulouse III - Paul Sabatier)<br />Créé par CELCAT Web Publisher</footer>
+<subheading>Emploi du temps Groupe - GC-S1D2</subheading></option>
+<property />
+<span id="0" date="30/08/2021" rawix="1" rawlen="1">
+<description>Semaine 35, Semaine commençant le 30/08/2021</description>
+<title>35</title>
+<alleventweeks>YNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="1" date="06/09/2021" rawix="2" rawlen="1">
+<description>Semaine 36, Semaine commençant le 06/09/2021</description>
+<title>36</title>
+<alleventweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="2" date="13/09/2021" rawix="3" rawlen="1">
+<description>Semaine 37, Semaine commençant le 13/09/2021</description>
+<title>37</title>
+<alleventweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="3" date="20/09/2021" rawix="4" rawlen="1">
+<description>Semaine 38, Semaine commençant le 20/09/2021</description>
+<title>38</title>
+<alleventweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="4" date="27/09/2021" rawix="5" rawlen="1">
+<description>Semaine 39, Semaine commençant le 27/09/2021</description>
+<title>39</title>
+<alleventweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="5" date="04/10/2021" rawix="6" rawlen="1">
+<description>Semaine 40, Semaine commençant le 04/10/2021</description>
+<title>40</title>
+<alleventweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="6" date="11/10/2021" rawix="7" rawlen="1">
+<description>Semaine 41, Semaine commençant le 11/10/2021</description>
+<title>41</title>
+<alleventweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="7" date="18/10/2021" rawix="8" rawlen="1">
+<description>Semaine 42, Semaine commençant le 18/10/2021</description>
+<title>42</title>
+<alleventweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="8" date="25/10/2021" rawix="9" rawlen="1">
+<description>Semaine 43, Semaine commençant le 25/10/2021</description>
+<title>43</title>
+<alleventweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="9" date="01/11/2021" rawix="10" rawlen="1">
+<description>Semaine 44, Semaine commençant le 01/11/2021</description>
+<title>44</title>
+<alleventweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="10" date="08/11/2021" rawix="11" rawlen="1">
+<description>Semaine 45, Semaine commençant le 08/11/2021</description>
+<title>45</title>
+<alleventweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="11" date="15/11/2021" rawix="12" rawlen="1">
+<description>Semaine 46, Semaine commençant le 15/11/2021</description>
+<title>46</title>
+<alleventweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="12" date="22/11/2021" rawix="13" rawlen="1">
+<description>Semaine 47, Semaine commençant le 22/11/2021</description>
+<title>47</title>
+<alleventweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="13" date="29/11/2021" rawix="14" rawlen="1">
+<description>Semaine 48, Semaine commençant le 29/11/2021</description>
+<title>48</title>
+<alleventweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="14" date="06/12/2021" rawix="15" rawlen="1">
+<description>Semaine 49, Semaine commençant le 06/12/2021</description>
+<title>49</title>
+<alleventweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="15" date="13/12/2021" rawix="16" rawlen="1">
+<description>Semaine 50, Semaine commençant le 13/12/2021</description>
+<title>50</title>
+<alleventweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="16" date="20/12/2021" rawix="17" rawlen="1">
+<description>Semaine 51, Semaine commençant le 20/12/2021</description>
+<title>51</title>
+<alleventweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="17" date="27/12/2021" rawix="18" rawlen="1">
+<description>Semaine 52, Semaine commençant le 27/12/2021</description>
+<title>52</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="18" date="03/01/2022" rawix="19" rawlen="1">
+<description>Semaine 1, Semaine commençant le 03/01/2022</description>
+<title>1</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="19" date="10/01/2022" rawix="20" rawlen="1">
+<description>Semaine 2, Semaine commençant le 10/01/2022</description>
+<title>2</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="20" date="17/01/2022" rawix="21" rawlen="1">
+<description>Semaine 3, Semaine commençant le 17/01/2022</description>
+<title>3</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="21" date="24/01/2022" rawix="22" rawlen="1">
+<description>Semaine 4, Semaine commençant le 24/01/2022</description>
+<title>4</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="22" date="31/01/2022" rawix="23" rawlen="1">
+<description>Semaine 5, Semaine commençant le 31/01/2022</description>
+<title>5</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="23" date="07/02/2022" rawix="24" rawlen="1">
+<description>Semaine 6, Semaine commençant le 07/02/2022</description>
+<title>6</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="24" date="14/02/2022" rawix="25" rawlen="1">
+<description>Semaine 7, Semaine commençant le 14/02/2022</description>
+<title>7</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="25" date="21/02/2022" rawix="26" rawlen="1">
+<description>Semaine 8, Semaine commençant le 21/02/2022</description>
+<title>8</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="26" date="28/02/2022" rawix="27" rawlen="1">
+<description>Semaine 9, Semaine commençant le 28/02/2022</description>
+<title>9</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="27" date="07/03/2022" rawix="28" rawlen="1">
+<description>Semaine 10, Semaine commençant le 07/03/2022</description>
+<title>10</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="28" date="14/03/2022" rawix="29" rawlen="1">
+<description>Semaine 11, Semaine commençant le 14/03/2022</description>
+<title>11</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="29" date="21/03/2022" rawix="30" rawlen="1">
+<description>Semaine 12, Semaine commençant le 21/03/2022</description>
+<title>12</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="30" date="28/03/2022" rawix="31" rawlen="1">
+<description>Semaine 13, Semaine commençant le 28/03/2022</description>
+<title>13</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="31" date="04/04/2022" rawix="32" rawlen="1">
+<description>Semaine 14, Semaine commençant le 04/04/2022</description>
+<title>14</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="32" date="11/04/2022" rawix="33" rawlen="1">
+<description>Semaine 15, Semaine commençant le 11/04/2022</description>
+<title>15</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="33" date="18/04/2022" rawix="34" rawlen="1">
+<description>Semaine 16, Semaine commençant le 18/04/2022</description>
+<title>16</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="34" date="25/04/2022" rawix="35" rawlen="1">
+<description>Semaine 17, Semaine commençant le 25/04/2022</description>
+<title>17</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="35" date="02/05/2022" rawix="36" rawlen="1">
+<description>Semaine 18, Semaine commençant le 02/05/2022</description>
+<title>18</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="36" date="09/05/2022" rawix="37" rawlen="1">
+<description>Semaine 19, Semaine commençant le 09/05/2022</description>
+<title>19</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="37" date="16/05/2022" rawix="38" rawlen="1">
+<description>Semaine 20, Semaine commençant le 16/05/2022</description>
+<title>20</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="38" date="23/05/2022" rawix="39" rawlen="1">
+<description>Semaine 21, Semaine commençant le 23/05/2022</description>
+<title>21</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="39" date="30/05/2022" rawix="40" rawlen="1">
+<description>Semaine 22, Semaine commençant le 30/05/2022</description>
+<title>22</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="40" date="06/06/2022" rawix="41" rawlen="1">
+<description>Semaine 23, Semaine commençant le 06/06/2022</description>
+<title>23</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="41" date="13/06/2022" rawix="42" rawlen="1">
+<description>Semaine 24, Semaine commençant le 13/06/2022</description>
+<title>24</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="42" date="20/06/2022" rawix="43" rawlen="1">
+<description>Semaine 25, Semaine commençant le 20/06/2022</description>
+<title>25</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="43" date="27/06/2022" rawix="44" rawlen="1">
+<description>Semaine 26, Semaine commençant le 27/06/2022</description>
+<title>26</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="44" date="04/07/2022" rawix="45" rawlen="1">
+<description>Semaine 27, Semaine commençant le 04/07/2022</description>
+<title>27</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="45" date="11/07/2022" rawix="46" rawlen="1">
+<description>Semaine 28, Semaine commençant le 11/07/2022</description>
+<title>28</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="46" date="18/07/2022" rawix="47" rawlen="1">
+<description>Semaine 29, Semaine commençant le 18/07/2022</description>
+<title>29</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="47" date="25/07/2022" rawix="48" rawlen="1">
+<description>Semaine 30, Semaine commençant le 25/07/2022</description>
+<title>30</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="48" date="01/08/2022" rawix="49" rawlen="1">
+<description>Semaine 31, Semaine commençant le 01/08/2022</description>
+<title>31</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="49" date="08/08/2022" rawix="50" rawlen="1">
+<description>Semaine 32, Semaine commençant le 08/08/2022</description>
+<title>32</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="50" date="15/08/2022" rawix="51" rawlen="1">
+<description>Semaine 33, Semaine commençant le 15/08/2022</description>
+<title>33</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="51" date="22/08/2022" rawix="52" rawlen="1">
+<description>Semaine 34, Semaine commençant le 22/08/2022</description>
+<title>34</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNY</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<event id="392728" timesort="07302200" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392735" timesort="07302200" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392735" timesort="07302200" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450263" timesort="07302200" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450270" timesort="07302200" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450255" timesort="07302200" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450258" timesort="07302200" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450261" timesort="07302200" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-22:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460129" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460113" timesort="08001000" colour="FFFFBF">
+<day>0</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454252.html">GC-S1_TRA_R1.2_Info-TP</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460113" timesort="08001000" colour="FFFFBF">
+<day>0</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454252.html">GC-S1_TRA_R1.2_Info-TP</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460113" timesort="08001000" colour="FFFFBF">
+<day>0</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454252.html">GC-S1_TRA_R1.2_Info-TP</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460113" timesort="08001000" colour="FFFFBF">
+<day>0</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454252.html">GC-S1_TRA_R1.2_Info-TP</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460113" timesort="08001000" colour="FFFFBF">
+<day>0</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454252.html">GC-S1_TRA_R1.2_Info-TP</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460128" timesort="08001030" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:30 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460128" timesort="08001030" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:30 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454254.html">GC-S1_TRA_R1.2_Maths-TD</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="503250" timesort="09001100" colour="FFD7B0">
+<day>0</day>
+<prettytimes>09:00-11:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454215.html">GC-S1_SAE1.1_BC1_ProjetBatiment-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460178" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454260.html">GC-S1_TRA_R1.4_Anglais-TD</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460235" timesort="13301730" colour="FFFFBF">
+<day>0</day>
+<prettytimes>13:30-17:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454186.html">GC-S1_BC2_R1.9_Topo-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24437.html">GCTP4 geotech topo</a></item></room></resources></event>
+<event id="460235" timesort="13301730" colour="FFFFBF">
+<day>0</day>
+<prettytimes>13:30-17:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454186.html">GC-S1_BC2_R1.9_Topo-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24437.html">GCTP4 geotech topo</a></item></room></resources></event>
+<event id="460235" timesort="13301730" colour="FFFFBF">
+<day>0</day>
+<prettytimes>13:30-17:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454186.html">GC-S1_BC2_R1.9_Topo-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24437.html">GCTP4 geotech topo</a></item></room></resources></event>
+<event id="460235" timesort="13301730" colour="FFFFBF">
+<day>0</day>
+<prettytimes>13:30-17:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454186.html">GC-S1_BC2_R1.9_Topo-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24437.html">GCTP4 geotech topo</a></item></room></resources></event>
+<event id="460235" timesort="13301730" colour="FFFFBF">
+<day>0</day>
+<prettytimes>13:30-17:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454186.html">GC-S1_BC2_R1.9_Topo-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24437.html">GCTP4 geotech topo</a></item></room></resources></event>
+<event id="484549" timesort="13301700" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:00 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454185.html">GC-S1_BC2_R1.9_Topo-TD</a></item></module>
+<staff>
+<item><a href="s60981.html">VERDIER Thomas</a></item></staff>
+<room>
+<item><a href="r9776.html">GC25</a></item></room></resources></event>
+<event id="490503" timesort="13301630" colour="FFFFBF">
+<day>0</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454222.html">GC-S1_SAE1.3_BC2_ReleveTopo-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24437.html">GCTP4 geotech topo</a></item></room></resources>
+<notes> </notes></event>
+<event id="490502" timesort="13301630" colour="FFFFBF">
+<day>0</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454222.html">GC-S1_SAE1.3_BC2_ReleveTopo-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item>
+<item><a href="r24437.html">GCTP4 geotech topo</a></item></room></resources>
+<notes> </notes></event>
+<event id="460215" timesort="13301730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454182.html">GC-S1_BC2_R1.8_TravauxPublics-TD</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item><a href="r9765.html">GC11</a></item></room></resources></event>
+<event id="460215" timesort="13301730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454182.html">GC-S1_BC2_R1.8_TravauxPublics-TD</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item><a href="r9765.html">GC11</a></item></room></resources></event>
+<event id="460477" timesort="13301730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454218.html">GC-S1_SAE1.2_BC2_ProjetOuvragedArt-TD</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460477" timesort="13301730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454218.html">GC-S1_SAE1.2_BC2_ProjetOuvragedArt-TD</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460477" timesort="13301730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454218.html">GC-S1_SAE1.2_BC2_ProjetOuvragedArt-TD</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460477" timesort="13301730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454218.html">GC-S1_SAE1.2_BC2_ProjetOuvragedArt-TD</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="460477" timesort="13301730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454218.html">GC-S1_SAE1.2_BC2_ProjetOuvragedArt-TD</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="485306" timesort="14001730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-17:30 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454185.html">GC-S1_BC2_R1.9_Topo-TD</a></item></module>
+<staff>
+<item><a href="s60981.html">VERDIER Thomas</a></item></staff>
+<room>
+<item><a href="r9776.html">GC25</a></item></room></resources></event>
+<event id="485305" timesort="14001730" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-17:30 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454185.html">GC-S1_BC2_R1.9_Topo-TD</a></item></module>
+<staff>
+<item><a href="s60981.html">VERDIER Thomas</a></item></staff>
+<room>
+<item><a href="r9778.html">GC27</a></item></room></resources></event>
+<event id="392730" timesort="07302200" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392736" timesort="07302200" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392736" timesort="07302200" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450264" timesort="07302200" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450256" timesort="07302200" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450259" timesort="07302200" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="483258" timesort="08000930" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9948.html">ESCADEILLAS Gilles</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="483258" timesort="08000930" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9948.html">ESCADEILLAS Gilles</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460219" timesort="08000930" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454184.html">GC-S1_BC2_R1.9_Topo-CM</a></item></module>
+<staff>
+<item><a href="s104892.html">BERTRAND Jean-Louis</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460198" timesort="08000930" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454178.html">GC-S1_BC1_R1.7_StructPorteuses-CM</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460198" timesort="08000930" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454178.html">GC-S1_BC1_R1.7_StructPorteuses-CM</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460198" timesort="08000930" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454178.html">GC-S1_BC1_R1.7_StructPorteuses-CM</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460207" timesort="08000930" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454181.html">GC-S1_BC2_R1.8_TravauxPublics-CM</a></item></module>
+<staff>
+<item><a href="s41742.html">DEBY Fabrice</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460330" timesort="08001000" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454205.html">GC-S1_BC5_R1.12_Env-CM</a></item></module>
+<staff>
+<item><a href="s382834.html">CLOUZEAU Lucas</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460330" timesort="08001000" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454205.html">GC-S1_BC5_R1.12_Env-CM</a></item></module>
+<staff>
+<item><a href="s382834.html">CLOUZEAU Lucas</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="486135" timesort="08300930" colour="FFD7B0">
+<day>1</day>
+<prettytimes>08:30-09:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>09:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454245.html">GC-S1_TRA_R1.01_Methodo-TD</a></item></module>
+<staff>
+<item><a href="s9944.html">ROUX Angelique</a></item></staff>
+<room>
+<item><a href="r9769.html">GC15</a></item></room></resources></event>
+<event id="460120" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460120" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460120" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460120" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460120" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460120" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460393" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s60721.html">PATAPY Cedric</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460353" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454202.html">GC-S1_BC4_R1.14_Chiffrage-CM</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="502366" timesort="09301200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-12:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454248.html">GC-S1_TRA_R1.17_PPP1-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources></event>
+<event id="460154" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="480546" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources></event>
+<event id="488620" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources></event>
+<event id="460242" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s10015.html">BALAYSSAC Jean-Paul</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460242" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s10015.html">BALAYSSAC Jean-Paul</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460242" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s10015.html">BALAYSSAC Jean-Paul</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460242" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s10015.html">BALAYSSAC Jean-Paul</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460289" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454190.html">GC-S1_BC3_R1.11_ReseauxElec-CM</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460208" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454181.html">GC-S1_BC2_R1.8_TravauxPublics-CM</a></item></module>
+<staff>
+<item><a href="s41742.html">DEBY Fabrice</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460208" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454181.html">GC-S1_BC2_R1.8_TravauxPublics-CM</a></item></module>
+<staff>
+<item><a href="s41742.html">DEBY Fabrice</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460394" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s60721.html">PATAPY Cedric</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="480426" timesort="13301530" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454194.html">GC-S1_BC3_R1.11_ReseauxHydrau-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="480428" timesort="13301430" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-14:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>14:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489243" timesort="13301530" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489243" timesort="13301530" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489243" timesort="13301530" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489243" timesort="13301530" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="485591" timesort="13301530" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489244" timesort="13301530" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454191.html">GC-S1_BC3_R1.11_ReseauxElec-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490527" timesort="13301800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-18:00 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454227.html">GC-S1_SAE1.5_BC3_Reseaux-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490526" timesort="13301800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-18:00 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454227.html">GC-S1_SAE1.5_BC3_Reseaux-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r24438.html">GCTP5 etage elec</a></item></room></resources></event>
+<event id="460259" timesort="13301530" colour="FFFFBF">
+<day>1</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454189.html">GC-S1_BC3_R1.10_MecaStruct-TP</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r24439.html">GCTP6 rdm</a></item></room></resources></event>
+<event id="460259" timesort="13301530" colour="FFFFBF">
+<day>1</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454189.html">GC-S1_BC3_R1.10_MecaStruct-TP</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r24439.html">GCTP6 rdm</a></item></room></resources></event>
+<event id="460259" timesort="13301530" colour="FFFFBF">
+<day>1</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454189.html">GC-S1_BC3_R1.10_MecaStruct-TP</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r24439.html">GCTP6 rdm</a></item></room></resources></event>
+<event id="460259" timesort="13301530" colour="FFFFBF">
+<day>1</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454189.html">GC-S1_BC3_R1.10_MecaStruct-TP</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r24439.html">GCTP6 rdm</a></item></room></resources></event>
+<event id="460502" timesort="13301630" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-16:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454224.html">GC-S1_SAE1.4_BC3_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9775.html">GC24</a></item></room></resources></event>
+<event id="460502" timesort="13301630" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-16:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454224.html">GC-S1_SAE1.4_BC3_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9775.html">GC24</a></item></room></resources></event>
+<event id="460502" timesort="13301630" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:30-16:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454224.html">GC-S1_SAE1.4_BC3_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources></event>
+<event id="480430" timesort="14301630" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:30-16:30 TD</prettytimes>
+<starttime>14:30</starttime>
+<endtime>16:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454194.html">GC-S1_BC3_R1.11_ReseauxHydrau-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="480544" timesort="15301730" colour="FFD7B0">
+<day>1</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="480431" timesort="15301730" colour="FFD7B0">
+<day>1</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454194.html">GC-S1_BC3_R1.11_ReseauxHydrau-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="480431" timesort="15301730" colour="FFD7B0">
+<day>1</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454194.html">GC-S1_BC3_R1.11_ReseauxHydrau-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489245" timesort="15301730" colour="FFD7B0">
+<day>1</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454191.html">GC-S1_BC3_R1.11_ReseauxElec-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489245" timesort="15301730" colour="FFD7B0">
+<day>1</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454191.html">GC-S1_BC3_R1.11_ReseauxElec-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489245" timesort="15301730" colour="FFD7B0">
+<day>1</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454191.html">GC-S1_BC3_R1.11_ReseauxElec-TD</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489242" timesort="15301730" colour="FFD7B0">
+<day>1</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460282" timesort="15301730" colour="FFFFBF">
+<day>1</day>
+<prettytimes>15:30-17:30 TP</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454195.html">GC-S1_BC3_R1.11_ReseauxHydrau-TP</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r24438.html">GCTP5 etage elec</a></item>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="460282" timesort="15301730" colour="FFFFBF">
+<day>1</day>
+<prettytimes>15:30-17:30 TP</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454195.html">GC-S1_BC3_R1.11_ReseauxHydrau-TP</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r24438.html">GCTP5 etage elec</a></item>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="460307" timesort="15301730" colour="FFFFBF">
+<day>1</day>
+<prettytimes>15:30-17:30 TP</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454192.html">GC-S1_BC3_R1.11_ReseauxElec-TP</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r24438.html">GCTP5 etage elec</a></item>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="460307" timesort="15301730" colour="FFFFBF">
+<day>1</day>
+<prettytimes>15:30-17:30 TP</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454192.html">GC-S1_BC3_R1.11_ReseauxElec-TP</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r24438.html">GCTP5 etage elec</a></item>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="450262" timesort="07302200" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392737" timesort="07302200" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392737" timesort="07302200" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450265" timesort="07302200" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392743" timesort="07302200" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392743" timesort="07302200" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="460335" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454200.html">GC-S1_BC4_R1.13_ModesConstructifs-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="460335" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454200.html">GC-S1_BC4_R1.13_ModesConstructifs-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="460335" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454200.html">GC-S1_BC4_R1.13_ModesConstructifs-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="460335" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454200.html">GC-S1_BC4_R1.13_ModesConstructifs-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="486964" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454203.html">GC-S1_BC4_R1.14_Chiffrage-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="502400" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="502400" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources></event>
+<event id="489521" timesort="08001000" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="490090" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454203.html">GC-S1_BC4_R1.14_Chiffrage-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources>
+<notes>TD avant métré</notes></event>
+<event id="485682" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454203.html">GC-S1_BC4_R1.14_Chiffrage-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources>
+<notes>TD avant métré</notes></event>
+<event id="491634" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="491633" timesort="08001000" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources></event>
+<event id="489956" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources></event>
+<event id="489958" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item></room></resources></event>
+<event id="489960" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item></room></resources></event>
+<event id="502399" timesort="08001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9787.html">GCTP7</a></item></room></resources></event>
+<event id="489536" timesort="10001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources>
+<notes>Contrôle</notes></event>
+<event id="491635" timesort="10001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454230.html">GC-S1_SAE1.6_BC4_Devis-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r24432.html">GC07</a></item></room></resources></event>
+<event id="460530" timesort="13301530" colour="FFD7B0">
+<day>2</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454236.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460530" timesort="13301530" colour="FFD7B0">
+<day>2</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454236.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460553" timesort="13301530" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454237.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TP</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="460367" timesort="13301530" colour="FFD7B0">
+<day>2</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454209.html">GC-S1_BC5_R1.15_FCB-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460367" timesort="13301530" colour="FFD7B0">
+<day>2</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454209.html">GC-S1_BC5_R1.15_FCB-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460367" timesort="13301530" colour="FFD7B0">
+<day>2</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454209.html">GC-S1_BC5_R1.15_FCB-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460367" timesort="13301530" colour="FFD7B0">
+<day>2</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454209.html">GC-S1_BC5_R1.15_FCB-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="489900" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454213.html">GC-S1_BC5_R1.16_Materiaux-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24434.html">GCTP1 materiau</a></item></room></resources></event>
+<event id="489900" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454213.html">GC-S1_BC5_R1.16_Materiaux-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24434.html">GCTP1 materiau</a></item></room></resources></event>
+<event id="489900" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454213.html">GC-S1_BC5_R1.16_Materiaux-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24434.html">GCTP1 materiau</a></item></room></resources></event>
+<event id="460382" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454210.html">GC-S1_BC5_R1.15_FCB-TP</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r24435.html">GCTP2 mach thermiques</a></item></room></resources></event>
+<event id="460382" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454210.html">GC-S1_BC5_R1.15_FCB-TP</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r24435.html">GCTP2 mach thermiques</a></item></room></resources></event>
+<event id="460382" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454210.html">GC-S1_BC5_R1.15_FCB-TP</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r24435.html">GCTP2 mach thermiques</a></item></room></resources></event>
+<event id="460382" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454210.html">GC-S1_BC5_R1.15_FCB-TP</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r24435.html">GCTP2 mach thermiques</a></item></room></resources></event>
+<event id="489899" timesort="13301630" colour="FFFFBF">
+<day>2</day>
+<prettytimes>13:30-16:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454213.html">GC-S1_BC5_R1.16_Materiaux-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24434.html">GCTP1 materiau</a></item></room></resources></event>
+<event id="460570" timesort="13301630" colour="FFD7B0">
+<day>2</day>
+<prettytimes>13:30-16:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>16:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454233.html">GC-S1_SAE1.7_BC5_AUTONOM_OuvrageExistant-TD</a></item></module>
+<room>
+<item><a href="r9778.html">GC27</a></item></room></resources></event>
+<event id="480424" timesort="15301730" colour="FFD7B0">
+<day>2</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460581" timesort="15301730" colour="FFFFBF">
+<day>2</day>
+<prettytimes>15:30-17:30 TP</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454234.html">GC-S1_SAE1.7_BC5_AUTONOM_OuvrageExistant-TP</a></item></module></resources></event>
+<event id="460408" timesort="15301730" colour="FFD7B0">
+<day>2</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454212.html">GC-S1_BC5_R1.16_Materiaux-TD</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="480432" timesort="15301630" colour="FFD7B0">
+<day>2</day>
+<prettytimes>15:30-16:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>16:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454188.html">GC-S1_BC3_R1.10_MecaStruct-TD</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460409" timesort="16301730" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:30-17:30 TD</prettytimes>
+<starttime>16:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454212.html">GC-S1_BC5_R1.16_Materiaux-TD</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460531" timesort="16301730" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:30-17:30 TD</prettytimes>
+<starttime>16:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454236.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460531" timesort="16301730" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:30-17:30 TD</prettytimes>
+<starttime>16:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454236.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TD</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460554" timesort="16301730" colour="FFFFBF">
+<day>2</day>
+<prettytimes>16:30-17:30 TP</prettytimes>
+<starttime>16:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454237.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="460554" timesort="16301730" colour="FFFFBF">
+<day>2</day>
+<prettytimes>16:30-17:30 TP</prettytimes>
+<starttime>16:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454237.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="460554" timesort="16301730" colour="FFFFBF">
+<day>2</day>
+<prettytimes>16:30-17:30 TP</prettytimes>
+<starttime>16:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454237.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="460554" timesort="16301730" colour="FFFFBF">
+<day>2</day>
+<prettytimes>16:30-17:30 TP</prettytimes>
+<starttime>16:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454237.html">GC-S1_SAE1.7_BC5_OuvrageExistant-TP</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item></staff>
+<room>
+<item><a href="r24440.html">GCTP8 hydrau</a></item></room></resources></event>
+<event id="392732" timesort="07302200" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392723" timesort="07302200" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392738" timesort="07302200" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392738" timesort="07302200" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450266" timesort="07302200" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392744" timesort="07302200" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392744" timesort="07302200" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392719" timesort="07302200" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-22:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="484998" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454176.html">GC-S1_BC1_R1.6_Dessin-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="484931" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454176.html">GC-S1_BC1_R1.6_Dessin-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="484935" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454176.html">GC-S1_BC1_R1.6_Dessin-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9765.html">GC11</a></item></room></resources></event>
+<event id="484939" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454215.html">GC-S1_SAE1.1_BC1_ProjetBatiment-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item></room></resources></event>
+<event id="484963" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454215.html">GC-S1_SAE1.1_BC1_ProjetBatiment-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="484971" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454173.html">GC-S1_BC1_R1.05_Techno_et_ASP-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="484972" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454173.html">GC-S1_BC1_R1.05_Techno_et_ASP-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item>
+<item><a href="r9765.html">GC11</a></item></room></resources></event>
+<event id="460203" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454180.html">GC-S1_BC1_R1.7_StructPorteuses-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9770.html">GC16</a></item></room></resources></event>
+<event id="485002" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454215.html">GC-S1_SAE1.1_BC1_ProjetBatiment-TD</a></item></module>
+<staff>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="502270" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454215.html">GC-S1_SAE1.1_BC1_ProjetBatiment-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="502270" timesort="08301230" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:30-12:30 TD</prettytimes>
+<starttime>08:30</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454215.html">GC-S1_SAE1.1_BC1_ProjetBatiment-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9764.html">GC10</a></item></room></resources></event>
+<event id="487212" timesort="12301300" colour="FFD7B0">
+<day>3</day>
+<prettytimes>12:30-13:00 TD</prettytimes>
+<starttime>12:30</starttime>
+<endtime>13:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454245.html">GC-S1_TRA_R1.01_Methodo-TD</a></item></module>
+<staff>
+<item><a href="s9944.html">ROUX Angelique</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item></room></resources></event>
+<event id="484651" timesort="13301530" colour="FFFFBF">
+<day>3</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454255.html">GC-S1_TRA_R1.2_Maths-TP</a></item></module>
+<staff>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="502350" timesort="13301430" colour="BFBFBF">
+<day>3</day>
+<prettytimes>13:30-14:30 Rattrapages</prettytimes>
+<starttime>13:30</starttime>
+<endtime>14:30</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9948.html">ESCADEILLAS Gilles</a></item></staff>
+<room>
+<item><a href="r9762.html">GC04</a></item></room></resources></event>
+<event id="487682" timesort="13301430" colour="BFBFBF">
+<day>3</day>
+<prettytimes>13:30-14:30 Rattrapages</prettytimes>
+<starttime>13:30</starttime>
+<endtime>14:30</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454209.html">GC-S1_BC5_R1.15_FCB-TD</a></item></module>
+<staff>
+<item><a href="s80908.html">BERNARD Caroline</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources></event>
+<event id="503845" timesort="13301430" colour="BFBFBF">
+<day>3</day>
+<prettytimes>13:30-14:30 Rattrapages</prettytimes>
+<starttime>13:30</starttime>
+<endtime>14:30</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item>
+<item><a href="g500843.html">GC-S2</a></item></group>
+<module>
+<item><a href="m454212.html">GC-S1_BC5_R1.16_Materiaux-TD</a></item></module>
+<staff>
+<item><a href="s60721.html">PATAPY Cedric</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Rattrapage S1</notes></event>
+<event id="490776" timesort="14151800" colour="DAFDB8">
+<day>3</day>
+<prettytimes>14:15-18:00 Réservation</prettytimes>
+<starttime>14:15</starttime>
+<endtime>18:00</endtime>
+<category>Réservation</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<staff>
+<item><a href="s411794.html">LASSERRE Bastien</a></item></staff></resources>
+<notes>Visites de chantier organisées par la FFB</notes></event>
+<event id="486523" timesort="14301630" colour="FFFFBF">
+<day>3</day>
+<prettytimes>14:30-16:30 TP</prettytimes>
+<starttime>14:30</starttime>
+<endtime>16:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454255.html">GC-S1_TRA_R1.2_Maths-TP</a></item></module>
+<staff>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources></event>
+<event id="502351" timesort="14351535" colour="BFBFBF">
+<day>3</day>
+<prettytimes>14:35-15:35 Rattrapages</prettytimes>
+<starttime>14:35</starttime>
+<endtime>15:35</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454181.html">GC-S1_BC2_R1.8_TravauxPublics-CM</a></item></module>
+<staff>
+<item><a href="s41742.html">DEBY Fabrice</a></item></staff>
+<room>
+<item><a href="r9762.html">GC04</a></item></room></resources></event>
+<event id="502353" timesort="14351505" colour="BFBFBF">
+<day>3</day>
+<prettytimes>14:35-15:05 Rattrapages</prettytimes>
+<starttime>14:35</starttime>
+<endtime>15:05</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454205.html">GC-S1_BC5_R1.12_Env-CM</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources></event>
+<event id="487683" timesort="14351605" colour="BFBFBF">
+<day>3</day>
+<prettytimes>14:35-16:05 Rattrapages</prettytimes>
+<starttime>14:35</starttime>
+<endtime>16:05</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item>
+<item><a href="g500843.html">GC-S2</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s10015.html">BALAYSSAC Jean-Paul</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Rattrapage S1</notes></event>
+<event id="494052" timesort="15001630" colour="BEEAFF">
+<day>3</day>
+<prettytimes>15:00-16:30 CM</prettytimes>
+<starttime>15:00</starttime>
+<endtime>16:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item>
+<item><a href="g24414.html">GC-S1E</a></item>
+<item><a href="g24415.html">GC-S1F</a></item>
+<item><a href="g24416.html">GC-S1G</a></item></group>
+<module>
+<item><a href="m486737.html">GC-3PE3-TD</a></item></module>
+<staff>
+<item><a href="s319304.html">LEDRU Karine</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources>
+<notes>CV-LM-LinkedIn</notes></event>
+<event id="502347" timesort="16101710" colour="BFBFBF">
+<day>3</day>
+<prettytimes>16:10-17:10 Rattrapages</prettytimes>
+<starttime>16:10</starttime>
+<endtime>17:10</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item>
+<item><a href="g500843.html">GC-S2</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Rattrapage S1</notes></event>
+<event id="392733" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="489162" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392724" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392725" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450267" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392746" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392746" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392720" timesort="07302200" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="485417" timesort="07550915" colour="BF7FFF">
+<day>4</day>
+<prettytimes>07:55-09:15 Examen</prettytimes>
+<starttime>07:55</starttime>
+<endtime>09:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454181.html">GC-S1_BC2_R1.8_TravauxPublics-CM</a></item></module>
+<staff>
+<item><a href="s10019.html">GACHEN Chantal</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="460395" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9948.html">ESCADEILLAS Gilles</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460314" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454196.html">GC-S1_BC4_R1.12_Intervenants-CM</a></item></module>
+<staff>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460314" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454196.html">GC-S1_BC4_R1.12_Intervenants-CM</a></item></module>
+<staff>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460314" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454196.html">GC-S1_BC4_R1.12_Intervenants-CM</a></item></module>
+<staff>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460354" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454202.html">GC-S1_BC4_R1.14_Chiffrage-CM</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460354" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454202.html">GC-S1_BC4_R1.14_Chiffrage-CM</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="485405" timesort="08001000" colour="BF7FFF">
+<day>4</day>
+<prettytimes>08:00-10:00 Examen</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454193.html">GC-S1_BC3_R1.11_ReseauxHydrau-CM</a></item></module>
+<staff>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="485410" timesort="08001000" colour="BF7FFF">
+<day>4</day>
+<prettytimes>08:00-10:00 Examen</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454184.html">GC-S1_BC2_R1.9_Topo-CM</a></item></module>
+<staff>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item><a href="r9776.html">GC25</a></item></room></resources>
+<notes>Tiers Temps</notes></event>
+<event id="460469" timesort="08001000" colour="FFD7B0">
+<day>4</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454215.html">GC-S1_SAE1.1_BC1_ProjetBatiment-TD</a></item></module>
+<staff>
+<item><a href="s319318.html">BOUTALEB Mohamed</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item></room></resources>
+<notes>Partiel ressources R1.5 et R1.7</notes></event>
+<event id="487681" timesort="08000930" colour="BFBFBF">
+<day>4</day>
+<prettytimes>08:00-09:30 Rattrapages</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454190.html">GC-S1_BC3_R1.11_ReseauxElec-CM</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item><a href="r9762.html">GC04</a></item></room></resources>
+<notes>Réseaux Humides</notes></event>
+<event id="485420" timesort="08001000" colour="BF7FFF">
+<day>4</day>
+<prettytimes>08:00-10:00 Examen</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s9981.html">CASSAGNABERE Franck</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="480334" timesort="08150915" colour="BF7FFF">
+<day>4</day>
+<prettytimes>08:15-09:15 Examen</prettytimes>
+<starttime>08:15</starttime>
+<endtime>09:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454181.html">GC-S1_BC2_R1.8_TravauxPublics-CM</a></item></module>
+<staff>
+<item><a href="s80908.html">BERNARD Caroline</a></item>
+<item><a href="s41742.html">DEBY Fabrice</a></item>
+<item><a href="s411794.html">LASSERRE Bastien</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="480289" timesort="08301000" colour="BF7FFF">
+<day>4</day>
+<prettytimes>08:30-10:00 Examen</prettytimes>
+<starttime>08:30</starttime>
+<endtime>10:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454193.html">GC-S1_BC3_R1.11_ReseauxHydrau-CM</a></item></module>
+<staff>
+<item><a href="s362338.html">AUGER Emilie</a></item>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="480329" timesort="08301000" colour="BF7FFF">
+<day>4</day>
+<prettytimes>08:30-10:00 Examen</prettytimes>
+<starttime>08:30</starttime>
+<endtime>10:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454184.html">GC-S1_BC2_R1.9_Topo-CM</a></item></module>
+<staff>
+<item><a href="s104892.html">BERTRAND Jean-Louis</a></item>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item>
+<item><a href="s60981.html">VERDIER Thomas</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="487679" timesort="08300915" colour="BFBFBF">
+<day>4</day>
+<prettytimes>08:30-09:15 Rattrapages</prettytimes>
+<starttime>08:30</starttime>
+<endtime>09:15</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454196.html">GC-S1_BC4_R1.12_Intervenants-CM</a></item></module>
+<staff>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item><a href="r9762.html">GC04</a></item></room></resources></event>
+<event id="502349" timesort="08301000" colour="BFBFBF">
+<day>4</day>
+<prettytimes>08:30-10:00 Rattrapages</prettytimes>
+<starttime>08:30</starttime>
+<endtime>10:00</endtime>
+<category>Rattrapages</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454184.html">GC-S1_BC2_R1.9_Topo-CM</a></item></module>
+<staff>
+<item><a href="s104892.html">BERTRAND Jean-Louis</a></item></staff>
+<room>
+<item><a href="r9762.html">GC04</a></item></room></resources></event>
+<event id="480336" timesort="08301000" colour="BF7FFF">
+<day>4</day>
+<prettytimes>08:30-10:00 Examen</prettytimes>
+<starttime>08:30</starttime>
+<endtime>10:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s10015.html">BALAYSSAC Jean-Paul</a></item>
+<item><a href="s104892.html">BERTRAND Jean-Louis</a></item>
+<item><a href="s411794.html">LASSERRE Bastien</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="460952" timesort="09001100" colour="FF7FBF">
+<day>4</day>
+<prettytimes>09:00-11:00 PRES</prettytimes>
+<starttime>09:00</starttime>
+<endtime>11:00</endtime>
+<category>PRES</category>
+<prettyweeks></prettyweeks>
+<rawweeks>YNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources>
+<notes>Réunion de pré-rentrée</notes></event>
+<event id="460182" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454172.html">GC_S1_BC1_R1.05_Techno_et_ASP-CM</a></item></module>
+<staff>
+<item><a href="s60657.html">ESCUDIER Leonore</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460182" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454172.html">GC_S1_BC1_R1.05_Techno_et_ASP-CM</a></item></module>
+<staff>
+<item><a href="s60657.html">ESCUDIER Leonore</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460182" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454172.html">GC_S1_BC1_R1.05_Techno_et_ASP-CM</a></item></module>
+<staff>
+<item><a href="s60657.html">ESCUDIER Leonore</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460182" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454172.html">GC_S1_BC1_R1.05_Techno_et_ASP-CM</a></item></module>
+<staff>
+<item><a href="s60657.html">ESCUDIER Leonore</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460209" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454181.html">GC-S1_BC2_R1.8_TravauxPublics-CM</a></item></module>
+<staff>
+<item><a href="s41742.html">DEBY Fabrice</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460396" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s60721.html">PATAPY Cedric</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="480332" timesort="09301100" colour="BF7FFF">
+<day>4</day>
+<prettytimes>09:30-11:00 Examen</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454190.html">GC-S1_BC3_R1.11_ReseauxElec-CM</a></item></module>
+<staff>
+<item><a href="s191979.html">CAGNON Hugo</a></item>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485416" timesort="09301130" colour="BF7FFF">
+<day>4</day>
+<prettytimes>09:30-11:30 Examen</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:30</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454190.html">GC-S1_BC3_R1.11_ReseauxElec-CM</a></item></module>
+<staff>
+<item><a href="s303125.html">LAOU Lamyaa</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="485418" timesort="09551115" colour="BF7FFF">
+<day>4</day>
+<prettytimes>09:55-11:15 Examen</prettytimes>
+<starttime>09:55</starttime>
+<endtime>11:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454209.html">GC-S1_BC5_R1.15_FCB-TD</a></item></module>
+<staff>
+<item><a href="s9943.html">KLYSZ Gilles</a></item></staff>
+<room>
+<item><a href="r9776.html">GC25</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="490391" timesort="10001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources></event>
+<event id="480330" timesort="10151115" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:15-11:15 Examen</prettytimes>
+<starttime>10:15</starttime>
+<endtime>11:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s10016.html">CARCASSES Myriam</a></item>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485414" timesort="10151135" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:15-11:35 Examen</prettytimes>
+<starttime>10:15</starttime>
+<endtime>11:35</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s60657.html">ESCUDIER Leonore</a></item></staff>
+<room>
+<item><a href="r9776.html">GC25</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="480331" timesort="10151115" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:15-11:15 Examen</prettytimes>
+<starttime>10:15</starttime>
+<endtime>11:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9948.html">ESCADEILLAS Gilles</a></item>
+<item><a href="s480653.html">KOUTA Nathalie</a></item>
+<item><a href="s60721.html">PATAPY Cedric</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485415" timesort="10151135" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:15-11:35 Examen</prettytimes>
+<starttime>10:15</starttime>
+<endtime>11:35</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9776.html">GC25</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="480367" timesort="10151115" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:15-11:15 Examen</prettytimes>
+<starttime>10:15</starttime>
+<endtime>11:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454209.html">GC-S1_BC5_R1.15_FCB-TD</a></item></module>
+<staff>
+<item><a href="s362338.html">AUGER Emilie</a></item>
+<item><a href="s80908.html">BERNARD Caroline</a></item>
+<item><a href="s191979.html">CAGNON Hugo</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="480344" timesort="10151115" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:15-11:15 Examen</prettytimes>
+<starttime>10:15</starttime>
+<endtime>11:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s9936.html">CANDALOT Roland</a></item>
+<item><a href="s9923.html">CHAPPEY Edouard</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485421" timesort="10151135" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:15-11:35 Examen</prettytimes>
+<starttime>10:15</starttime>
+<endtime>11:35</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454253.html">GC-S1_TRA_R1.2_Maths-CM</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="480324" timesort="10301130" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:30-11:30 Examen</prettytimes>
+<starttime>10:30</starttime>
+<endtime>11:30</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454196.html">GC-S1_BC4_R1.12_Intervenants-CM</a></item></module>
+<staff>
+<item><a href="s60655.html">COUDERC Celine</a></item>
+<item><a href="s60657.html">ESCUDIER Leonore</a></item>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485407" timesort="10301150" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:30-11:50 Examen</prettytimes>
+<starttime>10:30</starttime>
+<endtime>11:50</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454196.html">GC-S1_BC4_R1.12_Intervenants-CM</a></item></module>
+<staff>
+<item><a href="s9944.html">ROUX Angelique</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="480351" timesort="10301130" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:30-11:30 Examen</prettytimes>
+<starttime>10:30</starttime>
+<endtime>11:30</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9948.html">ESCADEILLAS Gilles</a></item>
+<item><a href="s60721.html">PATAPY Cedric</a></item>
+<item><a href="s9930.html">VERDIER Jerome</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485419" timesort="10301150" colour="BF7FFF">
+<day>4</day>
+<prettytimes>10:30-11:50 Examen</prettytimes>
+<starttime>10:30</starttime>
+<endtime>11:50</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="460266" timesort="11001230" colour="BEEAFF">
+<day>4</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454193.html">GC-S1_BC3_R1.11_ReseauxHydrau-CM</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460266" timesort="11001230" colour="BEEAFF">
+<day>4</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454193.html">GC-S1_BC3_R1.11_ReseauxHydrau-CM</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="483257" timesort="11001230" colour="BEEAFF">
+<day>4</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s9948.html">ESCADEILLAS Gilles</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460290" timesort="11001230" colour="BEEAFF">
+<day>4</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454190.html">GC-S1_BC3_R1.11_ReseauxElec-CM</a></item></module>
+<staff>
+<item><a href="s10017.html">TURATSINZE Anaclet</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="460397" timesort="11001230" colour="BEEAFF">
+<day>4</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24405.html">GC-S1ABCD</a></item></group>
+<module>
+<item><a href="m454211.html">GC-S1_BC5_R1.16_Materiaux-CM</a></item></module>
+<staff>
+<item><a href="s60721.html">PATAPY Cedric</a></item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="480310" timesort="11151245" colour="BF7FFF">
+<day>4</day>
+<prettytimes>11:15-12:45 Examen</prettytimes>
+<starttime>11:15</starttime>
+<endtime>12:45</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s10015.html">BALAYSSAC Jean-Paul</a></item>
+<item><a href="s10016.html">CARCASSES Myriam</a></item>
+<item><a href="s9981.html">CASSAGNABERE Franck</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485406" timesort="11151315" colour="BF7FFF">
+<day>4</day>
+<prettytimes>11:15-13:15 Examen</prettytimes>
+<starttime>11:15</starttime>
+<endtime>13:15</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454187.html">GC-S1_BC3_R1.10_MecaStruct-CM</a></item></module>
+<staff>
+<item><a href="s411794.html">LASSERRE Bastien</a></item></staff>
+<room>
+<item><a href="r9777.html">GC26</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="503630" timesort="11201200" colour="BFBFDF">
+<day>4</day>
+<prettytimes>11:20-12:00 Conférence</prettytimes>
+<starttime>11:20</starttime>
+<endtime>12:00</endtime>
+<category>Conférence</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<staff>
+<item><a href="s9918.html">VILLA Marc</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources>
+<notes>Présentation alternance en BUT2</notes></event>
+<event id="480314" timesort="11301200" colour="BF7FFF">
+<day>4</day>
+<prettytimes>11:30-12:00 Examen</prettytimes>
+<starttime>11:30</starttime>
+<endtime>12:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454205.html">GC-S1_BC5_R1.12_Env-CM</a></item></module>
+<staff>
+<item><a href="s480653.html">KOUTA Nathalie</a></item>
+<item><a href="s303125.html">LAOU Lamyaa</a></item>
+<item><a href="s60721.html">PATAPY Cedric</a></item></staff>
+<room>
+<item>Salle Examen Technopolis</item></room></resources></event>
+<event id="485516" timesort="11301210" colour="BF7FFF">
+<day>4</day>
+<prettytimes>11:30-12:10 Examen</prettytimes>
+<starttime>11:30</starttime>
+<endtime>12:10</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24380.html">GC-S1</a></item></group>
+<module>
+<item><a href="m454205.html">GC-S1_BC5_R1.12_Env-CM</a></item></module>
+<staff>
+<item><a href="s9943.html">KLYSZ Gilles</a></item></staff>
+<room>
+<item><a href="r9776.html">GC25</a></item></room></resources>
+<notes>Tiers temps</notes></event>
+<event id="460089" timesort="13301530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454245.html">GC-S1_TRA_R1.01_Methodo-TD</a></item></module>
+<staff>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item></room></resources></event>
+<event id="460089" timesort="13301530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454245.html">GC-S1_TRA_R1.01_Methodo-TD</a></item></module>
+<staff>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item><a href="r9772.html">GC20</a></item></room></resources></event>
+<event id="502367" timesort="13301530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454248.html">GC-S1_TRA_R1.17_PPP1-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="502367" timesort="13301530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454248.html">GC-S1_TRA_R1.17_PPP1-TD</a></item></module>
+<staff>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="486524" timesort="13301530" colour="FFFFBF">
+<day>4</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454255.html">GC-S1_TRA_R1.2_Maths-TP</a></item></module>
+<staff>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="486524" timesort="13301530" colour="FFFFBF">
+<day>4</day>
+<prettytimes>13:30-15:30 TP</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454255.html">GC-S1_TRA_R1.2_Maths-TP</a></item></module>
+<staff>
+<item><a href="s60736.html">GEOFFROY Sandrine</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460090" timesort="14001600" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>YNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454245.html">GC-S1_TRA_R1.01_Methodo-TD</a></item></module>
+<staff>
+<item><a href="s302248.html">BALSSA Sandra</a></item>
+<item><a href="s9904.html">CUBAYNES Marie-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490392" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490392" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490392" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490392" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490392" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490392" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="490392" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item><a href="g24413.html">GC-S1D</a></item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="460166" timesort="15301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:30 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>GC-S1D2</item></group>
+<module>
+<item><a href="m454257.html">GC-S1_TRA_R1.3_Com-TD</a></item></module>
+<staff>
+<item><a href="s303123.html">FEWOU NGOULOURE Jean-Pierre</a></item></staff>
+<room>
+<item><a href="r9774.html">GC23</a></item></room></resources></event>
+<event id="392734" timesort="07302200" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392739" timesort="07302200" colour="BF7F7F" global="1">
+<day>5</day>
+<prettytimes>07:30-22:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392739" timesort="07302200" colour="BF7F7F" global="1">
+<day>5</day>
+<prettytimes>07:30-22:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="450268" timesort="07302200" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392726" timesort="07302200" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="392727" timesort="07302200" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-22:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>22:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event></timetable>

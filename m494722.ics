@@ -1,0 +1,622 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220411T060000Z
+DTEND:20220411T080000Z
+UID:CELCAT -  Département Génie Civil (497406-32)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220509T060000Z
+DTEND:20220509T080000Z
+UID:CELCAT -  Département Génie Civil (497406-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220516T060000Z
+DTEND:20220516T080000Z
+UID:CELCAT -  Département Génie Civil (497406-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220523T060000Z
+DTEND:20220523T080000Z
+UID:CELCAT -  Département Génie Civil (497406-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220411T080000Z
+DTEND:20220411T100000Z
+UID:CELCAT -  Département Génie Civil (497407-32)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220509T080000Z
+DTEND:20220509T100000Z
+UID:CELCAT -  Département Génie Civil (497407-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220516T080000Z
+DTEND:20220516T100000Z
+UID:CELCAT -  Département Génie Civil (497407-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220523T080000Z
+DTEND:20220523T100000Z
+UID:CELCAT -  Département Génie Civil (497407-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2E2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : LASSERRE
+ Bastien\nGroupe : GC-S2E2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220411T113000Z
+DTEND:20220411T133000Z
+UID:CELCAT -  Département Génie Civil (497402-32)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220509T113000Z
+DTEND:20220509T133000Z
+UID:CELCAT -  Département Génie Civil (497402-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220516T113000Z
+DTEND:20220516T133000Z
+UID:CELCAT -  Département Génie Civil (497402-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220523T113000Z
+DTEND:20220523T133000Z
+UID:CELCAT -  Département Génie Civil (497402-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220411T133000Z
+DTEND:20220411T153000Z
+UID:CELCAT -  Département Génie Civil (497403-32)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220509T133000Z
+DTEND:20220509T153000Z
+UID:CELCAT -  Département Génie Civil (497403-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220516T133000Z
+DTEND:20220516T153000Z
+UID:CELCAT -  Département Génie Civil (497403-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220523T133000Z
+DTEND:20220523T153000Z
+UID:CELCAT -  Département Génie Civil (497403-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2C2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC-S2C2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220517T060000Z
+DTEND:20220517T080000Z
+UID:CELCAT -  Département Génie Civil (497409-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220524T060000Z
+DTEND:20220524T080000Z
+UID:CELCAT -  Département Génie Civil (497398-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220517T080000Z
+DTEND:20220517T100000Z
+UID:CELCAT -  Département Génie Civil (497411-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220524T080000Z
+DTEND:20220524T100000Z
+UID:CELCAT -  Département Génie Civil (497400-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220419T113000Z
+DTEND:20220419T133000Z
+UID:CELCAT -  Département Génie Civil (497404-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220510T113000Z
+DTEND:20220510T133000Z
+UID:CELCAT -  Département Génie Civil (497404-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220517T113000Z
+DTEND:20220517T133000Z
+UID:CELCAT -  Département Génie Civil (497404-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220524T113000Z
+DTEND:20220524T133000Z
+UID:CELCAT -  Département Génie Civil (497404-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220419T133000Z
+DTEND:20220419T153000Z
+UID:CELCAT -  Département Génie Civil (497405-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220510T133000Z
+DTEND:20220510T153000Z
+UID:CELCAT -  Département Génie Civil (497405-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220517T133000Z
+DTEND:20220517T153000Z
+UID:CELCAT -  Département Génie Civil (497405-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220524T133000Z
+DTEND:20220524T153000Z
+UID:CELCAT -  Département Génie Civil (497405-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2D2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel :
+ CASSAGNABERE Franck\nGroupe : GC-S2D2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220420T060000Z
+DTEND:20220420T080000Z
+UID:CELCAT -  Département Génie Civil (497396-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220511T060000Z
+DTEND:20220511T080000Z
+UID:CELCAT -  Département Génie Civil (497396-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220518T060000Z
+DTEND:20220518T080000Z
+UID:CELCAT -  Département Génie Civil (497396-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220525T060000Z
+DTEND:20220525T080000Z
+UID:CELCAT -  Département Génie Civil (497396-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220420T080000Z
+DTEND:20220420T100000Z
+UID:CELCAT -  Département Génie Civil (497397-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220511T080000Z
+DTEND:20220511T100000Z
+UID:CELCAT -  Département Génie Civil (497397-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220518T080000Z
+DTEND:20220518T100000Z
+UID:CELCAT -  Département Génie Civil (497397-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220525T080000Z
+DTEND:20220525T100000Z
+UID:CELCAT -  Département Génie Civil (497397-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2A2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2A2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220420T113000Z
+DTEND:20220420T133000Z
+UID:CELCAT -  Département Génie Civil (497412-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220511T113000Z
+DTEND:20220511T133000Z
+UID:CELCAT -  Département Génie Civil (497412-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220518T113000Z
+DTEND:20220518T133000Z
+UID:CELCAT -  Département Génie Civil (497412-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220525T113000Z
+DTEND:20220525T133000Z
+UID:CELCAT -  Département Génie Civil (497412-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220420T133000Z
+DTEND:20220420T153000Z
+UID:CELCAT -  Département Génie Civil (497413-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220511T133000Z
+DTEND:20220511T153000Z
+UID:CELCAT -  Département Génie Civil (497413-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220518T133000Z
+DTEND:20220518T153000Z
+UID:CELCAT -  Département Génie Civil (497413-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220525T133000Z
+DTEND:20220525T153000Z
+UID:CELCAT -  Département Génie Civil (497413-38)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2G2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : CARCASSES
+ Myriam\nGroupe : GC-S2G2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220421T060000Z
+DTEND:20220421T080000Z
+UID:CELCAT -  Département Génie Civil (497408-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220512T060000Z
+DTEND:20220512T080000Z
+UID:CELCAT -  Département Génie Civil (497408-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220519T060000Z
+DTEND:20220519T080000Z
+UID:CELCAT -  Département Génie Civil (497408-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220421T080000Z
+DTEND:20220421T100000Z
+UID:CELCAT -  Département Génie Civil (497410-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220512T080000Z
+DTEND:20220512T100000Z
+UID:CELCAT -  Département Génie Civil (497410-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220519T080000Z
+DTEND:20220519T100000Z
+UID:CELCAT -  Département Génie Civil (497410-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2F2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC-S2F2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220422T113000Z
+DTEND:20220422T133000Z
+UID:CELCAT -  Département Génie Civil (497399-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220513T113000Z
+DTEND:20220513T133000Z
+UID:CELCAT -  Département Génie Civil (497399-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220520T113000Z
+DTEND:20220520T133000Z
+UID:CELCAT -  Département Génie Civil (497399-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B1
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B1\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220422T133000Z
+DTEND:20220422T153000Z
+UID:CELCAT -  Département Génie Civil (497401-33)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220513T133000Z
+DTEND:20220513T153000Z
+UID:CELCAT -  Département Génie Civil (497401-36)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220520T133000Z
+DTEND:20220520T153000Z
+UID:CELCAT -  Département Génie Civil (497401-37)
+SUMMARY:TP - GC-S2_BC3_R2.8_MecaStruct2-TP\, GC-S2B2
+LOCATION:GCTP3 etage structures
+DESCRIPTION:Mati�re : GC-S2_BC3_R2.8_MecaStruct2-TP\nPersonnel : KOUTA
+ Nathalie\nGroupe : GC-S2B2\nSalle : GCTP3 etage structures\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

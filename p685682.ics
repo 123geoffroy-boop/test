@@ -1,0 +1,3053 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241028T063000Z
+DTEND:20241028T200000Z
+UID:CELCAT -  Département Génie Civil (657878-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T063000Z
+DTEND:20241111T200000Z
+UID:CELCAT -  Département Génie Civil (657893-11)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241223T063000Z
+DTEND:20241223T200000Z
+UID:CELCAT -  Département Génie Civil (657887-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241230T063000Z
+DTEND:20241230T200000Z
+UID:CELCAT -  Département Génie Civil (657887-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250224T063000Z
+DTEND:20250224T200000Z
+UID:CELCAT -  Département Génie Civil (657894-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250414T053000Z
+DTEND:20250414T190000Z
+UID:CELCAT -  Département Génie Civil (657907-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250421T053000Z
+DTEND:20250421T190000Z
+UID:CELCAT -  Département Génie Civil (657908-34)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250609T053000Z
+DTEND:20250609T190000Z
+UID:CELCAT -  Département Génie Civil (657913-41)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T060000Z
+DTEND:20240909T073000Z
+UID:CELCAT -  Département Génie Civil (685093-2)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T060000Z
+DTEND:20240916T073000Z
+UID:CELCAT -  Département Génie Civil (685093-3)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T060000Z
+DTEND:20240923T073000Z
+UID:CELCAT -  Département Génie Civil (685093-4)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T060000Z
+DTEND:20240930T073000Z
+UID:CELCAT -  Département Génie Civil (685093-5)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T060000Z
+DTEND:20241007T073000Z
+UID:CELCAT -  Département Génie Civil (685093-6)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T070000Z
+DTEND:20241111T083000Z
+UID:CELCAT -  Département Génie Civil (685093-11)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T070000Z
+DTEND:20241118T083000Z
+UID:CELCAT -  Département Génie Civil (685093-12)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T070000Z
+DTEND:20241125T083000Z
+UID:CELCAT -  Département Génie Civil (685093-13)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241202T070000Z
+DTEND:20241202T083000Z
+UID:CELCAT -  Département Génie Civil (685093-14)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T070000Z
+DTEND:20241209T083000Z
+UID:CELCAT -  Département Génie Civil (685136-15)
+SUMMARY:TD - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T073000Z
+DTEND:20240909T090000Z
+UID:CELCAT -  Département Génie Civil (685094-2)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T073000Z
+DTEND:20240916T090000Z
+UID:CELCAT -  Département Génie Civil (685094-3)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T073000Z
+DTEND:20240923T090000Z
+UID:CELCAT -  Département Génie Civil (685094-4)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T083000Z
+DTEND:20241111T100000Z
+UID:CELCAT -  Département Génie Civil (685094-11)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T083000Z
+DTEND:20241118T100000Z
+UID:CELCAT -  Département Génie Civil (685094-12)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T083000Z
+DTEND:20241125T100000Z
+UID:CELCAT -  Département Génie Civil (685094-13)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241202T083000Z
+DTEND:20241202T100000Z
+UID:CELCAT -  Département Génie Civil (685094-14)
+SUMMARY:TD - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T083000Z
+DTEND:20241209T100000Z
+UID:CELCAT -  Département Génie Civil (685137-15)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T083000Z
+DTEND:20240902T100000Z
+UID:CELCAT -  Département Génie Civil (683741-1)
+SUMMARY:R�union - inS5C
+LOCATION:204
+DESCRIPTION:Personnel : KANDI Mohamed-Ali\nGroupe : inS5C\nSalle :
+ 204\nRemarques : Rentr�e BUT3. \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T090000Z
+DTEND:20240916T103000Z
+UID:CELCAT -  Département Génie Civil (688936-3)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T090000Z
+DTEND:20240923T103000Z
+UID:CELCAT -  Département Génie Civil (688928-4)
+SUMMARY:CM - R5.A13 Economie durable et num�rique\, R5.B11 Economie
+ durable et num�rique\, inS5A\, inS5C
+LOCATION:118
+DESCRIPTION:Mati�re : R5.A13 Economie durable et num�rique\, R5.B11
+ Economie durable et num�rique\nPersonnel : KANDI Mohamed-Ali\nGroupe : inS5A\,
+ inS5C\nSalle : 118\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T090000Z
+DTEND:20240930T103000Z
+UID:CELCAT -  Département Génie Civil (688908-5)
+SUMMARY:Examen - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T090000Z
+DTEND:20241007T103000Z
+UID:CELCAT -  Département Génie Civil (688897-6)
+SUMMARY:Examen - R5.B07 Virtualisation avanc�e\, inS5A\, inS5C
+LOCATION:118
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5A\, inS5C\nSalle : 118\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T100000Z
+DTEND:20241111T113000Z
+UID:CELCAT -  Département Génie Civil (685128-11)
+SUMMARY:CM - R5.B06 Services complexes\, inS5C
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T100000Z
+DTEND:20241118T113000Z
+UID:CELCAT -  Département Génie Civil (685134-12)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T100000Z
+DTEND:20241125T113000Z
+UID:CELCAT -  Département Génie Civil (685134-13)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241202T100000Z
+DTEND:20241202T113000Z
+UID:CELCAT -  Département Génie Civil (685134-14)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T100000Z
+DTEND:20241209T113000Z
+UID:CELCAT -  Département Génie Civil (685134-15)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T120000Z
+DTEND:20240902T150000Z
+UID:CELCAT -  Département Génie Civil (682930-1)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T120000Z
+DTEND:20240909T133000Z
+UID:CELCAT -  Département Génie Civil (685096-2)
+SUMMARY:CM - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\, LABORDE Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T130000Z
+DTEND:20241111T143000Z
+UID:CELCAT -  Département Génie Civil (685096-11)
+SUMMARY:CM - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\, LABORDE Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T120000Z
+DTEND:20240916T133000Z
+UID:CELCAT -  Département Génie Civil (685117-3)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T120000Z
+DTEND:20240923T133000Z
+UID:CELCAT -  Département Génie Civil (685117-4)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T120000Z
+DTEND:20240930T133000Z
+UID:CELCAT -  Département Génie Civil (685117-5)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T120000Z
+DTEND:20241007T133000Z
+UID:CELCAT -  Département Génie Civil (685117-6)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T130000Z
+DTEND:20241118T143000Z
+UID:CELCAT -  Département Génie Civil (685117-12)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T130000Z
+DTEND:20241125T143000Z
+UID:CELCAT -  Département Génie Civil (685117-13)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241202T130000Z
+DTEND:20241202T143000Z
+UID:CELCAT -  Département Génie Civil (685117-14)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T130000Z
+DTEND:20241209T143000Z
+UID:CELCAT -  Département Génie Civil (685117-15)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T133000Z
+DTEND:20240909T150000Z
+UID:CELCAT -  Département Génie Civil (685097-2)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T133000Z
+DTEND:20240916T150000Z
+UID:CELCAT -  Département Génie Civil (685097-3)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T133000Z
+DTEND:20240923T150000Z
+UID:CELCAT -  Département Génie Civil (685097-4)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T133000Z
+DTEND:20240930T150000Z
+UID:CELCAT -  Département Génie Civil (685097-5)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T133000Z
+DTEND:20241007T150000Z
+UID:CELCAT -  Département Génie Civil (685097-6)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T143000Z
+DTEND:20241118T160000Z
+UID:CELCAT -  Département Génie Civil (685097-12)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T143000Z
+DTEND:20241125T160000Z
+UID:CELCAT -  Département Génie Civil (685097-13)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241202T143000Z
+DTEND:20241202T160000Z
+UID:CELCAT -  Département Génie Civil (685097-14)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T143000Z
+DTEND:20241209T160000Z
+UID:CELCAT -  Département Génie Civil (685097-15)
+SUMMARY:TD - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T143000Z
+DTEND:20241111T160000Z
+UID:CELCAT -  Département Génie Civil (685129-11)
+SUMMARY:CM - R5.B06 Services complexes\, inS5C
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241029T063000Z
+DTEND:20241029T200000Z
+UID:CELCAT -  Département Génie Civil (657879-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241224T063000Z
+DTEND:20241224T200000Z
+UID:CELCAT -  Département Génie Civil (657888-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241231T063000Z
+DTEND:20241231T200000Z
+UID:CELCAT -  Département Génie Civil (657888-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250225T063000Z
+DTEND:20250225T200000Z
+UID:CELCAT -  Département Génie Civil (657895-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250415T053000Z
+DTEND:20250415T190000Z
+UID:CELCAT -  Département Génie Civil (657903-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250422T053000Z
+DTEND:20250422T190000Z
+UID:CELCAT -  Département Génie Civil (657903-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T060000Z
+DTEND:20240903T090000Z
+UID:CELCAT -  Département Génie Civil (682931-1)
+SUMMARY:CM - R5.B04 Prog. Syst�me\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B04 Prog. Syst�me\nPersonnel : CARRARA
+ Jean-Paul\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T060000Z
+DTEND:20240910T073000Z
+UID:CELCAT -  Département Génie Civil (688903-2)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T060000Z
+DTEND:20240924T073000Z
+UID:CELCAT -  Département Génie Civil (688903-4)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T060000Z
+DTEND:20241001T073000Z
+UID:CELCAT -  Département Génie Civil (688903-5)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T060000Z
+DTEND:20241008T073000Z
+UID:CELCAT -  Département Génie Civil (688903-6)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T060000Z
+DTEND:20240917T073000Z
+UID:CELCAT -  Département Génie Civil (688902-3)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\, LABORDE Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T070000Z
+DTEND:20241112T083000Z
+UID:CELCAT -  Département Génie Civil (685130-11)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T070000Z
+DTEND:20241119T083000Z
+UID:CELCAT -  Département Génie Civil (685130-12)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T070000Z
+DTEND:20241126T083000Z
+UID:CELCAT -  Département Génie Civil (685130-13)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T070000Z
+DTEND:20241203T083000Z
+UID:CELCAT -  Département Génie Civil (685130-14)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T070000Z
+DTEND:20241210T083000Z
+UID:CELCAT -  Département Génie Civil (685130-15)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T073000Z
+DTEND:20240910T090000Z
+UID:CELCAT -  Département Génie Civil (685099-2)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T073000Z
+DTEND:20240917T090000Z
+UID:CELCAT -  Département Génie Civil (685099-3)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T073000Z
+DTEND:20240924T090000Z
+UID:CELCAT -  Département Génie Civil (685099-4)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T073000Z
+DTEND:20241001T090000Z
+UID:CELCAT -  Département Génie Civil (685099-5)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T073000Z
+DTEND:20241008T090000Z
+UID:CELCAT -  Département Génie Civil (685099-6)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T083000Z
+DTEND:20241112T100000Z
+UID:CELCAT -  Département Génie Civil (685131-11)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T083000Z
+DTEND:20241119T100000Z
+UID:CELCAT -  Département Génie Civil (685131-12)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T083000Z
+DTEND:20241126T100000Z
+UID:CELCAT -  Département Génie Civil (685131-13)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T083000Z
+DTEND:20241203T100000Z
+UID:CELCAT -  Département Génie Civil (685131-14)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T083000Z
+DTEND:20241210T100000Z
+UID:CELCAT -  Département Génie Civil (685131-15)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T090000Z
+DTEND:20240903T103000Z
+UID:CELCAT -  Département Génie Civil (683742-1)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T090000Z
+DTEND:20240910T103000Z
+UID:CELCAT -  Département Génie Civil (685100-2)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T090000Z
+DTEND:20240917T103000Z
+UID:CELCAT -  Département Génie Civil (685100-3)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T090000Z
+DTEND:20240924T103000Z
+UID:CELCAT -  Département Génie Civil (685100-4)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T090000Z
+DTEND:20241001T103000Z
+UID:CELCAT -  Département Génie Civil (685100-5)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T090000Z
+DTEND:20241008T103000Z
+UID:CELCAT -  Département Génie Civil (685100-6)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T100000Z
+DTEND:20241112T113000Z
+UID:CELCAT -  Département Génie Civil (685100-11)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T100000Z
+DTEND:20241119T113000Z
+UID:CELCAT -  Département Génie Civil (685100-12)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T100000Z
+DTEND:20241126T113000Z
+UID:CELCAT -  Département Génie Civil (685100-13)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T100000Z
+DTEND:20241203T113000Z
+UID:CELCAT -  Département Génie Civil (685100-14)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T100000Z
+DTEND:20241210T113000Z
+UID:CELCAT -  Département Génie Civil (685100-15)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T120000Z
+DTEND:20240903T150000Z
+UID:CELCAT -  Département Génie Civil (682945-1)
+SUMMARY:CM - R5.B06 Services complexes\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B06 Services complexes\nPersonnel : ARNAULT
+ Brice\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T120000Z
+DTEND:20240910T133000Z
+UID:CELCAT -  Département Génie Civil (685101-2)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T120000Z
+DTEND:20240917T133000Z
+UID:CELCAT -  Département Génie Civil (685101-3)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T120000Z
+DTEND:20240924T133000Z
+UID:CELCAT -  Département Génie Civil (685101-4)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T120000Z
+DTEND:20241001T133000Z
+UID:CELCAT -  Département Génie Civil (685101-5)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T120000Z
+DTEND:20241008T133000Z
+UID:CELCAT -  Département Génie Civil (685101-6)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T130000Z
+DTEND:20241112T143000Z
+UID:CELCAT -  Département Génie Civil (685101-11)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T130000Z
+DTEND:20241119T143000Z
+UID:CELCAT -  Département Génie Civil (685101-12)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T130000Z
+DTEND:20241126T143000Z
+UID:CELCAT -  Département Génie Civil (685101-13)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T130000Z
+DTEND:20241203T143000Z
+UID:CELCAT -  Département Génie Civil (685101-14)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T130000Z
+DTEND:20241210T143000Z
+UID:CELCAT -  Département Génie Civil (685101-15)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T133000Z
+DTEND:20240910T150000Z
+UID:CELCAT -  Département Génie Civil (685102-2)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T133000Z
+DTEND:20240917T150000Z
+UID:CELCAT -  Département Génie Civil (685102-3)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T133000Z
+DTEND:20240924T150000Z
+UID:CELCAT -  Département Génie Civil (685102-4)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T133000Z
+DTEND:20241001T150000Z
+UID:CELCAT -  Département Génie Civil (685102-5)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T133000Z
+DTEND:20241008T150000Z
+UID:CELCAT -  Département Génie Civil (685102-6)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241112T143000Z
+DTEND:20241112T160000Z
+UID:CELCAT -  Département Génie Civil (685102-11)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T143000Z
+DTEND:20241119T160000Z
+UID:CELCAT -  Département Génie Civil (685102-12)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T143000Z
+DTEND:20241126T160000Z
+UID:CELCAT -  Département Génie Civil (685102-13)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T143000Z
+DTEND:20241203T160000Z
+UID:CELCAT -  Département Génie Civil (685102-14)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T143000Z
+DTEND:20241210T160000Z
+UID:CELCAT -  Département Génie Civil (685102-15)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241030T063000Z
+DTEND:20241030T200000Z
+UID:CELCAT -  Département Génie Civil (657880-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241225T063000Z
+DTEND:20241225T200000Z
+UID:CELCAT -  Département Génie Civil (657891-17)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250101T063000Z
+DTEND:20250101T200000Z
+UID:CELCAT -  Département Génie Civil (657892-18)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250226T063000Z
+DTEND:20250226T200000Z
+UID:CELCAT -  Département Génie Civil (657896-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250416T053000Z
+DTEND:20250416T190000Z
+UID:CELCAT -  Département Génie Civil (657904-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250423T053000Z
+DTEND:20250423T190000Z
+UID:CELCAT -  Département Génie Civil (657904-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T060000Z
+DTEND:20240904T073000Z
+UID:CELCAT -  Département Génie Civil (682946-1)
+SUMMARY:CM - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T060000Z
+DTEND:20240911T073000Z
+UID:CELCAT -  Département Génie Civil (685103-2)
+SUMMARY:CM - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T070000Z
+DTEND:20241113T083000Z
+UID:CELCAT -  Département Génie Civil (685103-11)
+SUMMARY:CM - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T060000Z
+DTEND:20240918T073000Z
+UID:CELCAT -  Département Génie Civil (685118-3)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T060000Z
+DTEND:20240925T073000Z
+UID:CELCAT -  Département Génie Civil (685118-4)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T060000Z
+DTEND:20241002T073000Z
+UID:CELCAT -  Département Génie Civil (685118-5)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T060000Z
+DTEND:20241009T073000Z
+UID:CELCAT -  Département Génie Civil (685118-6)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T070000Z
+DTEND:20241120T083000Z
+UID:CELCAT -  Département Génie Civil (685118-12)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T070000Z
+DTEND:20241127T083000Z
+UID:CELCAT -  Département Génie Civil (685118-13)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T070000Z
+DTEND:20241204T083000Z
+UID:CELCAT -  Département Génie Civil (685118-14)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T070000Z
+DTEND:20241211T083000Z
+UID:CELCAT -  Département Génie Civil (685118-15)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T073000Z
+DTEND:20240904T090000Z
+UID:CELCAT -  Département Génie Civil (688773-1)
+SUMMARY:CM - R5.B07 Virtualisation avanc�e\, inS5A\, inS5C
+LOCATION:118
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5A\, inS5C\nSalle : 118\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T073000Z
+DTEND:20240911T090000Z
+UID:CELCAT -  Département Génie Civil (685105-2)
+SUMMARY:CM - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T083000Z
+DTEND:20241113T100000Z
+UID:CELCAT -  Département Génie Civil (685105-11)
+SUMMARY:CM - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T073000Z
+DTEND:20240918T090000Z
+UID:CELCAT -  Département Génie Civil (685119-3)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T073000Z
+DTEND:20240925T090000Z
+UID:CELCAT -  Département Génie Civil (685119-4)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T073000Z
+DTEND:20241002T090000Z
+UID:CELCAT -  Département Génie Civil (685119-5)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T073000Z
+DTEND:20241009T090000Z
+UID:CELCAT -  Département Génie Civil (685119-6)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T083000Z
+DTEND:20241120T100000Z
+UID:CELCAT -  Département Génie Civil (685119-12)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T083000Z
+DTEND:20241127T100000Z
+UID:CELCAT -  Département Génie Civil (685119-13)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T083000Z
+DTEND:20241204T100000Z
+UID:CELCAT -  Département Génie Civil (685119-14)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T083000Z
+DTEND:20241211T100000Z
+UID:CELCAT -  Département Génie Civil (685119-15)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T090000Z
+DTEND:20240904T103000Z
+UID:CELCAT -  Département Génie Civil (682948-1)
+SUMMARY:TDM - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T090000Z
+DTEND:20240911T103000Z
+UID:CELCAT -  Département Génie Civil (685113-2)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T100000Z
+DTEND:20241113T113000Z
+UID:CELCAT -  Département Génie Civil (685113-11)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T090000Z
+DTEND:20240918T103000Z
+UID:CELCAT -  Département Génie Civil (685124-3)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T090000Z
+DTEND:20240925T103000Z
+UID:CELCAT -  Département Génie Civil (685124-4)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T090000Z
+DTEND:20241002T103000Z
+UID:CELCAT -  Département Génie Civil (685124-5)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T090000Z
+DTEND:20241009T103000Z
+UID:CELCAT -  Département Génie Civil (685124-6)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T100000Z
+DTEND:20241120T113000Z
+UID:CELCAT -  Département Génie Civil (685124-12)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T100000Z
+DTEND:20241127T113000Z
+UID:CELCAT -  Département Génie Civil (685124-13)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T100000Z
+DTEND:20241204T113000Z
+UID:CELCAT -  Département Génie Civil (685124-14)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T100000Z
+DTEND:20241211T113000Z
+UID:CELCAT -  Département Génie Civil (685124-15)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T120000Z
+DTEND:20240904T150000Z
+UID:CELCAT -  Département Génie Civil (682949-1)
+SUMMARY:CM - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : CARRARA
+ Jean-Paul\, LABORDE Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T120000Z
+DTEND:20240911T133000Z
+UID:CELCAT -  Département Génie Civil (685106-2)
+SUMMARY:CM - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T130000Z
+DTEND:20241113T143000Z
+UID:CELCAT -  Département Génie Civil (685106-11)
+SUMMARY:CM - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T120000Z
+DTEND:20240918T133000Z
+UID:CELCAT -  Département Génie Civil (685120-3)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T120000Z
+DTEND:20240925T133000Z
+UID:CELCAT -  Département Génie Civil (685120-4)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T120000Z
+DTEND:20241002T133000Z
+UID:CELCAT -  Département Génie Civil (685120-5)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T120000Z
+DTEND:20241009T133000Z
+UID:CELCAT -  Département Génie Civil (685120-6)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T130000Z
+DTEND:20241120T143000Z
+UID:CELCAT -  Département Génie Civil (685120-12)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T130000Z
+DTEND:20241127T143000Z
+UID:CELCAT -  Département Génie Civil (685120-13)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T130000Z
+DTEND:20241204T143000Z
+UID:CELCAT -  Département Génie Civil (685120-14)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T130000Z
+DTEND:20241211T143000Z
+UID:CELCAT -  Département Génie Civil (685120-15)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T133000Z
+DTEND:20240911T150000Z
+UID:CELCAT -  Département Génie Civil (685107-2)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T133000Z
+DTEND:20240918T150000Z
+UID:CELCAT -  Département Génie Civil (685107-3)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T133000Z
+DTEND:20240925T150000Z
+UID:CELCAT -  Département Génie Civil (685107-4)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T133000Z
+DTEND:20241002T150000Z
+UID:CELCAT -  Département Génie Civil (685107-5)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T133000Z
+DTEND:20241009T150000Z
+UID:CELCAT -  Département Génie Civil (685107-6)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T143000Z
+DTEND:20241113T160000Z
+UID:CELCAT -  Département Génie Civil (685107-11)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T143000Z
+DTEND:20241120T160000Z
+UID:CELCAT -  Département Génie Civil (685107-12)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T143000Z
+DTEND:20241127T160000Z
+UID:CELCAT -  Département Génie Civil (685107-13)
+SUMMARY:TD - R5.B08 Continuit� de service\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B08 Continuit� de service\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T143000Z
+DTEND:20241204T160000Z
+UID:CELCAT -  Département Génie Civil (685135-14)
+SUMMARY:TD - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T143000Z
+DTEND:20241211T160000Z
+UID:CELCAT -  Département Génie Civil (685135-15)
+SUMMARY:TD - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241031T063000Z
+DTEND:20241031T200000Z
+UID:CELCAT -  Département Génie Civil (657881-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241226T063000Z
+DTEND:20241226T200000Z
+UID:CELCAT -  Département Génie Civil (657889-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250102T063000Z
+DTEND:20250102T200000Z
+UID:CELCAT -  Département Génie Civil (657889-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250227T063000Z
+DTEND:20250227T200000Z
+UID:CELCAT -  Département Génie Civil (657897-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250417T053000Z
+DTEND:20250417T190000Z
+UID:CELCAT -  Département Génie Civil (657905-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250424T053000Z
+DTEND:20250424T190000Z
+UID:CELCAT -  Département Génie Civil (657905-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250501T053000Z
+DTEND:20250501T190000Z
+UID:CELCAT -  Département Génie Civil (657909-35)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250508T053000Z
+DTEND:20250508T190000Z
+UID:CELCAT -  Département Génie Civil (657910-36)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250529T053000Z
+DTEND:20250529T190000Z
+UID:CELCAT -  Département Génie Civil (657911-39)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240905T060000Z
+DTEND:20240905T073000Z
+UID:CELCAT -  Département Génie Civil (682950-1)
+SUMMARY:CM - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T060000Z
+DTEND:20240912T073000Z
+UID:CELCAT -  Département Génie Civil (685108-2)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241114T070000Z
+DTEND:20241114T083000Z
+UID:CELCAT -  Département Génie Civil (685108-11)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240919T060000Z
+DTEND:20240919T073000Z
+UID:CELCAT -  Département Génie Civil (685121-3)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T060000Z
+DTEND:20240926T073000Z
+UID:CELCAT -  Département Génie Civil (685121-4)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241003T060000Z
+DTEND:20241003T073000Z
+UID:CELCAT -  Département Génie Civil (685121-5)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T060000Z
+DTEND:20241010T073000Z
+UID:CELCAT -  Département Génie Civil (685121-6)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T070000Z
+DTEND:20241121T083000Z
+UID:CELCAT -  Département Génie Civil (685121-12)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T070000Z
+DTEND:20241128T083000Z
+UID:CELCAT -  Département Génie Civil (685121-13)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241205T070000Z
+DTEND:20241205T083000Z
+UID:CELCAT -  Département Génie Civil (685121-14)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241212T070000Z
+DTEND:20241212T083000Z
+UID:CELCAT -  Département Génie Civil (685121-15)
+SUMMARY:TD - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240905T073000Z
+DTEND:20240905T090000Z
+UID:CELCAT -  Département Génie Civil (682951-1)
+SUMMARY:CM - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:118
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 118\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T073000Z
+DTEND:20240912T090000Z
+UID:CELCAT -  Département Génie Civil (685109-2)
+SUMMARY:CM - R5.B10 Mod�lisation Math.\, inS5A\, inS5C
+LOCATION:118
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5A\, inS5C\nSalle : 118\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240919T073000Z
+DTEND:20240919T090000Z
+UID:CELCAT -  Département Génie Civil (688947-3)
+SUMMARY:CM - R5.B11 Economie durable et num�rique\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B11 Economie durable et num�rique\nPersonnel :
+ KANDI Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T073000Z
+DTEND:20240926T090000Z
+UID:CELCAT -  Département Génie Civil (688935-4)
+SUMMARY:SAE - inS5.B01 Evolution d'infra 1\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inS5.B01 Evolution d'infra 1\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241003T073000Z
+DTEND:20241003T090000Z
+UID:CELCAT -  Département Génie Civil (688932-5)
+SUMMARY:TD - R5.B11 Economie durable et num�rique\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B11 Economie durable et num�rique\nPersonnel :
+ KANDI Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T073000Z
+DTEND:20241010T090000Z
+UID:CELCAT -  Département Génie Civil (688933-6)
+SUMMARY:TD - R5.B11 Economie durable et num�rique\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B11 Economie durable et num�rique\nPersonnel :
+ PEIRO Michel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T083000Z
+DTEND:20241128T100000Z
+UID:CELCAT -  Département Génie Civil (688933-13)
+SUMMARY:TD - R5.B11 Economie durable et num�rique\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B11 Economie durable et num�rique\nPersonnel :
+ PEIRO Michel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241205T083000Z
+DTEND:20241205T100000Z
+UID:CELCAT -  Département Génie Civil (688933-14)
+SUMMARY:TD - R5.B11 Economie durable et num�rique\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B11 Economie durable et num�rique\nPersonnel :
+ PEIRO Michel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241114T083000Z
+DTEND:20241114T100000Z
+UID:CELCAT -  Département Génie Civil (688948-11)
+SUMMARY:CM - R5.B11 Economie durable et num�rique\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B11 Economie durable et num�rique\nPersonnel :
+ PEIRO Michel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T083000Z
+DTEND:20241121T100000Z
+UID:CELCAT -  Département Génie Civil (688948-12)
+SUMMARY:CM - R5.B11 Economie durable et num�rique\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B11 Economie durable et num�rique\nPersonnel :
+ PEIRO Michel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241212T083000Z
+DTEND:20241212T100000Z
+UID:CELCAT -  Département Génie Civil (685138-15)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240905T090000Z
+DTEND:20240905T103000Z
+UID:CELCAT -  Département Génie Civil (682952-1)
+SUMMARY:CM - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T090000Z
+DTEND:20240912T103000Z
+UID:CELCAT -  Département Génie Civil (685110-2)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240919T090000Z
+DTEND:20240919T103000Z
+UID:CELCAT -  Département Génie Civil (685110-3)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T090000Z
+DTEND:20240926T103000Z
+UID:CELCAT -  Département Génie Civil (685110-4)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241003T090000Z
+DTEND:20241003T103000Z
+UID:CELCAT -  Département Génie Civil (685110-5)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T090000Z
+DTEND:20241010T103000Z
+UID:CELCAT -  Département Génie Civil (685110-6)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T100000Z
+DTEND:20241121T113000Z
+UID:CELCAT -  Département Génie Civil (685110-12)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T100000Z
+DTEND:20241128T113000Z
+UID:CELCAT -  Département Génie Civil (685110-13)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241205T100000Z
+DTEND:20241205T113000Z
+UID:CELCAT -  Département Génie Civil (685110-14)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241212T100000Z
+DTEND:20241212T113000Z
+UID:CELCAT -  Département Génie Civil (685110-15)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241114T100000Z
+DTEND:20241114T113000Z
+UID:CELCAT -  Département Génie Civil (685132-11)
+SUMMARY:CM - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T120000Z
+DTEND:20240912T130000Z
+UID:CELCAT -  Département Génie Civil (680206-2)
+SUMMARY:R�union - inS5
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Personnel : MARQUIE Olivier\, RASPAUD Pascale\nGroupe :
+ inS5\nSalle : Amphi Ada Lovelace (Amphi 28)\nRemarques : R�union information
+ alternants Stella Capdevielle \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241101T063000Z
+DTEND:20241101T200000Z
+UID:CELCAT -  Département Génie Civil (657882-9)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241227T063000Z
+DTEND:20241227T200000Z
+UID:CELCAT -  Département Génie Civil (657890-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250103T063000Z
+DTEND:20250103T200000Z
+UID:CELCAT -  Département Génie Civil (657890-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250228T063000Z
+DTEND:20250228T200000Z
+UID:CELCAT -  Département Génie Civil (657898-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250418T053000Z
+DTEND:20250418T190000Z
+UID:CELCAT -  Département Génie Civil (657906-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250425T053000Z
+DTEND:20250425T190000Z
+UID:CELCAT -  Département Génie Civil (657906-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250530T053000Z
+DTEND:20250530T190000Z
+UID:CELCAT -  Département Génie Civil (657912-39)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T060000Z
+DTEND:20240906T073000Z
+UID:CELCAT -  Département Génie Civil (682958-1)
+SUMMARY:TD - R5.02 Projet professionnel et personnel\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.02 Projet professionnel et personnel\nPersonnel :
+ NOTTIN Muriel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T060000Z
+DTEND:20240913T073000Z
+UID:CELCAT -  Département Génie Civil (685111-2)
+SUMMARY:TD - R5.02 Projet professionnel et personnel\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.02 Projet professionnel et personnel\nPersonnel :
+ NOTTIN Muriel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T060000Z
+DTEND:20240920T073000Z
+UID:CELCAT -  Département Génie Civil (685111-3)
+SUMMARY:TD - R5.02 Projet professionnel et personnel\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.02 Projet professionnel et personnel\nPersonnel :
+ NOTTIN Muriel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T060000Z
+DTEND:20240927T073000Z
+UID:CELCAT -  Département Génie Civil (685111-4)
+SUMMARY:TD - R5.02 Projet professionnel et personnel\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.02 Projet professionnel et personnel\nPersonnel :
+ NOTTIN Muriel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T060000Z
+DTEND:20241004T073000Z
+UID:CELCAT -  Département Génie Civil (685111-5)
+SUMMARY:TD - R5.02 Projet professionnel et personnel\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.02 Projet professionnel et personnel\nPersonnel :
+ NOTTIN Muriel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T060000Z
+DTEND:20241011T073000Z
+UID:CELCAT -  Département Génie Civil (685111-6)
+SUMMARY:TD - R5.02 Projet professionnel et personnel\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.02 Projet professionnel et personnel\nPersonnel :
+ NOTTIN Muriel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T070000Z
+DTEND:20241115T083000Z
+UID:CELCAT -  Département Génie Civil (685133-11)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : RASPAUD
+ Pascale\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T070000Z
+DTEND:20241122T083000Z
+UID:CELCAT -  Département Génie Civil (685133-12)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : RASPAUD
+ Pascale\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T070000Z
+DTEND:20241129T083000Z
+UID:CELCAT -  Département Génie Civil (685133-13)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : RASPAUD
+ Pascale\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T070000Z
+DTEND:20241206T083000Z
+UID:CELCAT -  Département Génie Civil (685133-14)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : RASPAUD
+ Pascale\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T070000Z
+DTEND:20241213T083000Z
+UID:CELCAT -  Département Génie Civil (685133-15)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : RASPAUD
+ Pascale\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T073000Z
+DTEND:20240906T090000Z
+UID:CELCAT -  Département Génie Civil (682959-1)
+SUMMARY:CM - R5.B09 Cybers�curit�\, inS5C\, inS5ParcoursB (r�seau)
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\, inS5ParcoursB (r�seau)\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T073000Z
+DTEND:20240913T090000Z
+UID:CELCAT -  Département Génie Civil (685112-2)
+SUMMARY:TD - R5.B09 Cybers�curit�\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B09 Cybers�curit�\nPersonnel : LABORDE
+ Romain\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T073000Z
+DTEND:20240920T090000Z
+UID:CELCAT -  Département Génie Civil (685123-3)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T073000Z
+DTEND:20240927T090000Z
+UID:CELCAT -  Département Génie Civil (685123-4)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T073000Z
+DTEND:20241004T090000Z
+UID:CELCAT -  Département Génie Civil (685123-5)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T073000Z
+DTEND:20241011T090000Z
+UID:CELCAT -  Département Génie Civil (685123-6)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T083000Z
+DTEND:20241115T100000Z
+UID:CELCAT -  Département Génie Civil (685123-11)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T083000Z
+DTEND:20241122T100000Z
+UID:CELCAT -  Département Génie Civil (685123-12)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T083000Z
+DTEND:20241129T100000Z
+UID:CELCAT -  Département Génie Civil (685123-13)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T083000Z
+DTEND:20241206T100000Z
+UID:CELCAT -  Département Génie Civil (685123-14)
+SUMMARY:TD - R5.01 Initiation au management\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.01 Initiation au management\nPersonnel :
+ FERNANDEZ Pascal\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T083000Z
+DTEND:20241213T100000Z
+UID:CELCAT -  Département Génie Civil (685139-15)
+SUMMARY:TD - inP5.B01 Portfolio\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : inP5.B01 Portfolio\nPersonnel : NOTTIN
+ Muriel\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T090000Z
+DTEND:20240906T103000Z
+UID:CELCAT -  Département Génie Civil (682960-1)
+SUMMARY:CM - R5.B12 Anglais\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B12 Anglais\nPersonnel : BLUMBERGER
+ Virginie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T090000Z
+DTEND:20240913T103000Z
+UID:CELCAT -  Département Génie Civil (688898-2)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T090000Z
+DTEND:20240920T103000Z
+UID:CELCAT -  Département Génie Civil (688898-3)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T090000Z
+DTEND:20240927T103000Z
+UID:CELCAT -  Département Génie Civil (688898-4)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T090000Z
+DTEND:20241004T103000Z
+UID:CELCAT -  Département Génie Civil (688898-5)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T100000Z
+DTEND:20241115T113000Z
+UID:CELCAT -  Département Génie Civil (688898-11)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T100000Z
+DTEND:20241122T113000Z
+UID:CELCAT -  Département Génie Civil (688898-12)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T100000Z
+DTEND:20241129T113000Z
+UID:CELCAT -  Département Génie Civil (688898-13)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T100000Z
+DTEND:20241206T113000Z
+UID:CELCAT -  Département Génie Civil (688898-14)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T100000Z
+DTEND:20241213T113000Z
+UID:CELCAT -  Département Génie Civil (688898-15)
+SUMMARY:TD - R5.B07 Virtualisation avanc�e\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B07 Virtualisation avanc�e\nPersonnel : KANDI
+ Mohamed-Ali\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T120000Z
+DTEND:20240906T133000Z
+UID:CELCAT -  Département Génie Civil (682962-1)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T120000Z
+DTEND:20240913T133000Z
+UID:CELCAT -  Département Génie Civil (685114-2)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T120000Z
+DTEND:20240920T133000Z
+UID:CELCAT -  Département Génie Civil (685114-3)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T120000Z
+DTEND:20240927T133000Z
+UID:CELCAT -  Département Génie Civil (685114-4)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T120000Z
+DTEND:20241004T133000Z
+UID:CELCAT -  Département Génie Civil (685114-5)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T120000Z
+DTEND:20241011T133000Z
+UID:CELCAT -  Département Génie Civil (685114-6)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T130000Z
+DTEND:20241115T143000Z
+UID:CELCAT -  Département Génie Civil (685114-11)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T130000Z
+DTEND:20241122T143000Z
+UID:CELCAT -  Département Génie Civil (685114-12)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T130000Z
+DTEND:20241129T143000Z
+UID:CELCAT -  Département Génie Civil (685114-13)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T130000Z
+DTEND:20241206T143000Z
+UID:CELCAT -  Département Génie Civil (685114-14)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T130000Z
+DTEND:20241213T143000Z
+UID:CELCAT -  Département Génie Civil (685114-15)
+SUMMARY:TD - R5.03 Communication\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.03 Communication\nPersonnel : MILLAN
+ Valerie\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T133000Z
+DTEND:20240906T150000Z
+UID:CELCAT -  Département Génie Civil (682967-1)
+SUMMARY:CM - R5.B10 Mod�lisation Math.\, inS5C\, inS5ParcoursB (r�seau)
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\, inS5ParcoursB (r�seau)\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T133000Z
+DTEND:20240913T150000Z
+UID:CELCAT -  Département Génie Civil (685115-2)
+SUMMARY:CM - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T143000Z
+DTEND:20241115T160000Z
+UID:CELCAT -  Département Génie Civil (685115-11)
+SUMMARY:CM - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T143000Z
+DTEND:20241122T160000Z
+UID:CELCAT -  Département Génie Civil (685115-12)
+SUMMARY:CM - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T133000Z
+DTEND:20240920T150000Z
+UID:CELCAT -  Département Génie Civil (685125-3)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T133000Z
+DTEND:20240927T150000Z
+UID:CELCAT -  Département Génie Civil (685125-4)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T133000Z
+DTEND:20241004T150000Z
+UID:CELCAT -  Département Génie Civil (685125-5)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T133000Z
+DTEND:20241011T150000Z
+UID:CELCAT -  Département Génie Civil (685125-6)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T143000Z
+DTEND:20241129T160000Z
+UID:CELCAT -  Département Génie Civil (685125-13)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T143000Z
+DTEND:20241206T160000Z
+UID:CELCAT -  Département Génie Civil (685125-14)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T143000Z
+DTEND:20241213T160000Z
+UID:CELCAT -  Département Génie Civil (685125-15)
+SUMMARY:TD - R5.B10 Mod�lisation Math.\, inS5C
+LOCATION:204
+DESCRIPTION:Mati�re : R5.B10 Mod�lisation Math.\nPersonnel : FEHRENBACH
+ Jerome\nGroupe : inS5C\nSalle : 204\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="finderss.xsl"?>
+
+<finder>
+<option showfaculties="1">
+<subheading>Outil de recherche d'emplois du temps</subheading>
+<footer>Publié 14/06/2026 18:35:44, par sandrine.geoffroy (Universite de Toulouse)<br />Créé par CELCAT Web Publisher</footer>
+<dept>Département</dept>
+<faculty>Faculté</faculty>
+<refresh>Veuillez patienter pendant la mise à jour de l\'outil de recherche d\'emplois du temps...</refresh>
+<loading>Veuillez patienter durant le chargement de l\'outil de recherche d\'emplois du temps...</loading>
+<resource>Ressource</resource>
+<initial>Initiale</initial>
+<select>Sélectionner...</select>
+<all>Tous</all>
+<help>Aide</help>
+<nojavascript>JavaScript n'est pas disponible ou est désactivé dans votre navigateur Web; le sélecteur ci-dessus ne fonctionnera pas. Vous pouvez utiliser les liens ci-dessous à la place:</nojavascript></option>
+<type>
+<group>Groupe</group>
+<module>Matière</module>
+<staff>Personnel</staff>
+<room>Salle</room>
+<student>Étudiant</student>
+<equip>Équipement</equip>
+<team>Équipe</team>
+<course>Module</course></type>
+<resource id="60736" type="staff" typeid="603" order="3" dept="54" faculty="0" link="s60736.html">
+<dept>GCivil</dept>
+<faculty>[Aucun]</faculty>
+<name>GEOFFROY Sandrine</name>
+<initial id="47">G</initial>
+<link href="s60736.xml" class="xml">Version HTML imprimable</link></resource></finder>

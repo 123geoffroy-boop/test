@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="helpss.xsl"?>
+
+<help>
+<option>
+<footer>Publié 14/06/2026 18:35:44, par sandrine.geoffroy (Universite de Toulouse)<br />Créé par CELCAT Web Publisher</footer></option>
+<para><h2>Bienvenue</h2><p>Ici, vous pouvez rechercher, télécharger et imprimer votre emploi du temps.</p></para>
+<para><h2>Afficher et télécharger votre emploi du temps n'a jamais été plus facile </h2><p> Répondez simplement aux questions à choix multiple suivantes, jusqu'à ce que votre emploi du temps s'affiche</p><p>En cas d'erreur, cliquez sur le bouton Précédent dans votre navigateur Web pour corriger votre réponse.</p><p><a href="index1.html">Continuer &gt;&gt;&gt;</a></p></para>
+<para colourtable="1"><h2>Les couleurs sont utilisées pour indiquer la catégorie d'événement</h2><p>Voici un exemple de clé complète:</p></para>
+<colourtype pos="0" id="8518" colour="BFBF7F">
+<name>Atelier</name></colourtype>
+<colourtype pos="1" id="8519" colour="BEEAFF">
+<name>CM</name></colourtype>
+<colourtype pos="2" id="8520" colour="BFBFDF">
+<name>Conférence</name></colourtype>
+<colourtype pos="3" id="8521" colour="92A296">
+<name>Congés</name></colourtype>
+<colourtype pos="4" id="8522" colour="7F7F7F">
+<name>cours de soutien</name></colourtype>
+<colourtype pos="5" id="8523" colour="BF7FFF">
+<name>Examen</name></colourtype>
+<colourtype pos="6" id="8524" colour="BF7F7F">
+<name>Ferié</name></colourtype>
+<colourtype pos="7" id="8525" colour="FF7F7F">
+<name>Indisponibilité</name></colourtype>
+<colourtype pos="8" id="8526" colour="9FBFBF">
+<name>Partiels</name></colourtype>
+<colourtype pos="9" id="430086" colour="FF7FBF">
+<name>PRES</name></colourtype>
+<colourtype pos="10" id="8528" colour="BF9F7F">
+<name>projet tutoré</name></colourtype>
+<colourtype pos="11" id="8527" colour="EADABB">
+<name>pré-réservation</name></colourtype>
+<colourtype pos="12" id="319894" colour="BFBFBF">
+<name>Rattrapages</name></colourtype>
+<colourtype pos="13" id="414043" colour="DDDD7F">
+<name>remédiation</name></colourtype>
+<colourtype pos="14" id="120711" colour="DAFDB8">
+<name>Réservation</name></colourtype>
+<colourtype pos="15" id="8529" colour="DFDFDF">
+<name>Réunion</name></colourtype>
+<colourtype pos="16" id="481793" colour="ECFFCD">
+<name>SAE</name></colourtype>
+<colourtype pos="17" id="8530" colour="CFDEDF">
+<name>Soutenance</name></colourtype>
+<colourtype pos="18" id="8531" colour="FFE1E1">
+<name>Stage</name></colourtype>
+<colourtype pos="19" id="8532" colour="FFD7B0">
+<name>TD</name></colourtype>
+<colourtype pos="20" id="92394" colour="FFBF9F">
+<name>TDM</name></colourtype>
+<colourtype pos="21" id="8533" colour="FFFFBF">
+<name>TP</name></colourtype>
+<colourtype pos="22" id="8534" colour="FF7FFF">
+<name>TP Libre</name></colourtype>
+<colourtype pos="23" id="92395" colour="FFFF7F">
+<name>TPM</name></colourtype>
+<colourtype pos="24" id="414042" colour="FFFFFF">
+<name>travail libre</name></colourtype>
+<colourtype pos="25" id="414041" colour="E9FEFF">
+<name>visioconférence</name></colourtype>
+<colourtype pos="26" id="414044" colour="E890FF">
+<name>évaluation à distance</name></colourtype></help>

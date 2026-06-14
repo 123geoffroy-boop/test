@@ -1,0 +1,2523 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241028T063000Z
+DTEND:20241028T200000Z
+UID:CELCAT -  Département Génie Civil (657878-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241111T063000Z
+DTEND:20241111T200000Z
+UID:CELCAT -  Département Génie Civil (657893-11)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241223T063000Z
+DTEND:20241223T200000Z
+UID:CELCAT -  Département Génie Civil (657887-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241230T063000Z
+DTEND:20241230T200000Z
+UID:CELCAT -  Département Génie Civil (657887-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250224T063000Z
+DTEND:20250224T200000Z
+UID:CELCAT -  Département Génie Civil (657894-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250414T053000Z
+DTEND:20250414T190000Z
+UID:CELCAT -  Département Génie Civil (657907-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250421T053000Z
+DTEND:20250421T190000Z
+UID:CELCAT -  Département Génie Civil (657908-34)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250609T053000Z
+DTEND:20250609T190000Z
+UID:CELCAT -  Département Génie Civil (657913-41)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241104T070000Z
+DTEND:20241104T170000Z
+UID:CELCAT -  Département Génie Civil (684222-10)
+SUMMARY:SAE - GP1\, GP1G-HA
+LOCATION:
+DESCRIPTION:Personnel : AISSANI Youcef\, CALLAREC Erwan\, GUIRAUD
+ Christine\, RENNES Sylvia\nGroupe : GP1\, GP1G-HA\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240902T080000Z
+DTEND:20240902T100000Z
+UID:CELCAT -  Département Génie Civil (679988-1)
+SUMMARY:R�union - ACCUEIL\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : ACCUEIL\nPersonnel : CALLAREC Erwan\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240909T090000Z
+DTEND:20240909T103000Z
+UID:CELCAT -  Département Génie Civil (671262-2)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240916T090000Z
+DTEND:20240916T103000Z
+UID:CELCAT -  Département Génie Civil (671262-3)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240923T090000Z
+DTEND:20240923T103000Z
+UID:CELCAT -  Département Génie Civil (671262-4)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240930T090000Z
+DTEND:20240930T103000Z
+UID:CELCAT -  Département Génie Civil (671262-5)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241007T090000Z
+DTEND:20241007T103000Z
+UID:CELCAT -  Département Génie Civil (671262-6)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241014T090000Z
+DTEND:20241014T103000Z
+UID:CELCAT -  Département Génie Civil (671262-7)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241021T090000Z
+DTEND:20241021T103000Z
+UID:CELCAT -  Département Génie Civil (671262-8)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241118T100000Z
+DTEND:20241118T113000Z
+UID:CELCAT -  Département Génie Civil (671262-12)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241202T100000Z
+DTEND:20241202T113000Z
+UID:CELCAT -  Département Génie Civil (671262-14)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241209T100000Z
+DTEND:20241209T113000Z
+UID:CELCAT -  Département Génie Civil (671262-15)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241216T100000Z
+DTEND:20241216T113000Z
+UID:CELCAT -  Département Génie Civil (671262-16)
+SUMMARY:TD - Management d'activit�s\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Management d'activit�s\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240902T113000Z
+DTEND:20240902T133000Z
+UID:CELCAT -  Département Génie Civil (679989-1)
+SUMMARY:R�union - ACCUEIL\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : ACCUEIL\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240909T113000Z
+DTEND:20240909T130000Z
+UID:CELCAT -  Département Génie Civil (671521-2)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240916T113000Z
+DTEND:20240916T130000Z
+UID:CELCAT -  Département Génie Civil (671521-3)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240923T113000Z
+DTEND:20240923T130000Z
+UID:CELCAT -  Département Génie Civil (671521-4)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240930T113000Z
+DTEND:20240930T130000Z
+UID:CELCAT -  Département Génie Civil (671521-5)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241007T113000Z
+DTEND:20241007T130000Z
+UID:CELCAT -  Département Génie Civil (671521-6)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241014T113000Z
+DTEND:20241014T130000Z
+UID:CELCAT -  Département Génie Civil (671521-7)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241021T113000Z
+DTEND:20241021T130000Z
+UID:CELCAT -  Département Génie Civil (671521-8)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241118T123000Z
+DTEND:20241118T140000Z
+UID:CELCAT -  Département Génie Civil (671521-12)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241202T123000Z
+DTEND:20241202T140000Z
+UID:CELCAT -  Département Génie Civil (671521-14)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241209T123000Z
+DTEND:20241209T140000Z
+UID:CELCAT -  Département Génie Civil (671521-15)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241216T123000Z
+DTEND:20241216T140000Z
+UID:CELCAT -  Département Génie Civil (680055-16)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240909T130000Z
+DTEND:20240909T143000Z
+UID:CELCAT -  Département Génie Civil (672746-2)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240916T130000Z
+DTEND:20240916T143000Z
+UID:CELCAT -  Département Génie Civil (671528-3)
+SUMMARY:TD - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240923T130000Z
+DTEND:20240923T143000Z
+UID:CELCAT -  Département Génie Civil (671528-4)
+SUMMARY:TD - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240930T130000Z
+DTEND:20240930T143000Z
+UID:CELCAT -  Département Génie Civil (671528-5)
+SUMMARY:TD - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241007T130000Z
+DTEND:20241007T143000Z
+UID:CELCAT -  Département Génie Civil (671528-6)
+SUMMARY:TD - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241014T130000Z
+DTEND:20241014T143000Z
+UID:CELCAT -  Département Génie Civil (671528-7)
+SUMMARY:TD - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241021T130000Z
+DTEND:20241021T143000Z
+UID:CELCAT -  Département Génie Civil (671528-8)
+SUMMARY:TD - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241118T140000Z
+DTEND:20241118T153000Z
+UID:CELCAT -  Département Génie Civil (671528-12)
+SUMMARY:TD - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241202T140000Z
+DTEND:20241202T153000Z
+UID:CELCAT -  Département Génie Civil (682892-14)
+SUMMARY:Examen - Gestion des Ressources Humaines\, GP1G-HA
+LOCATION:B6
+DESCRIPTION:Mati�re : Gestion des Ressources Humaines\nPersonnel : FRONTY
+ Juliette\nGroupe : GP1G-HA\nSalle : B6\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241209T140000Z
+DTEND:20241209T153000Z
+UID:CELCAT -  Département Génie Civil (672441-15)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241216T140000Z
+DTEND:20241216T153000Z
+UID:CELCAT -  Département Génie Civil (671552-16)
+SUMMARY:TD - Fiscalit�\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Fiscalit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241029T063000Z
+DTEND:20241029T200000Z
+UID:CELCAT -  Département Génie Civil (657879-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241224T063000Z
+DTEND:20241224T200000Z
+UID:CELCAT -  Département Génie Civil (657888-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241231T063000Z
+DTEND:20241231T200000Z
+UID:CELCAT -  Département Génie Civil (657888-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250225T063000Z
+DTEND:20250225T200000Z
+UID:CELCAT -  Département Génie Civil (657895-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250415T053000Z
+DTEND:20250415T190000Z
+UID:CELCAT -  Département Génie Civil (657903-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250422T053000Z
+DTEND:20250422T190000Z
+UID:CELCAT -  Département Génie Civil (657903-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241105T070000Z
+DTEND:20241105T170000Z
+UID:CELCAT -  Département Génie Civil (684223-10)
+SUMMARY:SAE - GP1\, GP1G-HA
+LOCATION:
+DESCRIPTION:Personnel : AISSANI Youcef\, CALLAREC Erwan\, GUIRAUD
+ Christine\, RENNES Sylvia\nGroupe : GP1\, GP1G-HA\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240903T090000Z
+DTEND:20240903T103000Z
+UID:CELCAT -  Département Génie Civil (671498-1)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240910T090000Z
+DTEND:20240910T103000Z
+UID:CELCAT -  Département Génie Civil (671498-2)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240917T090000Z
+DTEND:20240917T103000Z
+UID:CELCAT -  Département Génie Civil (671498-3)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240924T090000Z
+DTEND:20240924T103000Z
+UID:CELCAT -  Département Génie Civil (671498-4)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241001T090000Z
+DTEND:20241001T103000Z
+UID:CELCAT -  Département Génie Civil (671498-5)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241008T090000Z
+DTEND:20241008T103000Z
+UID:CELCAT -  Département Génie Civil (671498-6)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241015T090000Z
+DTEND:20241015T103000Z
+UID:CELCAT -  Département Génie Civil (671498-7)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241022T090000Z
+DTEND:20241022T103000Z
+UID:CELCAT -  Département Génie Civil (671498-8)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241112T100000Z
+DTEND:20241112T113000Z
+UID:CELCAT -  Département Génie Civil (671498-11)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241119T100000Z
+DTEND:20241119T113000Z
+UID:CELCAT -  Département Génie Civil (671498-12)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241203T100000Z
+DTEND:20241203T113000Z
+UID:CELCAT -  Département Génie Civil (671498-14)
+SUMMARY:TD - Outils math�matiques de gestion\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Outils math�matiques de gestion\nPersonnel : BOUDOU
+ Anne-Severine\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241210T100000Z
+DTEND:20241210T113000Z
+UID:CELCAT -  Département Génie Civil (671531-15)
+SUMMARY:TD - Fiscalit�\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Fiscalit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241217T100000Z
+DTEND:20241217T113000Z
+UID:CELCAT -  Département Génie Civil (671538-16)
+SUMMARY:TD - Fiscalit�\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Fiscalit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240903T113000Z
+DTEND:20240903T130000Z
+UID:CELCAT -  Département Génie Civil (671527-1)
+SUMMARY:TD - Psychologie sociale\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240910T113000Z
+DTEND:20240910T130000Z
+UID:CELCAT -  Département Génie Civil (671527-2)
+SUMMARY:TD - Psychologie sociale\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240917T113000Z
+DTEND:20240917T130000Z
+UID:CELCAT -  Département Génie Civil (671527-3)
+SUMMARY:TD - Psychologie sociale\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240924T113000Z
+DTEND:20240924T130000Z
+UID:CELCAT -  Département Génie Civil (671527-4)
+SUMMARY:TD - Psychologie sociale\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241001T113000Z
+DTEND:20241001T130000Z
+UID:CELCAT -  Département Génie Civil (671527-5)
+SUMMARY:TD - Psychologie sociale\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241008T113000Z
+DTEND:20241008T130000Z
+UID:CELCAT -  Département Génie Civil (671527-6)
+SUMMARY:TD - Psychologie sociale\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241015T113000Z
+DTEND:20241015T130000Z
+UID:CELCAT -  Département Génie Civil (671527-7)
+SUMMARY:TD - Psychologie sociale\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Psychologie sociale\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241022T113000Z
+DTEND:20241022T130000Z
+UID:CELCAT -  Département Génie Civil (672440-8)
+SUMMARY:TD - Environnement sociologique\, GP1G-HA
+LOCATION:C7
+DESCRIPTION:Mati�re : Environnement sociologique\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241112T123000Z
+DTEND:20241112T140000Z
+UID:CELCAT -  Département Génie Civil (672440-11)
+SUMMARY:TD - Environnement sociologique\, GP1G-HA
+LOCATION:C7
+DESCRIPTION:Mati�re : Environnement sociologique\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241119T123000Z
+DTEND:20241119T140000Z
+UID:CELCAT -  Département Génie Civil (672440-12)
+SUMMARY:TD - Environnement sociologique\, GP1G-HA
+LOCATION:C7
+DESCRIPTION:Mati�re : Environnement sociologique\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241203T123000Z
+DTEND:20241203T140000Z
+UID:CELCAT -  Département Génie Civil (672440-14)
+SUMMARY:TD - Environnement sociologique\, GP1G-HA
+LOCATION:C7
+DESCRIPTION:Mati�re : Environnement sociologique\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241210T123000Z
+DTEND:20241210T140000Z
+UID:CELCAT -  Département Génie Civil (672440-15)
+SUMMARY:TD - Environnement sociologique\, GP1G-HA
+LOCATION:C7
+DESCRIPTION:Mati�re : Environnement sociologique\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241217T123000Z
+DTEND:20241217T140000Z
+UID:CELCAT -  Département Génie Civil (672440-16)
+SUMMARY:TD - Environnement sociologique\, GP1G-HA
+LOCATION:C7
+DESCRIPTION:Mati�re : Environnement sociologique\nPersonnel : AISSANI
+ Youcef\nGroupe : GP1G-HA\nSalle : C7\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240903T130000Z
+DTEND:20240903T143000Z
+UID:CELCAT -  Département Génie Civil (672638-1)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240910T130000Z
+DTEND:20240910T143000Z
+UID:CELCAT -  Département Génie Civil (671467-2)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240917T130000Z
+DTEND:20240917T143000Z
+UID:CELCAT -  Département Génie Civil (671467-3)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240924T130000Z
+DTEND:20240924T143000Z
+UID:CELCAT -  Département Génie Civil (671467-4)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241001T130000Z
+DTEND:20241001T143000Z
+UID:CELCAT -  Département Génie Civil (671467-5)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241008T130000Z
+DTEND:20241008T143000Z
+UID:CELCAT -  Département Génie Civil (671467-6)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241015T130000Z
+DTEND:20241015T143000Z
+UID:CELCAT -  Département Génie Civil (671467-7)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241022T130000Z
+DTEND:20241022T143000Z
+UID:CELCAT -  Département Génie Civil (671467-8)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241112T140000Z
+DTEND:20241112T153000Z
+UID:CELCAT -  Département Génie Civil (671467-11)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241119T140000Z
+DTEND:20241119T153000Z
+UID:CELCAT -  Département Génie Civil (671467-12)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241203T140000Z
+DTEND:20241203T153000Z
+UID:CELCAT -  Département Génie Civil (671467-14)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241210T140000Z
+DTEND:20241210T153000Z
+UID:CELCAT -  Département Génie Civil (671467-15)
+SUMMARY:TD - LV1 anglais\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : LV1 anglais\nPersonnel : HAAN Marina\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241217T140000Z
+DTEND:20241217T153000Z
+UID:CELCAT -  Département Génie Civil (680054-16)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241030T063000Z
+DTEND:20241030T200000Z
+UID:CELCAT -  Département Génie Civil (657880-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241225T063000Z
+DTEND:20241225T200000Z
+UID:CELCAT -  Département Génie Civil (657891-17)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250101T063000Z
+DTEND:20250101T200000Z
+UID:CELCAT -  Département Génie Civil (657892-18)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250226T063000Z
+DTEND:20250226T200000Z
+UID:CELCAT -  Département Génie Civil (657896-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250416T053000Z
+DTEND:20250416T190000Z
+UID:CELCAT -  Département Génie Civil (657904-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250423T053000Z
+DTEND:20250423T190000Z
+UID:CELCAT -  Département Génie Civil (657904-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240904T060000Z
+DTEND:20240904T073000Z
+UID:CELCAT -  Département Génie Civil (671256-1)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240911T060000Z
+DTEND:20240911T073000Z
+UID:CELCAT -  Département Génie Civil (671256-2)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240918T060000Z
+DTEND:20240918T073000Z
+UID:CELCAT -  Département Génie Civil (671256-3)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240925T060000Z
+DTEND:20240925T073000Z
+UID:CELCAT -  Département Génie Civil (671256-4)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241002T060000Z
+DTEND:20241002T073000Z
+UID:CELCAT -  Département Génie Civil (671256-5)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241009T060000Z
+DTEND:20241009T073000Z
+UID:CELCAT -  Département Génie Civil (671256-6)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241016T060000Z
+DTEND:20241016T073000Z
+UID:CELCAT -  Département Génie Civil (671256-7)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241023T060000Z
+DTEND:20241023T073000Z
+UID:CELCAT -  Département Génie Civil (671256-8)
+SUMMARY:TD - Mathematiques financi�res\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Mathematiques financi�res\nPersonnel : TURMO
+ Annie\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241106T070000Z
+DTEND:20241106T170000Z
+UID:CELCAT -  Département Génie Civil (684224-10)
+SUMMARY:SAE - GP1\, GP1G-HA
+LOCATION:
+DESCRIPTION:Personnel : AISSANI Youcef\, CALLAREC Erwan\, GUIRAUD
+ Christine\, RENNES Sylvia\nGroupe : GP1\, GP1G-HA\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241113T070000Z
+DTEND:20241113T083000Z
+UID:CELCAT -  Département Génie Civil (672442-11)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240904T073000Z
+DTEND:20240904T090000Z
+UID:CELCAT -  Département Génie Civil (671501-1)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240911T073000Z
+DTEND:20240911T090000Z
+UID:CELCAT -  Département Génie Civil (671501-2)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240918T073000Z
+DTEND:20240918T090000Z
+UID:CELCAT -  Département Génie Civil (671501-3)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240925T073000Z
+DTEND:20240925T090000Z
+UID:CELCAT -  Département Génie Civil (671501-4)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241002T073000Z
+DTEND:20241002T090000Z
+UID:CELCAT -  Département Génie Civil (671501-5)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241009T073000Z
+DTEND:20241009T090000Z
+UID:CELCAT -  Département Génie Civil (671501-6)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241016T073000Z
+DTEND:20241016T090000Z
+UID:CELCAT -  Département Génie Civil (671501-7)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241023T073000Z
+DTEND:20241023T090000Z
+UID:CELCAT -  Département Génie Civil (671501-8)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241120T083000Z
+DTEND:20241120T100000Z
+UID:CELCAT -  Département Génie Civil (671501-12)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241204T083000Z
+DTEND:20241204T100000Z
+UID:CELCAT -  Département Génie Civil (671501-14)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241211T083000Z
+DTEND:20241211T100000Z
+UID:CELCAT -  Département Génie Civil (671501-15)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241218T083000Z
+DTEND:20241218T100000Z
+UID:CELCAT -  Département Génie Civil (671501-16)
+SUMMARY:TD - Expression - Communication\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Expression - Communication\nPersonnel : CALLAREC
+ Erwan\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241113T083000Z
+DTEND:20241113T100000Z
+UID:CELCAT -  Département Génie Civil (671532-11)
+SUMMARY:TD - Institutions publiques\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Institutions publiques\nPersonnel : TERESI
+ Laurent\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240904T090000Z
+DTEND:20240904T103000Z
+UID:CELCAT -  Département Génie Civil (671514-1)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240918T090000Z
+DTEND:20240918T103000Z
+UID:CELCAT -  Département Génie Civil (671514-3)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241002T090000Z
+DTEND:20241002T103000Z
+UID:CELCAT -  Département Génie Civil (671514-5)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241016T090000Z
+DTEND:20241016T103000Z
+UID:CELCAT -  Département Génie Civil (671514-7)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240911T090000Z
+DTEND:20240911T103000Z
+UID:CELCAT -  Département Génie Civil (671515-2)
+SUMMARY:TD - Institutions publiques\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Institutions publiques\nPersonnel : TERESI
+ Laurent\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240925T090000Z
+DTEND:20240925T103000Z
+UID:CELCAT -  Département Génie Civil (671515-4)
+SUMMARY:TD - Institutions publiques\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Institutions publiques\nPersonnel : TERESI
+ Laurent\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241009T090000Z
+DTEND:20241009T103000Z
+UID:CELCAT -  Département Génie Civil (671515-6)
+SUMMARY:TD - Institutions publiques\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Institutions publiques\nPersonnel : TERESI
+ Laurent\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241113T100000Z
+DTEND:20241113T113000Z
+UID:CELCAT -  Département Génie Civil (671515-11)
+SUMMARY:TD - Institutions publiques\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Institutions publiques\nPersonnel : TERESI
+ Laurent\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241211T100000Z
+DTEND:20241211T113000Z
+UID:CELCAT -  Département Génie Civil (671515-15)
+SUMMARY:TD - Institutions publiques\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Institutions publiques\nPersonnel : TERESI
+ Laurent\nGroupe : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241023T090000Z
+DTEND:20241023T103000Z
+UID:CELCAT -  Département Génie Civil (672641-8)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241120T100000Z
+DTEND:20241120T113000Z
+UID:CELCAT -  Département Génie Civil (671530-12)
+SUMMARY:TD - Fiscalit�\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Fiscalit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241204T100000Z
+DTEND:20241204T113000Z
+UID:CELCAT -  Département Génie Civil (671530-14)
+SUMMARY:TD - Fiscalit�\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Fiscalit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241218T100000Z
+DTEND:20241218T113000Z
+UID:CELCAT -  Département Génie Civil (671529-16)
+SUMMARY:TD - Fiscalit�\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Fiscalit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240904T113000Z
+DTEND:20240904T130000Z
+UID:CELCAT -  Département Génie Civil (671513-1)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240911T113000Z
+DTEND:20240911T130000Z
+UID:CELCAT -  Département Génie Civil (671513-2)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240918T113000Z
+DTEND:20240918T130000Z
+UID:CELCAT -  Département Génie Civil (671513-3)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240925T113000Z
+DTEND:20240925T130000Z
+UID:CELCAT -  Département Génie Civil (671513-4)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241002T113000Z
+DTEND:20241002T130000Z
+UID:CELCAT -  Département Génie Civil (671513-5)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241009T113000Z
+DTEND:20241009T130000Z
+UID:CELCAT -  Département Génie Civil (671513-6)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241016T113000Z
+DTEND:20241016T130000Z
+UID:CELCAT -  Département Génie Civil (671513-7)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241023T113000Z
+DTEND:20241023T130000Z
+UID:CELCAT -  Département Génie Civil (671513-8)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241113T123000Z
+DTEND:20241113T140000Z
+UID:CELCAT -  Département Génie Civil (671513-11)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241120T123000Z
+DTEND:20241120T140000Z
+UID:CELCAT -  Département Génie Civil (671513-12)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241204T123000Z
+DTEND:20241204T140000Z
+UID:CELCAT -  Département Génie Civil (671513-14)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241211T123000Z
+DTEND:20241211T140000Z
+UID:CELCAT -  Département Génie Civil (671513-15)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241218T123000Z
+DTEND:20241218T140000Z
+UID:CELCAT -  Département Génie Civil (671513-16)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240904T130000Z
+DTEND:20240904T143000Z
+UID:CELCAT -  Département Génie Civil (671510-1)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240911T130000Z
+DTEND:20240911T143000Z
+UID:CELCAT -  Département Génie Civil (671510-2)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240918T130000Z
+DTEND:20240918T143000Z
+UID:CELCAT -  Département Génie Civil (671510-3)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240925T130000Z
+DTEND:20240925T143000Z
+UID:CELCAT -  Département Génie Civil (671510-4)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241002T130000Z
+DTEND:20241002T143000Z
+UID:CELCAT -  Département Génie Civil (671510-5)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241009T130000Z
+DTEND:20241009T143000Z
+UID:CELCAT -  Département Génie Civil (672736-6)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241016T130000Z
+DTEND:20241016T143000Z
+UID:CELCAT -  Département Génie Civil (672736-7)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241023T130000Z
+DTEND:20241023T143000Z
+UID:CELCAT -  Département Génie Civil (672736-8)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241113T140000Z
+DTEND:20241113T153000Z
+UID:CELCAT -  Département Génie Civil (672736-11)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241120T140000Z
+DTEND:20241120T153000Z
+UID:CELCAT -  Département Génie Civil (672736-12)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241204T140000Z
+DTEND:20241204T153000Z
+UID:CELCAT -  Département Génie Civil (672736-14)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241211T140000Z
+DTEND:20241211T153000Z
+UID:CELCAT -  Département Génie Civil (672736-15)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241218T140000Z
+DTEND:20241218T153000Z
+UID:CELCAT -  Département Génie Civil (672736-16)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240904T143000Z
+DTEND:20240904T160000Z
+UID:CELCAT -  Département Génie Civil (672749-1)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240918T143000Z
+DTEND:20240918T160000Z
+UID:CELCAT -  Département Génie Civil (672749-3)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240925T143000Z
+DTEND:20240925T160000Z
+UID:CELCAT -  Département Génie Civil (672749-4)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241113T153000Z
+DTEND:20241113T170000Z
+UID:CELCAT -  Département Génie Civil (672640-11)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241031T063000Z
+DTEND:20241031T200000Z
+UID:CELCAT -  Département Génie Civil (657881-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241226T063000Z
+DTEND:20241226T200000Z
+UID:CELCAT -  Département Génie Civil (657889-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250102T063000Z
+DTEND:20250102T200000Z
+UID:CELCAT -  Département Génie Civil (657889-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250227T063000Z
+DTEND:20250227T200000Z
+UID:CELCAT -  Département Génie Civil (657897-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250417T053000Z
+DTEND:20250417T190000Z
+UID:CELCAT -  Département Génie Civil (657905-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250424T053000Z
+DTEND:20250424T190000Z
+UID:CELCAT -  Département Génie Civil (657905-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250501T053000Z
+DTEND:20250501T190000Z
+UID:CELCAT -  Département Génie Civil (657909-35)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250508T053000Z
+DTEND:20250508T190000Z
+UID:CELCAT -  Département Génie Civil (657910-36)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250529T053000Z
+DTEND:20250529T190000Z
+UID:CELCAT -  Département Génie Civil (657911-39)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241107T070000Z
+DTEND:20241107T170000Z
+UID:CELCAT -  Département Génie Civil (684225-10)
+SUMMARY:SAE - GP1\, GP1G-HA
+LOCATION:
+DESCRIPTION:Personnel : AISSANI Youcef\, CALLAREC Erwan\, GUIRAUD
+ Christine\, RENNES Sylvia\nGroupe : GP1\, GP1G-HA\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240905T090000Z
+DTEND:20240905T103000Z
+UID:CELCAT -  Département Génie Civil (671512-1)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240912T090000Z
+DTEND:20240912T103000Z
+UID:CELCAT -  Département Génie Civil (671512-2)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240919T090000Z
+DTEND:20240919T103000Z
+UID:CELCAT -  Département Génie Civil (671512-3)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240926T090000Z
+DTEND:20240926T103000Z
+UID:CELCAT -  Département Génie Civil (671512-4)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241003T090000Z
+DTEND:20241003T103000Z
+UID:CELCAT -  Département Génie Civil (671512-5)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241010T090000Z
+DTEND:20241010T103000Z
+UID:CELCAT -  Département Génie Civil (671512-6)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241017T090000Z
+DTEND:20241017T103000Z
+UID:CELCAT -  Département Génie Civil (671512-7)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241024T090000Z
+DTEND:20241024T103000Z
+UID:CELCAT -  Département Génie Civil (671512-8)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241114T100000Z
+DTEND:20241114T113000Z
+UID:CELCAT -  Département Génie Civil (671512-11)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241121T100000Z
+DTEND:20241121T113000Z
+UID:CELCAT -  Département Génie Civil (671512-12)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241205T100000Z
+DTEND:20241205T113000Z
+UID:CELCAT -  Département Génie Civil (671512-14)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241212T100000Z
+DTEND:20241212T113000Z
+UID:CELCAT -  Département Génie Civil (671512-15)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241219T100000Z
+DTEND:20241219T113000Z
+UID:CELCAT -  Département Génie Civil (671512-16)
+SUMMARY:TD - Comptabilit�\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Comptabilit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240912T110000Z
+DTEND:20240912T130000Z
+UID:CELCAT -  Département Génie Civil (688861-2)
+SUMMARY:R�union - Entrepreunariat\, GP1G-HA\, GP3G-HA 
+LOCATION:B5
+DESCRIPTION:Mati�re : Entrepreunariat\nPersonnel : LOUP Stephanie\nGroupe
+ : GP1G-HA\, GP3G-HA \nSalle : B5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241101T063000Z
+DTEND:20241101T200000Z
+UID:CELCAT -  Département Génie Civil (657882-9)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241227T063000Z
+DTEND:20241227T200000Z
+UID:CELCAT -  Département Génie Civil (657890-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250103T063000Z
+DTEND:20250103T200000Z
+UID:CELCAT -  Département Génie Civil (657890-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250228T063000Z
+DTEND:20250228T200000Z
+UID:CELCAT -  Département Génie Civil (657898-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250418T053000Z
+DTEND:20250418T190000Z
+UID:CELCAT -  Département Génie Civil (657906-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250425T053000Z
+DTEND:20250425T190000Z
+UID:CELCAT -  Département Génie Civil (657906-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20250530T053000Z
+DTEND:20250530T190000Z
+UID:CELCAT -  Département Génie Civil (657912-39)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241108T070000Z
+DTEND:20241108T170000Z
+UID:CELCAT -  Département Génie Civil (684226-10)
+SUMMARY:SAE - GP1\, GP1G-HA
+LOCATION:
+DESCRIPTION:Personnel : AISSANI Youcef\, CALLAREC Erwan\, GUIRAUD
+ Christine\, RENNES Sylvia\nGroupe : GP1\, GP1G-HA\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240906T090000Z
+DTEND:20240906T103000Z
+UID:CELCAT -  Département Génie Civil (671502-1)
+SUMMARY:TD - Gestion de projet \, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion de projet \nPersonnel : SOMMER Mael\nGroupe
+ : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240913T090000Z
+DTEND:20240913T103000Z
+UID:CELCAT -  Département Génie Civil (671502-2)
+SUMMARY:TD - Gestion de projet \, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion de projet \nPersonnel : SOMMER Mael\nGroupe
+ : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240920T090000Z
+DTEND:20240920T103000Z
+UID:CELCAT -  Département Génie Civil (671502-3)
+SUMMARY:TD - Gestion de projet \, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion de projet \nPersonnel : SOMMER Mael\nGroupe
+ : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240927T090000Z
+DTEND:20240927T103000Z
+UID:CELCAT -  Département Génie Civil (671502-4)
+SUMMARY:TD - Gestion de projet \, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion de projet \nPersonnel : SOMMER Mael\nGroupe
+ : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241004T090000Z
+DTEND:20241004T103000Z
+UID:CELCAT -  Département Génie Civil (671502-5)
+SUMMARY:TD - Gestion de projet \, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion de projet \nPersonnel : SOMMER Mael\nGroupe
+ : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241011T090000Z
+DTEND:20241011T103000Z
+UID:CELCAT -  Département Génie Civil (671502-6)
+SUMMARY:TD - Gestion de projet \, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Gestion de projet \nPersonnel : SOMMER Mael\nGroupe
+ : GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241018T090000Z
+DTEND:20241018T103000Z
+UID:CELCAT -  Département Génie Civil (672642-7)
+SUMMARY:TD - Environnement �conomique\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Environnement �conomique\nPersonnel : PILUSO
+ Nicolas\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241025T090000Z
+DTEND:20241025T103000Z
+UID:CELCAT -  Département Génie Civil (672754-8)
+SUMMARY:TD - Informatique\, GP1G-HA
+LOCATION:A4
+DESCRIPTION:Mati�re : Informatique\nPersonnel : CATTEAU Olivier\nGroupe :
+ GP1G-HA\nSalle : A4\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241220T100000Z
+DTEND:20241220T113000Z
+UID:CELCAT -  Département Génie Civil (671553-16)
+SUMMARY:Examen - Fiscalit�\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Fiscalit�\nPersonnel : CHENEL Corinne\nGroupe :
+ GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240906T113000Z
+DTEND:20240906T130000Z
+UID:CELCAT -  Département Génie Civil (670917-1)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240913T113000Z
+DTEND:20240913T130000Z
+UID:CELCAT -  Département Génie Civil (670917-2)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240920T113000Z
+DTEND:20240920T130000Z
+UID:CELCAT -  Département Génie Civil (670917-3)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240927T113000Z
+DTEND:20240927T130000Z
+UID:CELCAT -  Département Génie Civil (670917-4)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241004T113000Z
+DTEND:20241004T130000Z
+UID:CELCAT -  Département Génie Civil (670917-5)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241011T113000Z
+DTEND:20241011T130000Z
+UID:CELCAT -  Département Génie Civil (670917-6)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241018T113000Z
+DTEND:20241018T130000Z
+UID:CELCAT -  Département Génie Civil (670917-7)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241025T113000Z
+DTEND:20241025T130000Z
+UID:CELCAT -  Département Génie Civil (670917-8)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241115T123000Z
+DTEND:20241115T140000Z
+UID:CELCAT -  Département Génie Civil (670917-11)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241122T123000Z
+DTEND:20241122T140000Z
+UID:CELCAT -  Département Génie Civil (670917-12)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241206T123000Z
+DTEND:20241206T140000Z
+UID:CELCAT -  Département Génie Civil (670917-14)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241213T123000Z
+DTEND:20241213T140000Z
+UID:CELCAT -  Département Génie Civil (670917-15)
+SUMMARY:TD - Droit des obligations\, Environnement juridique\,
+ Introduction au droit\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : Droit des obligations\, Environnement juridique\,
+ Introduction au droit\nPersonnel : M'BARKI Kader\nGroupe : GP1G-HA\nSalle
+ : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241220T123000Z
+DTEND:20241220T140000Z
+UID:CELCAT -  Département Génie Civil (671565-16)
+SUMMARY:TD - Institutions publiques\, GP1G-HA
+LOCATION:A3
+DESCRIPTION:Mati�re : Institutions publiques\nPersonnel : TERESI
+ Laurent\nGroupe : GP1G-HA\nSalle : A3\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240906T130000Z
+DTEND:20240906T143000Z
+UID:CELCAT -  Département Génie Civil (671511-1)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240913T130000Z
+DTEND:20240913T143000Z
+UID:CELCAT -  Département Génie Civil (671511-2)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240920T130000Z
+DTEND:20240920T143000Z
+UID:CELCAT -  Département Génie Civil (671511-3)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20240927T130000Z
+DTEND:20240927T143000Z
+UID:CELCAT -  Département Génie Civil (671511-4)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241004T130000Z
+DTEND:20241004T143000Z
+UID:CELCAT -  Département Génie Civil (671511-5)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241011T130000Z
+DTEND:20241011T143000Z
+UID:CELCAT -  Département Génie Civil (671511-6)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241018T130000Z
+DTEND:20241018T143000Z
+UID:CELCAT -  Département Génie Civil (671511-7)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241025T130000Z
+DTEND:20241025T143000Z
+UID:CELCAT -  Département Génie Civil (671511-8)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241115T140000Z
+DTEND:20241115T153000Z
+UID:CELCAT -  Département Génie Civil (671511-11)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241122T140000Z
+DTEND:20241122T153000Z
+UID:CELCAT -  Département Génie Civil (671511-12)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241206T140000Z
+DTEND:20241206T153000Z
+UID:CELCAT -  Département Génie Civil (671511-14)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241213T140000Z
+DTEND:20241213T153000Z
+UID:CELCAT -  Département Génie Civil (671511-15)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125300Z
+DTSTART:20241220T140000Z
+DTEND:20241220T153000Z
+UID:CELCAT -  Département Génie Civil (671511-16)
+SUMMARY:TD - PPP\, GP1G-HA
+LOCATION:A1
+DESCRIPTION:Mati�re : PPP\nPersonnel : LECOQ-KROMWEL Olivier\nGroupe :
+ GP1G-HA\nSalle : A1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

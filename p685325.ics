@@ -1,0 +1,4428 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241028T063000Z
+DTEND:20241028T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657878-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T063000Z
+DTEND:20241111T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657893-11)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241223T063000Z
+DTEND:20241223T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241230T063000Z
+DTEND:20241230T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657887-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250224T063000Z
+DTEND:20250224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657894-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250414T053000Z
+DTEND:20250414T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657907-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250421T053000Z
+DTEND:20250421T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657908-34)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250609T053000Z
+DTEND:20250609T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657913-41)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T060000Z
+DTEND:20240916T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674502-3)
+SUMMARY:CM - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A A
+ (FA+FI)\, 3A B (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A A (FA+FI)\, 3A B (FI)\nSalle
+ : 101\, 102\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T060000Z
+DTEND:20240930T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674641-5)
+SUMMARY:CM - S5 Procédés Innovants CPIT\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle : amphi
+ GCGP\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T060000Z
+DTEND:20241007T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674732-6)
+SUMMARY:TP - S5 TP Production industrielle 1\, 3A B1 CPIT (FI)
+LOCATION:023 Hall standard\, 025 Hall ADF
+DESCRIPTION:Matière : S5 TP Production industrielle 1\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 023 Hall standard\, 025 Hall ADF\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T060000Z
+DTEND:20241021T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674822-8)
+SUMMARY:TP - S5 Modélisation et simulation des procédés 2 CPIT\, 3A B1
+ CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Modélisation et simulation des procédés 2
+ CPIT\nPersonnel : PAGES Anne\nGroupe : 3A B1 CPIT (FI)\nSalle : 113 Salle
+ info\nRemarques : EVALUATION \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241028T070000Z
+DTEND:20241028T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674746-9)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B
+ (FI)\nSalle : amphi GCGP\nRemarques : 10/10 Oral \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T070000Z
+DTEND:20241125T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675414-13)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241216T070000Z
+DTEND:20241216T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675987-16)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 001\nRemarques : 7/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250113T070000Z
+DTEND:20250113T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676276-20)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 004\nRemarques : 12/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250120T070000Z
+DTEND:20250120T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676284-21)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:003
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 003\nRemarques : 15/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250203T070000Z
+DTEND:20250203T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676855-23)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B1 CPIT (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 002\nRemarques : 5/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250217T070000Z
+DTEND:20250217T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677040-25)
+SUMMARY:TP - S5 TP Energie CPIT\, 3A B1 CPIT (FI)
+LOCATION:Narbonne
+DESCRIPTION:Matière : S5 TP Energie CPIT\nGroupe : 3A B1 CPIT (FI)\nSalle
+ : Narbonne\nRemarques : Narbonne 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250303T070000Z
+DTEND:20250303T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677739-27)
+SUMMARY:TP - S6 SAE 6.1 Pilote vers l'unité industrielle\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 114 Salle info\nRemarques : TP 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250310T070000Z
+DTEND:20250310T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677742-28)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 105\nRemarques : 4/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T063000Z
+DTEND:20240902T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674397-1)
+SUMMARY:Réunion - 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Personnel : BORDEAU Guillaume\, TRIQUET Thibaut\nGroupe :
+ 3A\nSalle : amphi GCGP\nRemarques : Réunion de rentrée \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T063000Z
+DTEND:20240909T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674444-2)
+SUMMARY:TD - S5 Opérations Unitaires discontinues\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Opérations Unitaires discontinues\nPersonnel :
+ PAGES Anne\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T063000Z
+DTEND:20240923T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674565-4)
+SUMMARY:TP - S5 Modélisation et simulation des procédés 2 CPIT\, 3A B1
+ CPIT (FI)
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S5 Modélisation et simulation des procédés 2
+ CPIT\nPersonnel : ESTINGOY Jean-Philippe\nGroupe : 3A B1 CPIT (FI)\nSalle : 112
+ Salle info\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241014T063000Z
+DTEND:20241014T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675389-7)
+SUMMARY:TD - S5 Production énergie\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : HATTOU
+ Stephane\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241223T073000Z
+DTEND:20241223T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676019-17)
+SUMMARY:TP - S5 Management et communication complément FI\, 3A B1 CPIT (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Management et communication complément FI\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 101\nRemarques : 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250127T074500Z
+DTEND:20250127T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677061-22)
+SUMMARY:Examen - Contrôle\, S5 Environ. Eau-Air\, 3A B1 CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : Contrôle\, S5 Environ. Eau-Air\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 113 Salle info\nRemarques : Quizz Moodle TP Environnement \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T070000Z
+DTEND:20240916T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674503-3)
+SUMMARY:CM - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A A
+ (FA+FI)\, 3A B (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A A (FA+FI)\, 3A B (FI)\nSalle
+ : 101\, 102\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T080000Z
+DTEND:20241125T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675415-13)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T071500Z
+DTEND:20240930T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679014-5)
+SUMMARY:CM - S5 Procédés Innovants CPIT\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle : amphi
+ GCGP\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T080000Z
+DTEND:20240902T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674403-1)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T090000Z
+DTEND:20241125T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675412-13)
+SUMMARY:CM - S6 Environnement Déchets\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Environnement Déchets\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250127T090000Z
+DTEND:20250127T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676851-22)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B1 CPIT (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 102\nRemarques : 4/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T081500Z
+DTEND:20240909T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674436-2)
+SUMMARY:TD - S5 Procédés de Cristallisation et d'évaporation\, 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A B (FI)\nSalle : 103\nRemarques :
+ 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T081500Z
+DTEND:20240916T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674491-3)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : VINCENT Sebastien\nGroupe : 3A B (FI)\nSalle : 101\nRemarques :
+ 4/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241014T081500Z
+DTEND:20241014T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675427-7)
+SUMMARY:TD - S5 Production énergie\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : HATTOU
+ Stephane\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T091500Z
+DTEND:20241209T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675478-15)
+SUMMARY:TD - S6 Environnement Déchets\, 3A B (FI)
+LOCATION:001
+DESCRIPTION:Matière : S6 Environnement Déchets\nGroupe : 3A B (FI)\nSalle
+ : 001\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241223T091500Z
+DTEND:20241223T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676020-17)
+SUMMARY:TP - S5 Management et communication complément FI\, 3A B1 CPIT (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Management et communication complément FI\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 101\nRemarques : 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250203T091500Z
+DTEND:20250203T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676895-23)
+SUMMARY:TD - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A B (FI)
+LOCATION:003
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nGroupe : 3A B (FI)\nSalle : 003\nRemarques : 4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T083000Z
+DTEND:20240930T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679013-5)
+SUMMARY:CM - S5 Procédés Innovants CPIT\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle : amphi
+ GCGP\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T090000Z
+DTEND:20240902T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674402-1)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T100000Z
+DTEND:20241125T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675413-13)
+SUMMARY:CM - S6 Environnement Déchets\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Environnement Déchets\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T110000Z
+DTEND:20240902T114500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674401-1)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A\nSalle : 101\, 102\nRemarques :
+ 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T110000Z
+DTEND:20240909T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674473-2)
+SUMMARY:TD - S5 Anglais technique et professionnel 3\, 3A B (FI)
+LOCATION:106 Salle d'anglais\, 112 Salle info
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B (FI)\nSalle : 106 Salle d'anglais\,
+ 112 Salle info\nRemarques : 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T110000Z
+DTEND:20240916T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674504-3)
+SUMMARY:TD - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A B
+ (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : ESTINGOY Jean-Philippe\nGroupe : 3A B (FI)\nSalle :
+ 101\nRemarques : 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T110000Z
+DTEND:20240923T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674506-4)
+SUMMARY:TD - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A B
+ (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A B (FI)\nSalle :
+ 103\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240930T110000Z
+DTEND:20240930T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674556-5)
+SUMMARY:TP - S5 TP Production industrielle 1\, 3A B1 CPIT (FI)
+LOCATION:023 Hall standard\, 025 Hall ADF
+DESCRIPTION:Matière : S5 TP Production industrielle 1\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 023 Hall standard\, 025 Hall ADF\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T110000Z
+DTEND:20241007T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674639-6)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : GERBAUD
+ Delphine\nGroupe : 3A B (FI)\nSalle : 101\nRemarques : 3/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241014T110000Z
+DTEND:20241014T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674663-7)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 002\nRemarques : 8/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241021T110000Z
+DTEND:20241021T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679068-8)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 103\nRemarques : 12/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241028T120000Z
+DTEND:20241028T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675362-9)
+SUMMARY:TD - S5 Optimi. Energ. procédés\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nGroupe : 3A B
+ (FI)\nSalle : 002\nRemarques : 2/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241111T120000Z
+DTEND:20241111T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675380-11)
+SUMMARY:TD - S5 Environ. Eau-Air\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nGroupe : 3A B (FI)\nSalle :
+ 004\nRemarques : 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T120000Z
+DTEND:20241118T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675407-12)
+SUMMARY:CM - S5 Optimi. Energ. procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nPersonnel : BAUDET
+ Philippe\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241125T120000Z
+DTEND:20241125T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675464-13)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B (FI)
+LOCATION:003
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B
+ (FI)\nSalle : 003\nRemarques : 2B1 ETB2 GB \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241209T120000Z
+DTEND:20241209T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675981-15)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:003
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 003\nRemarques : 1/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241216T120000Z
+DTEND:20241216T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675994-16)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 001\nRemarques : 8/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250113T120000Z
+DTEND:20250113T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676275-20)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 104\nRemarques : 13/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250120T120000Z
+DTEND:20250120T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676285-21)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 104\nRemarques : 16/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250127T120000Z
+DTEND:20250127T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676843-22)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250203T120000Z
+DTEND:20250203T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676984-23)
+SUMMARY:TP - S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 114 Salle
+ info\nRemarques : 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250210T120000Z
+DTEND:20250210T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677507-24)
+SUMMARY:Rattrapages - 3A
+LOCATION:105
+DESCRIPTION:Personnel : RAIMONDI Nathalie\nGroupe : 3A\nSalle :
+ 105\nRemarques : Rattrapages (pour les concernés) \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250210T120000Z
+DTEND:20250210T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676893-24)
+SUMMARY:TP - S5 SAE 5.2 Chimie Anal.\, 3A B1 CPIT (FI)
+LOCATION:005 TP Chimie\, 006 TP Chimie
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal.\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 005 TP Chimie\, 006 TP Chimie\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250217T120000Z
+DTEND:20250217T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677041-25)
+SUMMARY:TP - S5 TP Energie CPIT\, 3A B1 CPIT (FI)
+LOCATION:Narbonne
+DESCRIPTION:Matière : S5 TP Energie CPIT\nGroupe : 3A B1 CPIT (FI)\nSalle
+ : Narbonne\nRemarques : Narbonne 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250303T120000Z
+DTEND:20250303T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677737-27)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 105\nRemarques : 2/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250310T120000Z
+DTEND:20250310T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677720-28)
+SUMMARY:CM - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 105\nRemarques : 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T124500Z
+DTEND:20241118T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675423-12)
+SUMMARY:CM - S5 Optimi. Energ. procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nPersonnel : BAUDET
+ Philippe\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T120000Z
+DTEND:20240902T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674399-1)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A\nSalle : 101\, 102\nRemarques :
+ 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250127T130000Z
+DTEND:20250127T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676844-22)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250310T130000Z
+DTEND:20250310T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677721-28)
+SUMMARY:CM - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 105\nRemarques : 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240909T124500Z
+DTEND:20240909T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674451-2)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:105
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : VINCENT Sebastien\nGroupe : 3A B (FI)\nSalle : 105\nRemarques :
+ 2/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240916T124500Z
+DTEND:20240916T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674485-3)
+SUMMARY:TD - S5 Procédés de Cristallisation et d'évaporation\, 3A B (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A B (FI)\nSalle : 101\nRemarques :
+ 4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T124500Z
+DTEND:20240923T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674497-4)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : GERBAUD Delphine\nGroupe : 3A B (FI)\nSalle : 102\nRemarques :
+ 5/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T124500Z
+DTEND:20241007T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674703-6)
+SUMMARY:TD - S5 Environ. Eau-Air\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A B (FI)\nSalle : 004\nRemarques : 1/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241118T134500Z
+DTEND:20241118T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675435-12)
+SUMMARY:TD - S5 Optimi. Energ. procédés\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nGroupe : 3A A (FA+FI)\,
+ 3A B1 CPIT (FI)\nSalle : 101\nRemarques : 6/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250203T134500Z
+DTEND:20250203T164500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676969-23)
+SUMMARY:TP - S6 Industrialisation 2 CPIT\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 114 Salle info\nRemarques : 2/2Autonomie \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T130000Z
+DTEND:20240902T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678990-1)
+SUMMARY:CM - S5 OIS Régulation CPIT\, 3A A (FA+FI)\, 3A B (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 OIS Régulation CPIT\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 3A A (FA+FI)\, 3A B (FI)\nSalle : 101\, 102\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250127T140000Z
+DTEND:20250127T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676845-22)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250310T140000Z
+DTEND:20250310T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677719-28)
+SUMMARY:CM - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 105\nRemarques : 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240902T140000Z
+DTEND:20240902T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678989-1)
+SUMMARY:CM - S5 OIS Régulation CPIT\, 3A A (FA+FI)\, 3A B (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 OIS Régulation CPIT\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 3A A (FA+FI)\, 3A B (FI)\nSalle : 101\, 102\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250127T150000Z
+DTEND:20250127T154500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676846-22)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250310T150000Z
+DTEND:20250310T154500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677722-28)
+SUMMARY:CM - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 105\nRemarques : 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240923T143000Z
+DTEND:20240923T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674587-4)
+SUMMARY:TD - S5 Procédés de Cristallisation et d'évaporation\, 3A B (FI)
+LOCATION:
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : GERBAUD Delphine\nGroupe : 3A B (FI)\nRemarques : 6/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241007T143000Z
+DTEND:20241007T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674698-6)
+SUMMARY:TD - S5 Anglais technique et professionnel 3\, 3A B (FI)
+LOCATION:106 Salle d'anglais
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B (FI)\nSalle : 106 Salle
+ d'anglais\nRemarques : 5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250310T154500Z
+DTEND:20250310T171500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677729-28)
+SUMMARY:TD - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nGroupe : 3A B
+ (FI)\nSalle : 105\nRemarques : 8/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241029T063000Z
+DTEND:20241029T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657879-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241224T063000Z
+DTEND:20241224T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241231T063000Z
+DTEND:20241231T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657888-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250225T063000Z
+DTEND:20250225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657895-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250415T053000Z
+DTEND:20250415T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250422T053000Z
+DTEND:20250422T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657903-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T060000Z
+DTEND:20240903T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674410-1)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A\nSalle : 101\, 102\nRemarques :
+ 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T060000Z
+DTEND:20240910T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674412-2)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : GERBAUD Delphine\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T060000Z
+DTEND:20241001T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674643-5)
+SUMMARY:CM - S5 Environ. Eau-Air\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T060000Z
+DTEND:20241008T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674785-6)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241015T060000Z
+DTEND:20241015T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674670-7)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 103\nRemarques : 9/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T060000Z
+DTEND:20241022T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674671-8)
+SUMMARY:CM - S5 Environ. Eau-Air\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T070000Z
+DTEND:20241210T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676003-15)
+SUMMARY:TP - S5 TP Production industrielle 1\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Production industrielle 1\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250114T070000Z
+DTEND:20250114T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676292-20)
+SUMMARY:TP - S5 TP Environnement \, 3A B1 CPIT (FI)
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S5 TP Environnement \nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 5/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250121T070000Z
+DTEND:20250121T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676290-21)
+SUMMARY:TP - S5 TP Production industrielle 1\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Production industrielle 1\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250218T070000Z
+DTEND:20250218T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677042-25)
+SUMMARY:TP - S5 TP Energie CPIT\, 3A B1 CPIT (FI)
+LOCATION:Narbonne
+DESCRIPTION:Matière : S5 TP Energie CPIT\nGroupe : 3A B1 CPIT (FI)\nSalle
+ : Narbonne\nRemarques : Narbonne 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250304T070000Z
+DTEND:20250304T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677740-27)
+SUMMARY:TP - S6 SAE 6.1 Pilote vers l'unité industrielle\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 114 Salle info\nRemarques : TP 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T063000Z
+DTEND:20240917T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674615-3)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:024 Salle de contrôle\, 101
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nPersonnel :
+ ANDRIANTSIFERANA Caroline\nGroupe : 3A B1 CPIT (FI)\nSalle : 024 Salle de
+ contrôle\, 101\nRemarques : 2/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T063000Z
+DTEND:20240924T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674448-4)
+SUMMARY:TD - S5 Procédés d'Adsorption\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel :
+ ANDRIANTSIFERANA Caroline\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T073000Z
+DTEND:20241203T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675501-14)
+SUMMARY:TD - S6 Environnement Déchets\, 3A B (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S6 Environnement Déchets\nGroupe : 3A B (FI)\nSalle
+ : 113 Salle info\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241217T073000Z
+DTEND:20241217T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676015-16)
+SUMMARY:TP - S5 Management et communication complément FI\, 3A B1 CPIT (FI)
+LOCATION:003
+DESCRIPTION:Matière : S5 Management et communication complément FI\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 003\nRemarques : 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250204T073000Z
+DTEND:20250204T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677069-23)
+SUMMARY:TD - S6 Industrialisation 2 CPIT\, 3A B1 CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 113 Salle info\nRemarques : 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250311T073000Z
+DTEND:20250311T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677725-28)
+SUMMARY:TD - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nGroupe : 3A B
+ (FI)\nSalle : 103\nRemarques : 5/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T070000Z
+DTEND:20240903T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674411-1)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A\nSalle : 101\, 102\nRemarques :
+ 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T070000Z
+DTEND:20240910T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674414-2)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : GERBAUD Delphine\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T070000Z
+DTEND:20241001T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674644-5)
+SUMMARY:CM - S5 Environ. Eau-Air\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T070000Z
+DTEND:20241008T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674786-6)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T070000Z
+DTEND:20241022T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674673-8)
+SUMMARY:CM - S5 Environ. Eau-Air\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T080000Z
+DTEND:20240910T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (680756-2)
+SUMMARY:CM - S5 SAE 5.1 Réglementation\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation\nPersonnel :
+ ANDRIANTSIFERANA Caroline\, LE SAUZE Nathalie\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T080000Z
+DTEND:20241001T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675356-5)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : GUILET
+ Richard\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T080000Z
+DTEND:20241008T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679061-6)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : RAIMONDI
+ Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T080000Z
+DTEND:20241022T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675424-8)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T081500Z
+DTEND:20240903T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678971-1)
+SUMMARY:TD - S5 Procédés de Cristallisation et d'évaporation\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : PAGES Anne\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T081500Z
+DTEND:20240924T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674482-4)
+SUMMARY:TD - S5 Procédés de Cristallisation et d'évaporation\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : TAILLADE Stephanie\nGroupe : 3A B (FI)\nSalle : 004\nRemarques
+ : 7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241029T091500Z
+DTEND:20241029T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674761-9)
+SUMMARY:TD - S5 Procédés Innovants CPIT\, 3A B1 CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 113 Salle info\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241126T091500Z
+DTEND:20241126T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675460-13)
+SUMMARY:TP - S5 Anglais technique et professionnel 3\, 3A B1 CPIT (FI)
+LOCATION:106 Salle d'anglais\, 107 Salle multimédia
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 106 Salle d'anglais\, 107 Salle
+ multimédia\nRemarques : 7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T091500Z
+DTEND:20241203T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675499-14)
+SUMMARY:TD - S5 Management et communication\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Management et communication\nGroupe : 3A B
+ (FI)\nSalle : 104\nRemarques : 7/7Jessica BOURSET \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241217T091500Z
+DTEND:20241217T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676016-16)
+SUMMARY:TP - S5 Management et communication complément FI\, 3A B1 CPIT (FI)
+LOCATION:003
+DESCRIPTION:Matière : S5 Management et communication complément FI\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 003\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250204T091500Z
+DTEND:20250204T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676923-23)
+SUMMARY:CM - S6 Industrialisation 2 CPIT\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nPersonnel : HATTOU
+ Stephane\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle : 101\,
+ 102\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250311T091500Z
+DTEND:20250311T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677726-28)
+SUMMARY:TD - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nGroupe : 3A B
+ (FI)\nSalle : 103\nRemarques : 6/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T083000Z
+DTEND:20240910T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678929-2)
+SUMMARY:CM - S5 SAE 5.1 Réglementation\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation\nPersonnel : JALABERT
+ Guillaume\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T090000Z
+DTEND:20241001T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675357-5)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : GUILET
+ Richard\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T090000Z
+DTEND:20241008T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679062-6)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : RAIMONDI
+ Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T090000Z
+DTEND:20241022T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678930-8)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T091500Z
+DTEND:20240910T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678928-2)
+SUMMARY:CM - S5 SAE 5.1 Réglementation\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation\nPersonnel : JALABERT
+ Guillaume\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250204T101500Z
+DTEND:20250204T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676924-23)
+SUMMARY:CM - S6 Industrialisation 2 CPIT\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nPersonnel : HATTOU
+ Stephane\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle : 101\,
+ 102\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T110000Z
+DTEND:20240903T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674468-1)
+SUMMARY:TD - S5 Anglais technique et professionnel 3\, 3A B (FI)
+LOCATION:105\, 106 Salle d'anglais
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B (FI)\nSalle : 105\, 106 Salle
+ d'anglais\nRemarques : 1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T110000Z
+DTEND:20240910T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674458-2)
+SUMMARY:TD - S5 Opérations Unitaires discontinues\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Opérations Unitaires discontinues\nPersonnel :
+ PAGES Anne\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T110000Z
+DTEND:20240917T114500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674405-3)
+SUMMARY:CM - S5 Procédés d'Adsorption\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T110000Z
+DTEND:20240924T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674590-4)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A B (FI)\nSalle : 104\nRemarques :
+ 6/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T110000Z
+DTEND:20241001T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674722-5)
+SUMMARY:TP - S5 Modélisation et simulation des procédés 2 CPIT\, 3A B1
+ CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S5 Modélisation et simulation des procédés 2
+ CPIT\nPersonnel : PAGES Anne\nGroupe : 3A B1 CPIT (FI)\nSalle : 114 Salle
+ info\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241008T110000Z
+DTEND:20241008T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674568-6)
+SUMMARY:TP - S5 Modélisation et simulation des procédés 2 CPIT\, 3A B1
+ CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Modélisation et simulation des procédés 2
+ CPIT\nPersonnel : DINIS Maria-Julia\nGroupe : 3A B1 CPIT (FI)\nSalle : 113
+ Salle info\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241015T110000Z
+DTEND:20241015T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674753-7)
+SUMMARY:TD - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A B
+ (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : AZZARO-PANTEL Catherine\nGroupe : 3A B (FI)\nSalle : 113
+ Salle info\nRemarques : 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T110000Z
+DTEND:20241022T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674752-8)
+SUMMARY:TD - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A B
+ (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : AZZARO-PANTEL Catherine\nGroupe : 3A B (FI)\nSalle : 113
+ Salle info\nRemarques : 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241119T120000Z
+DTEND:20241119T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675448-12)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B
+ (FI)\nSalle : 102\nRemarques : B1 ETB2 GB \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241203T120000Z
+DTEND:20241203T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675468-14)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B
+ (FI)\nSalle : 002\nRemarques : 3B1 ETB2 GB \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241210T120000Z
+DTEND:20241210T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675982-15)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 001\nRemarques : 2/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241217T120000Z
+DTEND:20241217T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676007-16)
+SUMMARY:TP - S5 TP Environnement \, 3A B1 CPIT (FI)
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S5 TP Environnement \nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241224T120000Z
+DTEND:20241224T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675996-17)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 112 Salle info\nRemarques : 10/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250121T120000Z
+DTEND:20250121T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676296-21)
+SUMMARY:TP - S5 TP Réacteurs et bioréacteurs\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Réacteurs et bioréacteurs\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250204T120000Z
+DTEND:20250204T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676922-23)
+SUMMARY:TD - S6 Industrialisation 2 CPIT\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nGroupe : 3A A (FA+FI)\,
+ 3A B1 CPIT (FI)\nSalle : 101\, 102\nRemarques : 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250211T120000Z
+DTEND:20250211T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676906-24)
+SUMMARY:TD - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A B (FI)
+LOCATION:001
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nGroupe : 3A B (FI)\nSalle : 001\nRemarques : 7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250218T120000Z
+DTEND:20250218T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677043-25)
+SUMMARY:TP - S5 TP Energie CPIT\, 3A B1 CPIT (FI)
+LOCATION:Narbonne
+DESCRIPTION:Matière : S5 TP Energie CPIT\nGroupe : 3A B1 CPIT (FI)\nSalle
+ : Narbonne\nRemarques : Narbonne 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250304T120000Z
+DTEND:20250304T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677731-27)
+SUMMARY:TP - S5 TP Réacteurs et bioréacteurs\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Réacteurs et bioréacteurs\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250311T120000Z
+DTEND:20250311T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677747-28)
+SUMMARY:TP - S6 SAE 6.1 Pilote vers l'unité industrielle\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 114 Salle info\nRemarques : TP 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T120000Z
+DTEND:20240917T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674404-3)
+SUMMARY:CM - S5 Procédés d'Adsorption\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240903T124500Z
+DTEND:20240903T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678992-1)
+SUMMARY:TD - S5 OIS Régulation CPIT\, 3A B (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S5 OIS Régulation CPIT\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 3A B (FI)\nSalle : 114 Salle info\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240910T124500Z
+DTEND:20240910T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674581-2)
+SUMMARY:TD - S5 SAE 5.1 Réglementation\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation\nPersonnel : JALABERT
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 004\nRemarques : 1/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T124500Z
+DTEND:20240924T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674633-4)
+SUMMARY:TD - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A B
+ (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A B (FI)\nSalle :
+ 004\nRemarques : 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241015T124500Z
+DTEND:20241015T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674754-7)
+SUMMARY:TD - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A B
+ (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : AZZARO-PANTEL Catherine\nGroupe : 3A B (FI)\nSalle : 113
+ Salle info\nRemarques : 5/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T124500Z
+DTEND:20241022T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674807-8)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 6/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250204T134500Z
+DTEND:20250204T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676925-23)
+SUMMARY:TD - S6 Industrialisation 2 CPIT\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nGroupe : 3A A (FA+FI)\,
+ 3A B1 CPIT (FI)\nSalle : 101\, 102\nRemarques : 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T130000Z
+DTEND:20240917T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674421-3)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240917T140000Z
+DTEND:20240917T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674422-3)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240924T143000Z
+DTEND:20240924T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674424-4)
+SUMMARY:Réunion - 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Personnel : PAGES Anne\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : Information stages BUT 3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241001T143000Z
+DTEND:20241001T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679049-5)
+SUMMARY:CM - S5 Procédés Innovants CPIT\, 3A A (FA+FI)\, 3A B (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A A (FA+FI)\, 3A B (FI)\nSalle : amphi GCGP\nRemarques :
+ 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241022T143000Z
+DTEND:20241022T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (682233-8)
+SUMMARY:TD - S5 Production énergie\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : RAIMONDI
+ Nathalie\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 3/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241030T063000Z
+DTEND:20241030T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657880-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241225T063000Z
+DTEND:20241225T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657891-17)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250101T063000Z
+DTEND:20250101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657892-18)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250226T063000Z
+DTEND:20250226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657896-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250416T053000Z
+DTEND:20250416T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250423T053000Z
+DTEND:20250423T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657904-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T054500Z
+DTEND:20240911T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674415-2)
+SUMMARY:CM - S5 Anglais technique et professionnel 3\, 3A
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A\nSalle : Salle Examen
+ Technopolis\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T054500Z
+DTEND:20240918T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674143-3)
+SUMMARY:Examen - Contrôle\, S3 Connaissance entreprise CPIT\, S3 Contexte
+ économique entreprise CPOP\, S5 Opérations Unitaires discontinues\, 2A\, 3A
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S3 Connaissance entreprise CPIT\, S3
+ Contexte économique entreprise CPOP\, S5 Opérations Unitaires
+ discontinues\nPersonnel : HARMAN  Fatos\, LE SAUZE Nathalie\, PAGES Anne\nGroupe :
+ 2A\, 3A\nSalle : Salle Examen Technopolis\nRemarques : 2A : Partiel
+ Connaissance Entreprise3A : Partiel OPU Discontinues \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T054500Z
+DTEND:20240918T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674784-3)
+SUMMARY:Examen - S3 Connaissance entreprise CPIT\, S3 Contexte économique
+ entreprise CPOP\, S5 Opérations Unitaires discontinues\, Surveillance
+ 1/3 tps\, 2A\, 3A
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S3 Connaissance entreprise CPIT\, S3 Contexte
+ économique entreprise CPOP\, S5 Opérations Unitaires discontinues\,
+ Surveillance 1/3 tps\nPersonnel : CHAUMAT Helene\nGroupe : 2A\, 3A\nSalle : Salle
+ du Conseil GCGP\nRemarques : 2A : Partiel Connaissance Entreprise3A :
+ Partiel OPU Discontinues \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T054500Z
+DTEND:20241002T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674142-5)
+SUMMARY:Examen - Contrôle\, S3 Thermochimie\, S5 Procédés de
+ Cristallisation et d'évaporation\, 2A\, 3A
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S3 Thermochimie\, S5 Procédés de
+ Cristallisation et d'évaporation\nPersonnel : FRANKENBERG Eric\, RAIMONDI
+ Nathalie\nGroupe : 2A\, 3A\nSalle : Salle Examen Technopolis\nRemarques : 2A :
+ Partiel Thermochimie3A : Partiiel Cristallisation et Evaporation \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T054500Z
+DTEND:20241002T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674777-5)
+SUMMARY:Examen - S3 Thermochimie\, S5 Procédés de Cristallisation et
+ d'évaporation\, Surveillance 1/3 tps\, 2A\, 3A
+LOCATION:004
+DESCRIPTION:Matière : S3 Thermochimie\, S5 Procédés de Cristallisation et
+ d'évaporation\, Surveillance 1/3 tps\nPersonnel : GERBAUD
+ Delphine\nGroupe : 2A\, 3A\nSalle : 004\nRemarques : 2A : Partiel Thermochimie3A :
+ Partiel Cristallisation et Evaporation \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T054500Z
+DTEND:20241016T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674144-7)
+SUMMARY:Examen - Contrôle\, S3 Initiation régulation\, S5 Procédés
+ d'Adsorption\, 2A\, 3A
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S3 Initiation régulation\, S5 Procédés
+ d'Adsorption\nPersonnel : GERBAUD Delphine\nGroupe : 2A\, 3A\nSalle :
+ Salle Examen Technopolis\nRemarques : 2A : Partiel Initiation Régulation3A :
+ Partiiel Adsorption \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T054500Z
+DTEND:20241016T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674783-7)
+SUMMARY:Examen - S3 Initiation régulation\, S5 Procédés d'Adsorption\,
+ Surveillance 1/3 tps\, 2A\, 3A
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S3 Initiation régulation\, S5 Procédés
+ d'Adsorption\, Surveillance 1/3 tps\nPersonnel : ANDRIANTSIFERANA Caroline\, MAZOIN
+ Jean-Francois\nGroupe : 2A\, 3A\nSalle : Salle du Conseil GCGP\nRemarques
+ : 2A : Partiel Initiation Régulation3A : Partiiel Adsorption \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T064500Z
+DTEND:20241127T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675418-13)
+SUMMARY:Examen - Contrôle\, S5 Optimi. Energ. procédés\, 3A
+LOCATION:101\, 102\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S5 Optimi. Energ. procédés\nGroupe :
+ 3A\nSalle : 101\, 102\, amphi GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T064500Z
+DTEND:20241127T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675613-13)
+SUMMARY:Examen - S1 Initiation Procédés et Bilans\, S5 Optimi. Energ.
+ procédés\, Surveillance 1/3 tps\, 1A\, 3A
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S1 Initiation Procédés et Bilans\, S5 Optimi. Energ.
+ procédés\, Surveillance 1/3 tps\nGroupe : 1A\, 3A\nSalle : Salle du
+ Conseil GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T060000Z
+DTEND:20241023T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679053-8)
+SUMMARY:CM - S5 Environ. Eau-Air\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T070000Z
+DTEND:20241211T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675983-15)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 102\nRemarques : 3/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241218T070000Z
+DTEND:20241218T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675995-16)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 001\nRemarques : 9/18 Oral intermédiaire \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241225T070000Z
+DTEND:20241225T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676013-17)
+SUMMARY:TP - S5 TP Environnement \, 3A B1 CPIT (FI)
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S5 TP Environnement \nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250115T070000Z
+DTEND:20250115T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676289-20)
+SUMMARY:TP - S5 TP Production industrielle 1\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Production industrielle 1\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250122T070000Z
+DTEND:20250122T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676293-21)
+SUMMARY:TP - S5 TP Environnement \, 3A B1 CPIT (FI)
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S5 TP Environnement \nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250205T070000Z
+DTEND:20250205T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676940-23)
+SUMMARY:CM - S6 Evaluation technico économique CPIT\, 3A A (FA+FI)\, 3A B1
+ CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nPersonnel :
+ AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle
+ : 101\, 102\nRemarques : 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250219T070000Z
+DTEND:20250219T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676868-25)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B1 CPIT (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 001\nRemarques : 8/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250312T070000Z
+DTEND:20250312T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677743-28)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 105\nRemarques : 6/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T063000Z
+DTEND:20240904T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674434-1)
+SUMMARY:TD - S5 Procédés de Cristallisation et d'évaporation\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : RAIMONDI Nathalie\nGroupe : 3A B (FI)\nSalle : 002\nRemarques :
+ 2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T063000Z
+DTEND:20240925T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674461-4)
+SUMMARY:TD - S5 Procédés d'Adsorption\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T063000Z
+DTEND:20241009T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674694-6)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 4/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241030T073000Z
+DTEND:20241030T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674762-9)
+SUMMARY:TD - S5 Procédés Innovants CPIT\, 3A B1 CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 113 Salle info\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T073000Z
+DTEND:20241120T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675430-12)
+SUMMARY:TD - S5 Optimi. Energ. procédés\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nGroupe : 3A B
+ (FI)\nSalle : 104\nRemarques : 8/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T073000Z
+DTEND:20241204T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675496-14)
+SUMMARY:TD - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250129T073000Z
+DTEND:20250129T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676920-22)
+SUMMARY:TD - S6 Industrialisation 2 CPIT\, 3A B1 CPIT (FI)
+LOCATION:004
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 004\nRemarques : 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T064500Z
+DTEND:20240911T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674416-2)
+SUMMARY:CM - S5 Anglais technique et professionnel 3\, 3A
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A\nSalle : Salle Examen
+ Technopolis\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T070000Z
+DTEND:20241023T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679054-8)
+SUMMARY:CM - S5 Environ. Eau-Air\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250205T080000Z
+DTEND:20250205T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676942-23)
+SUMMARY:CM - S6 Evaluation technico économique CPIT\, 3A A (FA+FI)\, 3A B1
+ CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nPersonnel :
+ AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle
+ : 101\, 102\nRemarques : 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T074500Z
+DTEND:20240918T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679007-3)
+SUMMARY:Examen - Contrôle\, S5 OIS Régulation CPIT\, S5 OIS Statistiques
+ CPOP\, 3A A (FA+FI)\, 3A B (FI)\, 3A C (FA+FI)
+LOCATION:Salle du Conseil GCGP\, Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S5 OIS Régulation CPIT\, S5 OIS
+ Statistiques CPOP\nPersonnel : BAUDOIN Fulbert\, BUCHOT Jean-Marie\, HILD
+ Patrick\nGroupe : 3A A (FA+FI)\, 3A B (FI)\, 3A C (FA+FI)\nSalle : Salle du
+ Conseil GCGP\, Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T074500Z
+DTEND:20241002T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (673642-5)
+SUMMARY:Examen - Contrôle\, S3 Opérations Solide Fluide\, S5 Management et
+ communication\, 2A\, 3A
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S3 Opérations Solide Fluide\, S5
+ Management et communication\nPersonnel : HARMAN  Fatos\, MANERO Marie-Helene\,
+ TRIQUET Thibaut\nGroupe : 2A\, 3A\nSalle : Salle Examen
+ Technopolis\nRemarques : 2A : Partiel Opérations Solide Fluide3A : Partiiel Management et
+ Communication \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T074500Z
+DTEND:20241016T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678977-7)
+SUMMARY:Examen - Contrôle\, S3 Anglais techn. et prof. 1\, S5 Technologie
+ et dimensionnement des procédés\, 2A\, 3A
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Matière : Contrôle\, S3 Anglais techn. et prof. 1\, S5
+ Technologie et dimensionnement des procédés\nPersonnel : BUMBER Ana\, TAILLADE
+ Stephanie\nGroupe : 2A\, 3A\nSalle : Salle Examen Technopolis\nRemarques
+ : 2A : Partiel Anglais3A : Partiiel Techno et Dim des Procédés \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T080000Z
+DTEND:20240911T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674417-2)
+SUMMARY:CM - S5 Management et communication\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : HARMAN 
+ Fatos\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T080000Z
+DTEND:20241002T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674778-5)
+SUMMARY:Examen - S3 Opérations Solide Fluide\, S5 Management et
+ communication\, Surveillance 1/3 tps\, 2A\, 3A
+LOCATION:004
+DESCRIPTION:Matière : S3 Opérations Solide Fluide\, S5 Management et
+ communication\, Surveillance 1/3 tps\nPersonnel : RICHARD Romain\nGroupe :
+ 2A\, 3A\nSalle : 004\nRemarques : 2A : Partiel Opérations Solide Fluide3A
+ : Partiiel Management et communication \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T080000Z
+DTEND:20241016T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678976-7)
+SUMMARY:Examen - S3 Anglais techn. et prof. 1\, S5 Technologie et
+ dimensionnement des procédés\, Surveillance 1/3 tps\, 2A\, 3A
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S3 Anglais techn. et prof. 1\, S5 Technologie et
+ dimensionnement des procédés\, Surveillance 1/3 tps\nPersonnel : VINCENT
+ Sebastien\nGroupe : 2A\, 3A\nSalle : Salle du Conseil GCGP\nRemarques : 2A
+ : Partiel Anglais3A : Partiiel Techno et Dim des Procédés \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T080000Z
+DTEND:20241023T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674640-8)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T090000Z
+DTEND:20241127T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675360-13)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : BAUDET
+ Philippe\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 4/4PB \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250205T090000Z
+DTEND:20250205T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676941-23)
+SUMMARY:CM - S6 Evaluation technico économique CPIT\, 3A A (FA+FI)\, 3A B1
+ CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nPersonnel :
+ AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle
+ : 101\, 102\nRemarques : 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T081500Z
+DTEND:20240904T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678994-1)
+SUMMARY:TD - S5 OIS Régulation CPIT\, 3A B (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S5 OIS Régulation CPIT\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 3A B (FI)\nSalle : 114 Salle info\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T081500Z
+DTEND:20240925T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674599-4)
+SUMMARY:TD - S5 Anglais technique et professionnel 3\, 3A B (FI)
+LOCATION:106 Salle d'anglais\, 112 Salle info
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B (FI)\nSalle : 106 Salle d'anglais\,
+ 112 Salle info\nRemarques : 4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T081500Z
+DTEND:20241009T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674690-6)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : LE SAUZE Nathalie\nGroupe : 3A B (FI)\nSalle : 004\nRemarques :
+ 8/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241030T091500Z
+DTEND:20241030T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674763-9)
+SUMMARY:TD - S5 Procédés Innovants CPIT\, 3A B1 CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 113 Salle info\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T091500Z
+DTEND:20241113T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675401-11)
+SUMMARY:TP - S5 Anglais technique et professionnel 3\, 3A B1 CPIT (FI)
+LOCATION:106 Salle d'anglais\, 107 Salle multimédia
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 106 Salle d'anglais\, 107 Salle
+ multimédia\nRemarques : 5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T091500Z
+DTEND:20241120T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675454-12)
+SUMMARY:TP - S5 Anglais technique et professionnel 3\, 3A B1 CPIT (FI)
+LOCATION:106 Salle d'anglais\, 107 Salle multimédia
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 106 Salle d'anglais\, 107 Salle
+ multimédia\nRemarques : 6/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T091500Z
+DTEND:20241204T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675494-14)
+SUMMARY:TD - S5 Production énergie\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Production énergie\nGroupe : 3A B (FI)\nSalle :
+ 004\nRemarques : 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T090000Z
+DTEND:20240911T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674418-2)
+SUMMARY:CM - S5 Management et communication\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : HARMAN 
+ Fatos\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T090000Z
+DTEND:20241023T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674642-8)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T100000Z
+DTEND:20241127T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675361-13)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : BAUDET
+ Philippe\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 4/4PBMix énergétique \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250205T100000Z
+DTEND:20250205T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676943-23)
+SUMMARY:CM - S6 Evaluation technico économique CPIT\, 3A A (FA+FI)\, 3A B1
+ CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nPersonnel :
+ AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle
+ : 101\, 102\nRemarques : 2/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T110000Z
+DTEND:20240904T114500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674398-1)
+SUMMARY:CM - S5 Opérations Unitaires discontinues\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Opérations Unitaires discontinues\nPersonnel :
+ PAGES Anne\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T110000Z
+DTEND:20240911T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674479-2)
+SUMMARY:TD - S5 Management et communication\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : HARMAN 
+ Fatos\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T110000Z
+DTEND:20240918T114500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674423-3)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : LE SAUZE Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T110000Z
+DTEND:20240925T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674593-4)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : LE SAUZE Nathalie\nGroupe : 3A B (FI)\nSalle : 104\nRemarques :
+ 7/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T110000Z
+DTEND:20241002T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674613-5)
+SUMMARY:TP - S5 Anglais technique et professionnel 3\, 3A B1 CPIT (FI)
+LOCATION:107 Salle multimédia
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B1 CPIT (FI)\nSalle : 107 Salle
+ multimédia\nRemarques : 2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241009T110000Z
+DTEND:20241009T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674737-6)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 002\nRemarques : 712 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241016T110000Z
+DTEND:20241016T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679066-7)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 103\nRemarques : 10/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T110000Z
+DTEND:20241023T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675355-8)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : VINCENT
+ Sebastien\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 7/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241120T120000Z
+DTEND:20241120T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675438-12)
+SUMMARY:TD - S5 Optimi. Energ. procédés\, 3A A (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nGroupe : 3A A (FA+FI)\,
+ 3A B1 CPIT (FI)\nSalle : 101\nRemarques : 7/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241211T120000Z
+DTEND:20241211T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675984-15)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 103\nRemarques : 4/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241225T120000Z
+DTEND:20241225T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676000-17)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 004\nRemarques : 11/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250115T120000Z
+DTEND:20250115T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676295-20)
+SUMMARY:TP - S5 TP Réacteurs et bioréacteurs\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Réacteurs et bioréacteurs\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250122T120000Z
+DTEND:20250122T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676287-21)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 104\nRemarques : 17/18 Oral final \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250129T120000Z
+DTEND:20250129T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676931-22)
+SUMMARY:TD - S6 Evaluation technico économique CPIT\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 104\nRemarques : 1/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250205T120000Z
+DTEND:20250205T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677015-23)
+SUMMARY:TP - S6 Conception des procédés 3 (TP) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (TP) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 112 Salle
+ info\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250212T120000Z
+DTEND:20250212T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676939-24)
+SUMMARY:TD - S6 Evaluation technico économique CPIT\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 104\nRemarques : 5/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250219T120000Z
+DTEND:20250219T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677028-25)
+SUMMARY:CM - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250305T120000Z
+DTEND:20250305T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677738-27)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 104\nRemarques : 3/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250312T120000Z
+DTEND:20250312T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677744-28)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 105\nRemarques : 7/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T120000Z
+DTEND:20240904T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674400-1)
+SUMMARY:CM - S5 Opérations Unitaires discontinues\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Opérations Unitaires discontinues\nPersonnel :
+ PAGES Anne\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/1 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T120000Z
+DTEND:20240918T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674425-3)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : LE SAUZE Nathalie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250219T130000Z
+DTEND:20250219T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677032-25)
+SUMMARY:CM - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T124500Z
+DTEND:20240911T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679005-2)
+SUMMARY:TD - S5 OIS Régulation CPIT\, 3A B (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S5 OIS Régulation CPIT\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 3A B (FI)\nSalle : 114 Salle info\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240925T124500Z
+DTEND:20240925T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674494-4)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 1/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241023T124500Z
+DTEND:20241023T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675433-8)
+SUMMARY:TD - S5 Production énergie\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241030T134500Z
+DTEND:20241030T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674819-9)
+SUMMARY:TD - S5 Optimi. Energ. procédés\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nGroupe : 3A B
+ (FI)\nSalle : 004\nRemarques : 3/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T134500Z
+DTEND:20241113T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675384-11)
+SUMMARY:TD - S5 Optimi. Energ. procédés\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nGroupe : 3A B
+ (FI)\nSalle : 102\nRemarques : 4/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241127T134500Z
+DTEND:20241127T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675484-13)
+SUMMARY:TD - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A B (FI)
+LOCATION:106 Salle d'anglais
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nGroupe : 3A B (FI)\nSalle : 106 Salle d'anglais\nRemarques : 1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T134500Z
+DTEND:20241204T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675476-14)
+SUMMARY:TD - S6 Environnement Déchets\, 3A B (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S6 Environnement Déchets\nGroupe : 3A B (FI)\nSalle
+ : 113 Salle info\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250129T134500Z
+DTEND:20250129T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676932-22)
+SUMMARY:TD - S6 Evaluation technico économique CPIT\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 104\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250205T134500Z
+DTEND:20250205T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676990-23)
+SUMMARY:TP - S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 114 Salle
+ info\nRemarques : 4/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250212T134500Z
+DTEND:20250212T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676936-24)
+SUMMARY:TD - S6 Evaluation technico économique CPIT\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 104\nRemarques : 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T130000Z
+DTEND:20240904T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674406-1)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T130000Z
+DTEND:20240918T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674408-3)
+SUMMARY:CM - S5 Procédés d'Adsorption\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241002T130000Z
+DTEND:20241002T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679012-5)
+SUMMARY:TD - S5 SAE 5.1 Réglementation\, 3A B1 CPIT (FI)
+LOCATION:Salle du Conseil GCGP
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation\nPersonnel :
+ ANDRIANTSIFERANA Caroline\, TRIQUET Thibaut\nGroupe : 3A B1 CPIT (FI)\nSalle : Salle
+ du Conseil GCGP\nRemarques : 5/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250219T140000Z
+DTEND:20250219T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677030-25)
+SUMMARY:TD - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nGroupe : 3A B
+ (FI)\nSalle : 104\nRemarques : 1/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240904T140000Z
+DTEND:20240904T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674407-1)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T140000Z
+DTEND:20240918T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674409-3)
+SUMMARY:CM - S5 Procédés d'Adsorption\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240911T143000Z
+DTEND:20240911T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674476-2)
+SUMMARY:TD - S5 Opérations Unitaires discontinues\, 3A B (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 Opérations Unitaires discontinues\nPersonnel :
+ PAGES Anne\nGroupe : 3A B (FI)\nSalle : 001\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241204T153000Z
+DTEND:20241204T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675505-14)
+SUMMARY:TD - S5 Anglais technique et professionnel 3\, 3A B (FI)
+LOCATION:106 Salle d'anglais\, 107 Salle multimédia
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nGroupe : 3A
+ B (FI)\nSalle : 106 Salle d'anglais\, 107 Salle multimédia\nRemarques :
+ 7/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250129T153000Z
+DTEND:20250129T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676991-22)
+SUMMARY:TP - S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 112 Salle
+ info\nRemarques : 1/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250205T153000Z
+DTEND:20250205T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677248-23)
+SUMMARY:Rattrapages - 3A
+LOCATION:101
+DESCRIPTION:Personnel : HILD Patrick\nGroupe : 3A\nSalle : 101\nRemarques
+ : Rattrapage (pour les concernés) \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250212T153000Z
+DTEND:20250212T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677018-24)
+SUMMARY:TP - S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 113 Salle
+ info\nRemarques : 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240918T150000Z
+DTEND:20240918T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674413-3)
+SUMMARY:Réunion - 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Personnel : PAGES Anne\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : Information alternance BUT 3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241113T160000Z
+DTEND:20241113T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675517-11)
+SUMMARY:Réunion - 2A\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Groupe : 2A\, 3A\nSalle : amphi GCGP\nRemarques : Réunion
+ d'info journée des métiers \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241003T053000Z
+DTEND:20241003T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678717-5)
+SUMMARY:Réunion - 1A\, 1A M\, 2A\, 3A
+LOCATION:
+DESCRIPTION:Personnel : ANDRIANTSIFERANA Caroline\, BAILLERES Nicolas\,
+ BAUDOIN Fulbert\, BORDEAU Guillaume\, BUCHOT Jean-Marie\, BUMBER Ana\,
+ CHAUMAT Helene\, DINIS Maria-Julia\, ESTINGOY Jean-Philippe\, FOUCHER
+ Laurent\, FRANKENBERG Eric\, GERBAUD Delphine\, GHOSN Catherine\, GUILET
+ Richard\, HANIN Alexandra\, HILD Patrick\, LASBLEIZ Arthur\, LE SAUZE
+ Nathalie\, MANERO Marie-Helene\, MAZOIN Jean-Francois\, PAGES Anne\, RAIMONDI
+ Nathalie\, RICHARD Romain\, TAILLADE Stephanie\, TEUMA Emmanuelle\,
+ TRIQUET Thibaut\, VINCENT Sebastien\nGroupe : 1A\, 1A M\, 2A\, 3A\nRemarques
+ : Journée Transitions Ecologique et Sociétale \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241031T063000Z
+DTEND:20241031T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657881-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241226T063000Z
+DTEND:20241226T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250102T063000Z
+DTEND:20250102T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657889-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250227T063000Z
+DTEND:20250227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657897-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250417T053000Z
+DTEND:20250417T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250424T053000Z
+DTEND:20250424T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657905-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250501T053000Z
+DTEND:20250501T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657909-35)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250508T053000Z
+DTEND:20250508T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657910-36)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250529T053000Z
+DTEND:20250529T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657911-39)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240905T060000Z
+DTEND:20240905T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674471-1)
+SUMMARY:TD - S5 Anglais technique et professionnel 3\, 3A B (FI)
+LOCATION:105\, 106 Salle d'anglais
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B (FI)\nSalle : 105\, 106 Salle
+ d'anglais\nRemarques : 2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240912T060000Z
+DTEND:20240912T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674552-2)
+SUMMARY:TP - S5 TP Production industrielle 1\, 3A B1 CPIT (FI)
+LOCATION:023 Hall standard\, 025 Hall ADF
+DESCRIPTION:Matière : S5 TP Production industrielle 1\nPersonnel :
+ RAIMONDI Nathalie\nGroupe : 3A B1 CPIT (FI)\nSalle : 023 Hall standard\, 025
+ Hall ADF\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240919T060000Z
+DTEND:20240919T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674509-3)
+SUMMARY:TP - S5 Anglais technique et professionnel 3\, 3A B1 CPIT (FI)
+LOCATION:106 Salle d'anglais\, 112 Salle info
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B1 CPIT (FI)\nSalle : 106 Salle
+ d'anglais\, 112 Salle info\nRemarques : 1/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T060000Z
+DTEND:20240926T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675367-4)
+SUMMARY:CM - S5 Management et communication\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : BOURSET
+ Jessica\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/3Jessica BOURSET \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T060000Z
+DTEND:20241010T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674686-6)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : PAGES Anne\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 9/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241017T060000Z
+DTEND:20241017T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679051-7)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241024T060000Z
+DTEND:20241024T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674708-8)
+SUMMARY:TD - S5 Environ. Eau-Air\, 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A B (FI)\nSalle : 103\nRemarques : 3/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T070000Z
+DTEND:20241121T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675408-12)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241219T070000Z
+DTEND:20241219T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676319-16)
+SUMMARY:Réunion - 3A B (FI)
+LOCATION:
+DESCRIPTION:Groupe : 3A B (FI)\nRemarques : Visite usine BUT3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241226T070000Z
+DTEND:20241226T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676005-17)
+SUMMARY:TP - S5 TP Production industrielle 1\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Production industrielle 1\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 2/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250116T070000Z
+DTEND:20250116T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676278-20)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 104\nRemarques : 14/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250130T070000Z
+DTEND:20250130T100000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676964-22)
+SUMMARY:TP - S6 Industrialisation 2 CPIT\, 3A B1 CPIT (FI)
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S6 Industrialisation 2 CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 112 Salle info\nRemarques : 1/42Autonomie \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250213T070000Z
+DTEND:20250213T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676871-24)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B1 CPIT (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 101\nRemarques : 7/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250220T070000Z
+DTEND:20250220T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677044-25)
+SUMMARY:TP - S5 TP Réacteurs et bioréacteurs\, 3A B1 CPIT (FI)
+LOCATION:AIGEP - Ensiacet
+DESCRIPTION:Matière : S5 TP Réacteurs et bioréacteurs\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : AIGEP - Ensiacet\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250306T070000Z
+DTEND:20250306T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677741-27)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:001
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 001\nRemarques : 5/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250313T070000Z
+DTEND:20250313T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677745-28)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 105\nRemarques : 8/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T064500Z
+DTEND:20240926T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675368-4)
+SUMMARY:CM - S5 Management et communication\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : BOURSET
+ Jessica\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/3Jessica BOURSET \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241017T070000Z
+DTEND:20241017T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679052-7)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T080000Z
+DTEND:20241121T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675409-12)
+SUMMARY:CM - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nPersonnel : VINCENT Sebastien\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240905T074500Z
+DTEND:20240905T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674442-1)
+SUMMARY:TD - S5 Opérations Unitaires discontinues\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Opérations Unitaires discontinues\nPersonnel :
+ PAGES Anne\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240919T074500Z
+DTEND:20240919T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674624-3)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:024 Salle de contrôle\, 101
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nPersonnel : LE SAUZE
+ Nathalie\nGroupe : 3A B1 CPIT (FI)\nSalle : 024 Salle de contrôle\,
+ 101\nRemarques : 3/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T074500Z
+DTEND:20240926T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679050-4)
+SUMMARY:CM - S5 Procédés Innovants CPIT\, 3A A (FA+FI)\, 3A B (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A A (FA+FI)\, 3A B (FI)\nSalle : amphi GCGP\nRemarques :
+ 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T074500Z
+DTEND:20241010T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674704-6)
+SUMMARY:TD - S5 Environ. Eau-Air\, 3A B (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A B (FI)\nSalle : 101\nRemarques : 2/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241024T074500Z
+DTEND:20241024T091500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675378-8)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : VINCENT
+ Sebastien\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 8/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T084500Z
+DTEND:20241128T101500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675485-13)
+SUMMARY:TD - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nGroupe : 3A B (FI)\nSalle : 103\nRemarques : 2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250206T084500Z
+DTEND:20250206T101500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676902-23)
+SUMMARY:TD - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T090000Z
+DTEND:20241121T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675410-12)
+SUMMARY:CM - S6 Environnement Déchets\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Environnement Déchets\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250123T090000Z
+DTEND:20250123T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676302-21)
+SUMMARY:TP - S5 Procédés Innovants CPIT\, 3A B1 CPIT (FI)
+LOCATION:
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nRemarques : Visite \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240926T090000Z
+DTEND:20240926T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679048-4)
+SUMMARY:CM - S5 Procédés Innovants CPIT\, 3A A (FA+FI)\, 3A B (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A A (FA+FI)\, 3A B (FI)\nSalle : amphi GCGP\nRemarques :
+ 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241031T100000Z
+DTEND:20241031T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674817-9)
+SUMMARY:TP - S5 Anglais technique et professionnel 3\, 3A B1 CPIT (FI)
+LOCATION:106 Salle d'anglais\, 107 Salle multimédia
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 106 Salle d'anglais\, 107 Salle
+ multimédia\nRemarques : 4/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241121T100000Z
+DTEND:20241121T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675411-12)
+SUMMARY:CM - S6 Environnement Déchets\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S6 Environnement Déchets\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/2 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241010T093000Z
+DTEND:20241010T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674760-6)
+SUMMARY:TD - S5 Procédés Innovants CPIT\, 3A B (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nPersonnel : TRIQUET
+ Thibaut\nGroupe : 3A B (FI)\nSalle : 114 Salle info\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241024T093000Z
+DTEND:20241024T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674713-8)
+SUMMARY:TP - S5 Anglais technique et professionnel 3\, 3A B1 CPIT (FI)
+LOCATION:106 Salle d'anglais\, 107 Salle multimédia
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nPersonnel :
+ BAILLERES Nicolas\nGroupe : 3A B1 CPIT (FI)\nSalle : 106 Salle
+ d'anglais\, 107 Salle multimédia\nRemarques : 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240905T094500Z
+DTEND:20240905T103000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674392-1)
+SUMMARY:Réunion - 2A\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Personnel : HANIN Alexandra\nGroupe : 2A\, 3A\nSalle : amphi
+ GCGP\nRemarques : Pour étudiants en passerellesRéunion sécurité \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250206T120000Z
+DTEND:20250206T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676889-23)
+SUMMARY:TP - S5 SAE 5.2 Chimie Anal.\, 3A B1 CPIT (FI)
+LOCATION:005 TP Chimie\, 006 TP Chimie
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal.\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 005 TP Chimie\, 006 TP Chimie\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250213T120000Z
+DTEND:20250213T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677027-24)
+SUMMARY:Examen - Contrôle\, S6 Industrialisation 2 CPIT\, 3A A (FA+FI)\,
+ 3A B1 CPIT (FI)
+LOCATION:101\, 102
+DESCRIPTION:Matière : Contrôle\, S6 Industrialisation 2 CPIT\nGroupe : 3A
+ A (FA+FI)\, 3A B1 CPIT (FI)\nSalle : 101\, 102\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250130T124500Z
+DTEND:20250130T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677050-22)
+SUMMARY:Rattrapages - 1A\, 2A\, 3A
+LOCATION:101\, 102
+DESCRIPTION:Personnel : BAILLERES Nicolas\nGroupe : 1A\, 2A\, 3A\nSalle :
+ 101\, 102\nRemarques : Rattrapages (pour les concernés) \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241128T130000Z
+DTEND:20241128T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675512-13)
+SUMMARY:CM - S5 Environ. Eau-Air\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nGroupe : 3A\nSalle : amphi
+ GCGP\nRemarques : Entreprise VEOLIA \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241101T063000Z
+DTEND:20241101T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657882-9)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241227T063000Z
+DTEND:20241227T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250103T063000Z
+DTEND:20250103T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657890-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250228T063000Z
+DTEND:20250228T200000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657898-26)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250418T053000Z
+DTEND:20250418T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250425T053000Z
+DTEND:20250425T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657906-34)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250530T053000Z
+DTEND:20250530T190000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (657912-39)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T064500Z
+DTEND:20241115T083000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675369-11)
+SUMMARY:Examen - Contrôle\, S5 Management et communication\, 3A
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S5 Management et communication\nGroupe :
+ 3A\nSalle : 101\, 102\, 103\, amphi GCGP\nRemarques : 1/3 tps en salle
+ 103 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T064500Z
+DTEND:20241122T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675416-12)
+SUMMARY:Examen - Contrôle\, S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:101\, 102\, 103\, 104\, 105
+DESCRIPTION:Matière : Contrôle\, S5 Réacteurs et bioréacteurs 3\nGroupe :
+ 3A\nSalle : 101\, 102\, 103\, 104\, 105\nRemarques : 1/3 tps en salle
+ 105 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T064500Z
+DTEND:20241206T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675420-14)
+SUMMARY:Examen - Contrôle\, S5 Anglais technique et professionnel 3\, 3A
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S5 Anglais technique et professionnel
+ 3\nGroupe : 3A\nSalle : 101\, 102\, 103\, amphi GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T060000Z
+DTEND:20240906T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674428-1)
+SUMMARY:CM - S5 Management et communication\, 3A
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : HARMAN 
+ Fatos\nGroupe : 3A\nSalle : 101\, 102\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T060000Z
+DTEND:20241011T064500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674803-6)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : VINCENT
+ Sebastien\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T070000Z
+DTEND:20241129T111500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674833-13)
+SUMMARY:Réunion - 1A\, 2A\, 3A
+LOCATION:
+DESCRIPTION:Groupe : 1A\, 2A\, 3A\nRemarques : JOURNEE DES METIERS \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T070000Z
+DTEND:20241213T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675985-15)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:112 Salle info
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 112 Salle info\nRemarques : 5/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241227T070000Z
+DTEND:20241227T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676014-17)
+SUMMARY:TP - S5 TP Environnement \, 3A B1 CPIT (FI)
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S5 TP Environnement \nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 4/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250124T070000Z
+DTEND:20250124T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676286-21)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 001\nRemarques : 18/18 Oral final \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250131T070000Z
+DTEND:20250131T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676882-22)
+SUMMARY:TP - S5 SAE 5.2 Chimie Anal.\, 3A B1 CPIT (FI)
+LOCATION:005 TP Chimie\, 006 TP Chimie
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal.\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 005 TP Chimie\, 006 TP Chimie\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250307T070000Z
+DTEND:20250307T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677746-27)
+SUMMARY:TP - S6 SAE 6.1 Pilote vers l'unité industrielle\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle\nGroupe
+ : 3A B1 CPIT (FI)\nSalle : 114 Salle info\nRemarques : TP 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T063000Z
+DTEND:20240913T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678987-2)
+SUMMARY:TD - S5 Management et communication\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : HARMAN 
+ Fatos\nGroupe : 3A B (FI)\nSalle : 004\nRemarques : 2/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T063000Z
+DTEND:20240920T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674719-3)
+SUMMARY:TD - S5 Management et communication\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : HARMAN 
+ Fatos\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 3/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T063000Z
+DTEND:20240927T093000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674630-4)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:024 Salle de contrôle\, 103
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 024 Salle de contrôle\, 103\nRemarques : 4/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T063000Z
+DTEND:20241004T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674596-5)
+SUMMARY:TD - S5 Procédés d'Adsorption\, 3A B (FI)
+LOCATION:003
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A B (FI)\nSalle : 003\nRemarques : 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241018T063000Z
+DTEND:20241018T080000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674696-7)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : BORDEAU
+ Guillaume\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 5/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T063000Z
+DTEND:20241025T073000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675365-8)
+SUMMARY:Examen - Contrôle\, S5 SAE 5.1 Réglementation PRJ\, 3A
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S5 SAE 5.1 Réglementation PRJ\nPersonnel
+ : ANDRIANTSIFERANA Caroline\, HANIN Alexandra\, LE SAUZE
+ Nathalie\nGroupe : 3A\nSalle : 101\, 102\, 103\, amphi GCGP\nRemarques : Surveillance
+ 1/3 tps en salle 103 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250207T073000Z
+DTEND:20250207T090000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676934-23)
+SUMMARY:TD - S6 Evaluation technico économique CPIT\, 3A B1 CPIT (FI)
+LOCATION:002
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 002\nRemarques : 5/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T070000Z
+DTEND:20240906T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678723-1)
+SUMMARY:CM - S5 Management et communication\, 3A
+LOCATION:101\, 102
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : HARMAN 
+ Fatos\nGroupe : 3A\nSalle : 101\, 102\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T070000Z
+DTEND:20241011T074500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674804-6)
+SUMMARY:CM - S5 Réacteurs et bioréacteurs 3\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : VINCENT
+ Sebastien\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T080000Z
+DTEND:20240906T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674454-1)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T080000Z
+DTEND:20241011T084500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675358-6)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : HATTOU
+ Stephane\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T090000Z
+DTEND:20241122T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675417-12)
+SUMMARY:Examen - Contrôle\, S5 Environ. Eau-Air\, 3A
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S5 Environ. Eau-Air\nGroupe : 3A\nSalle :
+ 101\, 102\, 103\, amphi GCGP\nRemarques : 1/3 tps en salle 103 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T090000Z
+DTEND:20241206T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675419-14)
+SUMMARY:Examen - Contrôle\, S5 Production énergie\, 3A
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S5 Production énergie\nGroupe : 3A\nSalle
+ : 101\, 102\, 103\, amphi GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250214T090000Z
+DTEND:20250214T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677051-24)
+SUMMARY:Réunion - 2A\, 3A
+LOCATION:001\, 002\, 003\, 004\, 101\, 102\, 103\, 104\, 105\, amphi
+ GCGP\, Salle du Conseil GCGP
+DESCRIPTION:Personnel : HILD Patrick\, RICHARD Romain\nGroupe : 2A\,
+ 3A\nSalle : 001\, 002\, 003\, 004\, 101\, 102\, 103\, 104\, 105\, amphi
+ GCGP\, Salle du Conseil GCGP\nRemarques : Forum Poursuite d'études \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250314T090000Z
+DTEND:20250314T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677730-28)
+SUMMARY:Examen - Contrôle\, S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:101\, 102\, 103
+DESCRIPTION:Matière : Contrôle\, S6 Réacteurs et bioréacteurs 4\nGroupe :
+ 3A B (FI)\nSalle : 101\, 102\, 103\nRemarques : 1/3 tps en 103 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T081500Z
+DTEND:20240913T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674464-2)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : VINCENT Sebastien\nGroupe : 3A B (FI)\nSalle : 002\nRemarques :
+ 3/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T081500Z
+DTEND:20240920T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674583-3)
+SUMMARY:TD - S5 Procédés de Cristallisation et d'évaporation\, 3A B (FI)
+LOCATION:001
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : GERBAUD Delphine\nGroupe : 3A B (FI)\nSalle : 001\nRemarques :
+ 5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T081500Z
+DTEND:20241004T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674602-5)
+SUMMARY:TD - S5 Réacteurs et bioréacteurs 3\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Réacteurs et bioréacteurs 3\nPersonnel : GERBAUD
+ Delphine\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 2/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241018T081500Z
+DTEND:20241018T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675371-7)
+SUMMARY:TD - S5 Management et communication\, 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : BOURSET
+ Jessica\nGroupe : 3A B (FI)\nSalle : 103\nRemarques : 5/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T081500Z
+DTEND:20241025T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674809-8)
+SUMMARY:TD - S5 Environ. Eau-Air\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Environ. Eau-Air\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 4/11 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241101T091500Z
+DTEND:20241101T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674811-9)
+SUMMARY:TD - S5 Anglais technique et professionnel 3\, 3A B (FI)
+LOCATION:106 Salle d'anglais
+DESCRIPTION:Matière : S5 Anglais technique et professionnel 3\nGroupe : 3A
+ B (FI)\nSalle : 106 Salle d'anglais\nRemarques : 6/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T091500Z
+DTEND:20241115T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675386-11)
+SUMMARY:TD - S5 Optimi. Energ. procédés\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Optimi. Energ. procédés\nGroupe : 3A B
+ (FI)\nSalle : 002\nRemarques : 5/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250207T091500Z
+DTEND:20250207T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676935-23)
+SUMMARY:TD - S6 Evaluation technico économique CPIT\, 3A B1 CPIT (FI)
+LOCATION:002
+DESCRIPTION:Matière : S6 Evaluation technico économique CPIT\nGroupe : 3A
+ B1 CPIT (FI)\nSalle : 002\nRemarques : 6/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250221T091500Z
+DTEND:20250221T104500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677031-25)
+SUMMARY:TD - S6 Réacteurs et bioréacteurs 4\, 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S6 Réacteurs et bioréacteurs 4\nGroupe : 3A B
+ (FI)\nSalle : 103\nRemarques : 2/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T090000Z
+DTEND:20240906T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674456-1)
+SUMMARY:CM - S5 Technologie et dimensionnement des procédés\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T090000Z
+DTEND:20241011T094500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675359-6)
+SUMMARY:CM - S5 Production énergie\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : HATTOU
+ Stephane\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 3/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250314T103000Z
+DTEND:20250314T110000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678136-28)
+SUMMARY:Réunion - 3A B (FI)
+LOCATION:101
+DESCRIPTION:Personnel : CHAUMAT Helene\nGroupe : 3A B (FI)\nSalle :
+ 101\nRemarques : Réunion obligatoire : le BUT\, et après ? \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250307T104500Z
+DTEND:20250307T113000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677727-27)
+SUMMARY:Réunion - 3A B (FI)
+LOCATION:105
+DESCRIPTION:Personnel : MANERO Marie-Helene\nGroupe : 3A B (FI)\nSalle :
+ 105\nRemarques : DEPART STAGE \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T110000Z
+DTEND:20240906T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674439-1)
+SUMMARY:TD - S5 Technologie et dimensionnement des procédés\, 3A B (FI)
+LOCATION:004
+DESCRIPTION:Matière : S5 Technologie et dimensionnement des
+ procédés\nPersonnel : TAILLADE Stephanie\nGroupe : 3A B (FI)\nSalle : 004\nRemarques :
+ 1/9 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T110000Z
+DTEND:20240913T114500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674419-2)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : GERBAUD Delphine\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240920T110000Z
+DTEND:20240920T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674562-3)
+SUMMARY:TP - S5 Modélisation et simulation des procédés 2 CPIT\, 3A B1
+ CPIT (FI)
+LOCATION:113 Salle info
+DESCRIPTION:Matière : S5 Modélisation et simulation des procédés 2
+ CPIT\nPersonnel : DINIS Maria-Julia\nGroupe : 3A B1 CPIT (FI)\nSalle : 113
+ Salle info\nRemarques : 1/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241004T110000Z
+DTEND:20241004T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674658-5)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:101
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 101\nRemarques : 6/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T110000Z
+DTEND:20241011T114500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674681-6)
+SUMMARY:CM - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A A
+ (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT
+ (FI)\nSalle : amphi GCGP\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241018T110000Z
+DTEND:20241018T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (679067-7)
+SUMMARY:projet tutoré - S5 SAE 5.1 Réglementation PRJ\, 3A B1 CPIT (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 SAE 5.1 Réglementation PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 103\nRemarques : 11/12 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T110000Z
+DTEND:20241025T123000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675472-8)
+SUMMARY:TD - S5 Production énergie\, 3A B (FI)
+LOCATION:102
+DESCRIPTION:Matière : S5 Production énergie\nPersonnel : GUILET
+ Richard\nGroupe : 3A B (FI)\nSalle : 102\nRemarques : 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241115T120000Z
+DTEND:20241115T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675396-11)
+SUMMARY:TD - S5 Procédés Innovants CPIT\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S5 Procédés Innovants CPIT\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 114 Salle info\nRemarques : 5/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241206T120000Z
+DTEND:20241206T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675421-14)
+SUMMARY:Examen - Contrôle\, S6 Procédés de séchage et de stabilisation des
+ bioproduits\, 3A
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S6 Procédés de séchage et de
+ stabilisation des bioproduits\nGroupe : 3A\nSalle : 101\, 102\, 103\, amphi GCGP\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241213T120000Z
+DTEND:20241213T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675986-15)
+SUMMARY:projet tutoré - S5 SAE 5.1 Enviro. Enérgie PRJ\, 3A B1 CPIT (FI)
+LOCATION:003
+DESCRIPTION:Matière : S5 SAE 5.1 Enviro. Enérgie PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 003\nRemarques : 6/18 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241220T120000Z
+DTEND:20241220T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676316-16)
+SUMMARY:TP - S5 TP Environnement \, 3A B1 CPIT (FI)
+LOCATION:022 Hall standard\, 023 Hall standard
+DESCRIPTION:Matière : S5 TP Environnement \nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 022 Hall standard\, 023 Hall standard\nRemarques : 2/6 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250117T120000Z
+DTEND:20250117T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676303-20)
+SUMMARY:projet tutoré - S5 Portfolio 5 PRJ\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Portfolio 5 PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle
+ : 104\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250124T120000Z
+DTEND:20250124T153000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676306-21)
+SUMMARY:projet tutoré - S5 Portfolio 5 PRJ\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Portfolio 5 PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle
+ : 104\n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250131T120000Z
+DTEND:20250131T133000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676980-22)
+SUMMARY:TP - S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (DAO) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 114 Salle
+ info\nRemarques : 2/5 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250207T120000Z
+DTEND:20250207T140000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676860-23)
+SUMMARY:projet tutoré - S5 SAE 5.2 Chimie Anal. PRJ\, 3A B1 CPIT (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 SAE 5.2 Chimie Anal. PRJ\nGroupe : 3A B1 CPIT
+ (FI)\nSalle : 104\nRemarques : 6/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250214T120000Z
+DTEND:20250214T130000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677024-24)
+SUMMARY:Examen - Contrôle\, S6 Procédés de séchage et de stabilisation des
+ bioproduits\, 3A
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S6 Procédés de séchage et de
+ stabilisation des bioproduits\nGroupe : 3A\nSalle : 101\, 102\, 103\, amphi
+ GCGP\nRemarques : 103 pour les 1/3 tps \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250221T120000Z
+DTEND:20250221T160000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677039-25)
+SUMMARY:projet tutoré - S6 SAE 6.1 Pilote vers l'unité industrielle PRJ\,
+ 3A B1 CPIT (FI)
+LOCATION:105
+DESCRIPTION:Matière : S6 SAE 6.1 Pilote vers l'unité industrielle
+ PRJ\nGroupe : 3A B1 CPIT (FI)\nSalle : 105\nRemarques : 1/8 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241129T123000Z
+DTEND:20241129T164500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674832-13)
+SUMMARY:Réunion - 1A\, 2A\, 3A
+LOCATION:
+DESCRIPTION:Groupe : 1A\, 2A\, 3A\nRemarques : JOURNEE DES METIERS \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T120000Z
+DTEND:20240913T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674420-2)
+SUMMARY:CM - S5 Procédés de Cristallisation et d'évaporation\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés de Cristallisation et
+ d'évaporation\nPersonnel : GERBAUD Delphine\nGroupe : 3A\nSalle : amphi GCGP\nRemarques :
+ 4/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T120000Z
+DTEND:20241011T124500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674682-6)
+SUMMARY:CM - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A A
+ (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT
+ (FI)\nSalle : amphi GCGP\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250214T131500Z
+DTEND:20250214T150000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677026-24)
+SUMMARY:Examen - Contrôle\, S6 Evaluation technico économique CPIT\, 3A A
+ (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:101\, 102\, 103\, amphi GCGP
+DESCRIPTION:Matière : Contrôle\, S6 Evaluation technico économique
+ CPIT\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT (FI)\nSalle : 101\, 102\, 103\, amphi
+ GCGP\nRemarques : 103 pour les 1/3 tps \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240906T124500Z
+DTEND:20240906T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (678996-1)
+SUMMARY:TD - S5 OIS Régulation CPIT\, 3A B (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S5 OIS Régulation CPIT\nPersonnel : BUCHOT
+ Jean-Marie\nGroupe : 3A B (FI)\nSalle : 114 Salle info\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240927T124500Z
+DTEND:20240927T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674488-4)
+SUMMARY:TD - S5 Procédés d'Adsorption\, 3A B (FI)
+LOCATION:002
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A B (FI)\nSalle : 002\nRemarques : 3/4 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241025T124500Z
+DTEND:20241025T141500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675374-8)
+SUMMARY:TD - S5 Management et communication\, 3A B (FI)
+LOCATION:103
+DESCRIPTION:Matière : S5 Management et communication\nPersonnel : BOURSET
+ Jessica\nGroupe : 3A B (FI)\nSalle : 103\nRemarques : 5/7Jessica BOURSET \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241122T134500Z
+DTEND:20241122T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (675488-12)
+SUMMARY:TD - S5 Management et communication\, 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S5 Management et communication\nGroupe : 3A B
+ (FI)\nSalle : 104\nRemarques : 6/7Jessica BOURSET \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250131T134500Z
+DTEND:20250131T151500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677001-22)
+SUMMARY:TP - S6 Conception des procédés 3 (TP) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (TP) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 114 Salle
+ info\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T130000Z
+DTEND:20240913T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674453-2)
+SUMMARY:CM - S5 Procédés d'Adsorption\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T130000Z
+DTEND:20241011T134500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674683-6)
+SUMMARY:CM - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A A
+ (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT
+ (FI)\nSalle : amphi GCGP\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250207T141500Z
+DTEND:20250207T154500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (676904-23)
+SUMMARY:TD - S6 Procédés de séchage et de stabilisation des bioproduits\,
+ 3A B (FI)
+LOCATION:104
+DESCRIPTION:Matière : S6 Procédés de séchage et de stabilisation des
+ bioproduits\nGroupe : 3A B (FI)\nSalle : 104\nRemarques : 6/7 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20240913T140000Z
+DTEND:20240913T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674455-2)
+SUMMARY:CM - S5 Procédés d'Adsorption\, 3A
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés d'Adsorption\nPersonnel : MANERO
+ Marie-Helene\nGroupe : 3A\nSalle : amphi GCGP\nRemarques : 1/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20241011T140000Z
+DTEND:20241011T144500Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (674684-6)
+SUMMARY:CM - S5 Procédés durables - Analyse du Cycle de Vie CPIT\, 3A A
+ (FA+FI)\, 3A B1 CPIT (FI)
+LOCATION:amphi GCGP
+DESCRIPTION:Matière : S5 Procédés durables - Analyse du Cycle de Vie
+ CPIT\nPersonnel : AZZARO-PANTEL Catherine\nGroupe : 3A A (FA+FI)\, 3A B1 CPIT
+ (FI)\nSalle : amphi GCGP\nRemarques : 3/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250214T151500Z
+DTEND:20250214T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677755-24)
+SUMMARY:Rattrapages - 3A
+LOCATION:001
+DESCRIPTION:Personnel : HILD Patrick\nGroupe : 3A\nSalle : 001\nRemarques
+ : Rattrapge (pour les concernés) \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125100Z
+DTSTART:20250131T153000Z
+DTEND:20250131T170000Z
+UID:CELCAT -  DÃ©partement GÃ©nie Civil (677008-22)
+SUMMARY:TP - S6 Conception des procédés 3 (TP) : Design et plans
+ d'installations\, 3A B1 CPIT (FI)
+LOCATION:114 Salle info
+DESCRIPTION:Matière : S6 Conception des procédés 3 (TP) : Design et plans
+ d'installations\nGroupe : 3A B1 CPIT (FI)\nSalle : 114 Salle
+ info\nRemarques : 2/3 \n
+CATEGORIES:CELCAT Timetabler (vcal) -  DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR

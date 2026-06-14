@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220524T070000Z
+DTEND:20220524T103000Z
+UID:CELCAT -  Département Génie Civil (497049-38)
+SUMMARY:TD - GC-S2_BC4_R2.12_Securite-TD\, GC-S2E
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.12_Securite-TD\nGroupe : GC-S2E\nSalle
+ : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220524T113000Z
+DTEND:20220524T150000Z
+UID:CELCAT -  Département Génie Civil (497050-38)
+SUMMARY:TD - GC-S2_BC4_R2.12_Securite-TD\, GC-S2F
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.12_Securite-TD\nGroupe : GC-S2F\nSalle
+ : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220525T070000Z
+DTEND:20220525T103000Z
+UID:CELCAT -  Département Génie Civil (497047-38)
+SUMMARY:TD - GC-S2_BC4_R2.12_Securite-TD\, GC-S2C
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.12_Securite-TD\nGroupe : GC-S2C\nSalle
+ : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220601T070000Z
+DTEND:20220601T103000Z
+UID:CELCAT -  Département Génie Civil (497051-39)
+SUMMARY:TD - GC-S2_BC4_R2.12_Securite-TD\, GC-S2G
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.12_Securite-TD\nGroupe : GC-S2G\nSalle
+ : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220525T113000Z
+DTEND:20220525T150000Z
+UID:CELCAT -  Département Génie Civil (497048-38)
+SUMMARY:TD - GC-S2_BC4_R2.12_Securite-TD\, GC-S2D
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.12_Securite-TD\nGroupe : GC-S2D\nSalle
+ : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220601T113000Z
+DTEND:20220601T150000Z
+UID:CELCAT -  Département Génie Civil (497045-39)
+SUMMARY:TD - GC-S2_BC4_R2.12_Securite-TD\, GC-S2A
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.12_Securite-TD\nGroupe : GC-S2A\nSalle
+ : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220602T070000Z
+DTEND:20220602T103000Z
+UID:CELCAT -  Département Génie Civil (497046-39)
+SUMMARY:TD - GC-S2_BC4_R2.12_Securite-TD\, GC-S2B
+LOCATION:GC07
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.12_Securite-TD\nGroupe : GC-S2B\nSalle
+ : GC07\nRemarques : Amener vos ordinateurs personnels\, merci \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

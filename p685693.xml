@@ -1,0 +1,5124 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ttss.xsl"?>
+
+<timetable>
+<option combined="0" totalweeks="0" showemptydays="1" dayclass="reverse">
+<link href="p685693.xml" class="xml">Version HTML imprimable</link>
+<weeks>Semaines</weeks>
+<dates>Dates</dates>
+<week>Semaine</week>
+<date>Date</date>
+<all>Toutes les semaines</all>
+<notes>Remarques</notes>
+<id>ID</id>
+<eventname>Nom de l'événement</eventname>
+<selectwk>Sélectionner une semaine</selectwk>
+<day>Jour</day>
+<timeevent>Heure / événement</timeevent>
+<weekind>Semaine(s)</weekind>
+<details>Détails</details>
+<custom1>Custom 1</custom1>
+<custom2>Custom 2</custom2>
+<custom3>Custom 3</custom3>
+<footer>Publié 09/09/2024 00:53:11, par sandrine.geoffroy (Universite Toulouse III - Paul Sabatier)<br />Créé par CELCAT Web Publisher</footer>
+<subheading>Emploi du temps Étudiant - Benmansour Ilies</subheading></option>
+<property />
+<span id="0" date="26/08/2024" rawix="1" rawlen="1">
+<description>Semaine 35, Semaine commençant le 26/08/2024</description>
+<title>35</title>
+<alleventweeks>YNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="1" date="02/09/2024" rawix="2" rawlen="1">
+<description>Semaine 36, Semaine commençant le 02/09/2024</description>
+<title>36</title>
+<alleventweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="2" date="09/09/2024" rawix="3" rawlen="1">
+<description>Semaine 37, Semaine commençant le 09/09/2024</description>
+<title>37</title>
+<alleventweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="3" date="16/09/2024" rawix="4" rawlen="1">
+<description>Semaine 38, Semaine commençant le 16/09/2024</description>
+<title>38</title>
+<alleventweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="4" date="23/09/2024" rawix="5" rawlen="1">
+<description>Semaine 39, Semaine commençant le 23/09/2024</description>
+<title>39</title>
+<alleventweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="5" date="30/09/2024" rawix="6" rawlen="1">
+<description>Semaine 40, Semaine commençant le 30/09/2024</description>
+<title>40</title>
+<alleventweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="6" date="07/10/2024" rawix="7" rawlen="1">
+<description>Semaine 41, Semaine commençant le 07/10/2024</description>
+<title>41</title>
+<alleventweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="7" date="14/10/2024" rawix="8" rawlen="1">
+<description>Semaine 42, Semaine commençant le 14/10/2024</description>
+<title>42</title>
+<alleventweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="8" date="21/10/2024" rawix="9" rawlen="1">
+<description>Semaine 43, Semaine commençant le 21/10/2024</description>
+<title>43</title>
+<alleventweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="9" date="28/10/2024" rawix="10" rawlen="1">
+<description>Semaine 44, Semaine commençant le 28/10/2024</description>
+<title>44</title>
+<alleventweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="10" date="04/11/2024" rawix="11" rawlen="1">
+<description>Semaine 45, Semaine commençant le 04/11/2024</description>
+<title>45</title>
+<alleventweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="11" date="11/11/2024" rawix="12" rawlen="1">
+<description>Semaine 46, Semaine commençant le 11/11/2024</description>
+<title>46</title>
+<alleventweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="12" date="18/11/2024" rawix="13" rawlen="1">
+<description>Semaine 47, Semaine commençant le 18/11/2024</description>
+<title>47</title>
+<alleventweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="13" date="25/11/2024" rawix="14" rawlen="1">
+<description>Semaine 48, Semaine commençant le 25/11/2024</description>
+<title>48</title>
+<alleventweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="14" date="02/12/2024" rawix="15" rawlen="1">
+<description>Semaine 49, Semaine commençant le 02/12/2024</description>
+<title>49</title>
+<alleventweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="15" date="09/12/2024" rawix="16" rawlen="1">
+<description>Semaine 50, Semaine commençant le 09/12/2024</description>
+<title>50</title>
+<alleventweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="16" date="16/12/2024" rawix="17" rawlen="1">
+<description>Semaine 51, Semaine commençant le 16/12/2024</description>
+<title>51</title>
+<alleventweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="17" date="23/12/2024" rawix="18" rawlen="1">
+<description>Semaine 52, Semaine commençant le 23/12/2024</description>
+<title>52</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="18" date="30/12/2024" rawix="19" rawlen="1">
+<description>Semaine 1, Semaine commençant le 30/12/2024</description>
+<title>1</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="19" date="06/01/2025" rawix="20" rawlen="1">
+<description>Semaine 2, Semaine commençant le 06/01/2025</description>
+<title>2</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="20" date="13/01/2025" rawix="21" rawlen="1">
+<description>Semaine 3, Semaine commençant le 13/01/2025</description>
+<title>3</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="21" date="20/01/2025" rawix="22" rawlen="1">
+<description>Semaine 4, Semaine commençant le 20/01/2025</description>
+<title>4</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="22" date="27/01/2025" rawix="23" rawlen="1">
+<description>Semaine 5, Semaine commençant le 27/01/2025</description>
+<title>5</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="23" date="03/02/2025" rawix="24" rawlen="1">
+<description>Semaine 6, Semaine commençant le 03/02/2025</description>
+<title>6</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="24" date="10/02/2025" rawix="25" rawlen="1">
+<description>Semaine 7, Semaine commençant le 10/02/2025</description>
+<title>7</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="25" date="17/02/2025" rawix="26" rawlen="1">
+<description>Semaine 8, Semaine commençant le 17/02/2025</description>
+<title>8</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="26" date="24/02/2025" rawix="27" rawlen="1">
+<description>Semaine 9, Semaine commençant le 24/02/2025</description>
+<title>9</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="27" date="03/03/2025" rawix="28" rawlen="1">
+<description>Semaine 10, Semaine commençant le 03/03/2025</description>
+<title>10</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="28" date="10/03/2025" rawix="29" rawlen="1">
+<description>Semaine 11, Semaine commençant le 10/03/2025</description>
+<title>11</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="29" date="17/03/2025" rawix="30" rawlen="1">
+<description>Semaine 12, Semaine commençant le 17/03/2025</description>
+<title>12</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="30" date="24/03/2025" rawix="31" rawlen="1">
+<description>Semaine 13, Semaine commençant le 24/03/2025</description>
+<title>13</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="31" date="31/03/2025" rawix="32" rawlen="1">
+<description>Semaine 14, Semaine commençant le 31/03/2025</description>
+<title>14</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="32" date="07/04/2025" rawix="33" rawlen="1">
+<description>Semaine 15, Semaine commençant le 07/04/2025</description>
+<title>15</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="33" date="14/04/2025" rawix="34" rawlen="1">
+<description>Semaine 16, Semaine commençant le 14/04/2025</description>
+<title>16</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="34" date="21/04/2025" rawix="35" rawlen="1">
+<description>Semaine 17, Semaine commençant le 21/04/2025</description>
+<title>17</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="35" date="28/04/2025" rawix="36" rawlen="1">
+<description>Semaine 18, Semaine commençant le 28/04/2025</description>
+<title>18</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="36" date="05/05/2025" rawix="37" rawlen="1">
+<description>Semaine 19, Semaine commençant le 05/05/2025</description>
+<title>19</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="37" date="12/05/2025" rawix="38" rawlen="1">
+<description>Semaine 20, Semaine commençant le 12/05/2025</description>
+<title>20</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="38" date="19/05/2025" rawix="39" rawlen="1">
+<description>Semaine 21, Semaine commençant le 19/05/2025</description>
+<title>21</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="39" date="26/05/2025" rawix="40" rawlen="1">
+<description>Semaine 22, Semaine commençant le 26/05/2025</description>
+<title>22</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="40" date="02/06/2025" rawix="41" rawlen="1">
+<description>Semaine 23, Semaine commençant le 02/06/2025</description>
+<title>23</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="41" date="09/06/2025" rawix="42" rawlen="1">
+<description>Semaine 24, Semaine commençant le 09/06/2025</description>
+<title>24</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="42" date="16/06/2025" rawix="43" rawlen="1">
+<description>Semaine 25, Semaine commençant le 16/06/2025</description>
+<title>25</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="43" date="23/06/2025" rawix="44" rawlen="1">
+<description>Semaine 26, Semaine commençant le 23/06/2025</description>
+<title>26</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="44" date="30/06/2025" rawix="45" rawlen="1">
+<description>Semaine 27, Semaine commençant le 30/06/2025</description>
+<title>27</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="45" date="07/07/2025" rawix="46" rawlen="1">
+<description>Semaine 28, Semaine commençant le 07/07/2025</description>
+<title>28</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="46" date="14/07/2025" rawix="47" rawlen="1">
+<description>Semaine 29, Semaine commençant le 14/07/2025</description>
+<title>29</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="47" date="21/07/2025" rawix="48" rawlen="1">
+<description>Semaine 30, Semaine commençant le 21/07/2025</description>
+<title>30</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="48" date="28/07/2025" rawix="49" rawlen="1">
+<description>Semaine 31, Semaine commençant le 28/07/2025</description>
+<title>31</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="49" date="04/08/2025" rawix="50" rawlen="1">
+<description>Semaine 32, Semaine commençant le 04/08/2025</description>
+<title>32</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="50" date="11/08/2025" rawix="51" rawlen="1">
+<description>Semaine 33, Semaine commençant le 11/08/2025</description>
+<title>33</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="51" date="18/08/2025" rawix="52" rawlen="1">
+<description>Semaine 34, Semaine commençant le 18/08/2025</description>
+<title>34</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNY</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<event id="657878" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657893" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657887" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657887" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657894" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657907" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657908" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657913" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684297" timesort="08000930" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684380" timesort="08000930" colour="ECFFCD">
+<day>0</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="685140" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources></event>
+<event id="684299" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684299" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684299" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684299" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684299" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684299" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684299" timesort="09301100" colour="BEEAFF">
+<day>0</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684381" timesort="09301100" colour="ECFFCD">
+<day>0</day>
+<prettytimes>09:30-11:00 SAE</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683769" timesort="10301200" colour="DFDFDF">
+<day>0</day>
+<prettytimes>10:30-12:00 Réunion</prettytimes>
+<starttime>10:30</starttime>
+<endtime>12:00</endtime>
+<category>Réunion</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS4ParcoursC (BDD)</item>
+<item>inS5D</item></group>
+<staff>
+<item>BOUGHANEM Mohamed</item>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>118</item></room>
+<team>
+<item>enseignants</item></team></resources>
+<notes>Rentrée BUT3 parcours AGED</notes></event>
+<event id="684301" timesort="11001230" colour="BEEAFF">
+<day>0</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684301" timesort="11001230" colour="BEEAFF">
+<day>0</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684301" timesort="11001230" colour="BEEAFF">
+<day>0</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684301" timesort="11001230" colour="BEEAFF">
+<day>0</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684301" timesort="11001230" colour="BEEAFF">
+<day>0</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684390" timesort="11001230" colour="BF7FFF">
+<day>0</day>
+<prettytimes>11:00-12:30 Examen</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>Examen. Document autorisés.</notes></event>
+<event id="683788" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684261" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684386" timesort="14001530" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>Remplace le 02/10.</notes></event>
+<event id="684391" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684391" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684391" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684391" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684391" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684391" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684391" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684387" timesort="15301700" colour="BEEAFF">
+<day>0</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>Remplace le 02/10.</notes></event>
+<event id="657879" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657888" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657888" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657895" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657903" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657903" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="683487" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C04 Web Bases de données</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684263" timesort="08000930" colour="ECFFCD">
+<day>1</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683493" timesort="09301100" colour="BEEAFF">
+<day>1</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684262" timesort="09301100" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683509" timesort="11001230" colour="BEEAFF">
+<day>1</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C06 Exploitation bases de données</item></module>
+<staff>
+<item>HUBERT Gilles</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684291" timesort="11001230" colour="ECFFCD">
+<day>1</day>
+<prettytimes>11:00-12:30 SAE</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683789" timesort="14001530" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684293" timesort="14001530" colour="ECFFCD">
+<day>1</day>
+<prettytimes>14:00-15:30 SAE</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684258" timesort="14001800" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-18:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>CUXAC Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683815" timesort="15301700" colour="BEEAFF">
+<day>1</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684294" timesort="15301700" colour="ECFFCD">
+<day>1</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="657880" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657891" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657892" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657896" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657904" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657904" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="683514" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684306" timesort="08000930" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684259" timesort="08001200" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-12:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>CUXAC Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683518" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684308" timesort="09301100" colour="BEEAFF">
+<day>2</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C08 Techniques d'IA</item></module>
+<staff>
+<item>BOUGHANEM Mohamed</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683517" timesort="11001230" colour="BEEAFF">
+<day>2</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683519" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684310" timesort="14001530" colour="BEEAFF">
+<day>2</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688934" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5A</item>
+<item>inS5D</item></group>
+<module>
+<item>R5.A13 Economie durable et numérique</item>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>KANDI Mohamed-Ali</item></staff>
+<room>
+<item>118</item></room></resources></event>
+<event id="688939" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688939" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688939" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688944" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688944" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688944" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688944" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688944" timesort="15301700" colour="BEEAFF">
+<day>2</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684382" timesort="15301700" colour="ECFFCD">
+<day>2</day>
+<prettytimes>15:30-17:00 SAE</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>BROISIN Julien</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="657881" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657889" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657889" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657897" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657905" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657905" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657909" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657910" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657911" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="683521" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684307" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684307" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684307" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684307" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684307" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684384" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684384" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684384" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684384" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684384" timesort="08000930" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683522" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684313" timesort="09301100" colour="BEEAFF">
+<day>3</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683523" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684314" timesort="11001230" colour="BEEAFF">
+<day>3</day>
+<prettytimes>11:00-12:30 CM</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C12 Anglais</item></module>
+<staff>
+<item>BLUMBERGER Virginie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="680206" timesort="14001500" colour="DFDFDF">
+<day>3</day>
+<prettytimes>14:00-15:00 Réunion</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:00</endtime>
+<category>Réunion</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5</item></group>
+<staff>
+<item>MARQUIE Olivier</item>
+<item>RASPAUD Pascale</item></staff>
+<room>
+<item>Amphi Ada Lovelace (Amphi 28)</item></room></resources>
+<notes>Réunion information alternants <br />Stella Capdevielle</notes></event>
+<event id="684260" timesort="14001800" colour="BEEAFF">
+<day>3</day>
+<prettytimes>14:00-18:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inS5.C01 Datamining 1</item></module>
+<staff>
+<item>CUXAC Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684304" timesort="14001530" colour="BEEAFF">
+<day>3</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684388" timesort="14001530" colour="BEEAFF">
+<day>3</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684305" timesort="15301700" colour="BEEAFF">
+<day>3</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C09 Statistique inférentielle</item></module>
+<staff>
+<item>DINAR Senouci</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684389" timesort="15301700" colour="BEEAFF">
+<day>3</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="657882" timesort="07302100" colour="BF7F7F" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657890" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657890" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657898" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657906" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657906" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657912" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="683524" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684318" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C07 Données massives</item></module>
+<staff>
+<item>CABANAC Guillaume</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684315" timesort="08000930" colour="BEEAFF">
+<day>4</day>
+<prettytimes>08:00-09:30 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.01 Initiation au management</item></module>
+<staff>
+<item>FERNANDEZ Pascal</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684383" timesort="08000930" colour="ECFFCD">
+<day>4</day>
+<prettytimes>08:00-09:30 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>09:30</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>inP5.C01 Portfolio</item></module>
+<staff>
+<item>NOTTIN Muriel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683525" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>PEIRO Michel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688940" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688940" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688940" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688940" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688940" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688940" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688940" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C11 Optimisation données et systèmes décisionnels</item></module>
+<staff>
+<item>MARQUIE Olivier</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688941" timesort="09301100" colour="BEEAFF">
+<day>4</day>
+<prettytimes>09:30-11:00 CM</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>KANDI Mohamed-Ali</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="688943" timesort="09301100" colour="FFD7B0">
+<day>4</day>
+<prettytimes>09:30-11:00 TD</prettytimes>
+<starttime>09:30</starttime>
+<endtime>11:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C10 Economie durable et numérique</item></module>
+<staff>
+<item>KANDI Mohamed-Ali</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683499" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.02 Projet professionnel et personnel</item></module>
+<staff>
+<item>NOTTIN Muriel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684317" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>NOTTIN Muriel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684317" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>NOTTIN Muriel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684317" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>NOTTIN Muriel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684317" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>NOTTIN Muriel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684317" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>NOTTIN Muriel</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684385" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684385" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684385" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684385" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="684385" timesort="11001230" colour="FFD7B0">
+<day>4</day>
+<prettytimes>11:00-12:30 TD</prettytimes>
+<starttime>11:00</starttime>
+<endtime>12:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="683816" timesort="14001530" colour="BEEAFF">
+<day>4</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>CM Intro</notes></event>
+<event id="689131" timesort="14001530" colour="BEEAFF">
+<day>4</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>CM Schema JSON</notes></event>
+<event id="689134" timesort="14001530" colour="BEEAFF">
+<day>4</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>GR019</item></room></resources>
+<notes>CM Aggreg</notes></event>
+<event id="689137" timesort="14001530" colour="BEEAFF">
+<day>4</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>CM Lookup/Jointure</notes></event>
+<event id="689139" timesort="14001530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-15:30 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>TP Aggreg 2</notes></event>
+<event id="689142" timesort="14001530" colour="BEEAFF">
+<day>4</day>
+<prettytimes>14:00-15:30 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>CM Neo4J CRUD</notes></event>
+<event id="689145" timesort="14001530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-15:30 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>TP Neo Aggreg</notes></event>
+<event id="689148" timesort="14001530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-15:30 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>Redis Prise en main + TP Chat &quot;Pour aller plus loin&quot;</notes></event>
+<event id="689151" timesort="14001530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>14:00-15:30 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>TP Geoloc MongoDB</notes></event>
+<event id="683527" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.03 Communication</item></module>
+<staff>
+<item>MILLAN Valerie</item></staff>
+<room>
+<item>209</item></room></resources></event>
+<event id="689132" timesort="15301700" colour="BEEAFF">
+<day>4</day>
+<prettytimes>15:30-17:00 CM</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>CM Mongodb CRUD + TD1 Pokemon</notes></event>
+<event id="689133" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>TP Schema JSON</notes></event>
+<event id="689136" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>TP Aggreg</notes></event>
+<event id="689138" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>TP Lookup</notes></event>
+<event id="689140" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>Préparation Exam Mongo (Sujets précédents)</notes></event>
+<event id="689143" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>TP Crud Neo4J</notes></event>
+<event id="689146" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>Préparation Exam Neo (Sujets précédents)</notes></event>
+<event id="689149" timesort="15301700" colour="FFD7B0">
+<day>4</day>
+<prettytimes>15:30-17:00 TD</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>Suite/Fin TP Tchat + Début BDD Déductives</notes></event>
+<event id="689152" timesort="15301700" colour="BF7FFF">
+<day>4</day>
+<prettytimes>15:30-17:00 Examen</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item>
+<item>CLAUSSE Alexandre</item></staff>
+<room>
+<item>Amphi Gustave Eiffel (Amphi 033)</item></room></resources>
+<notes>Exam final/général sur feuille QCM</notes></event>
+<event id="689130" timesort="17001830" colour="FFD7B0">
+<day>4</day>
+<prettytimes>17:00-18:30 TD</prettytimes>
+<starttime>17:00</starttime>
+<endtime>18:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>TP Mongo CRUD</notes></event>
+<event id="689135" timesort="17001830" colour="FFD7B0">
+<day>4</day>
+<prettytimes>17:00-18:30 TD</prettytimes>
+<starttime>17:00</starttime>
+<endtime>18:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>MongoDB Bank (2017-12-6MongoNeoLP)</notes></event>
+<event id="689141" timesort="17001830" colour="BF7FFF">
+<day>4</day>
+<prettytimes>17:00-18:30 Examen</prettytimes>
+<starttime>17:00</starttime>
+<endtime>18:30</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item>
+<item>CLAUSSE Alexandre</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>Exam sur Machine (MongoDB)</notes></event>
+<event id="689144" timesort="17001830" colour="BEEAFF">
+<day>4</day>
+<prettytimes>17:00-18:30 CM</prettytimes>
+<starttime>17:00</starttime>
+<endtime>18:30</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>CM Neo avancé + TD</notes></event>
+<event id="689147" timesort="17001830" colour="BF7FFF">
+<day>4</day>
+<prettytimes>17:00-18:30 Examen</prettytimes>
+<starttime>17:00</starttime>
+<endtime>18:30</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item>
+<item>CLAUSSE Alexandre</item></staff>
+<room>
+<item>118</item></room></resources>
+<notes>Exam sur machine (Neo4J)</notes></event>
+<event id="689150" timesort="17001830" colour="FFD7B0">
+<day>4</day>
+<prettytimes>17:00-18:30 TD</prettytimes>
+<starttime>17:00</starttime>
+<endtime>18:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>inS5D</item></group>
+<module>
+<item>R5.C05 Nouvelles bases de données</item></module>
+<staff>
+<item>CHEVALIER Max</item></staff>
+<room>
+<item>209</item></room></resources>
+<notes>BDD Deductives</notes></event></timetable>

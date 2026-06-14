@@ -1,0 +1,10 @@
+.ec$gradient1 {
+//background: -moz-linear-gradient(top,  #$gradient1 0%, #$gradient3 25%, #$gradient1 50%, #$gradient2 100%);
+//background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#$gradient1), color-stop(25%,#$gradient3), color-stop(50%,#$gradient1), color-stop(100%,#$gradient2));
+//background: -webkit-linear-gradient(top,  #$gradient1 0%,#$gradient3 25%,#$gradient1 50%,#$gradient2 100%);
+//background: -o-linear-gradient(top,  #$gradient1 0%,#$gradient3 25%,#$gradient1 50%,#$gradient2 100%);
+//background: -ms-linear-gradient(top,  #$gradient1 0%,#$gradient3 25%,#$gradient1 50%,#$gradient2 100%);
+//background: linear-gradient(to bottom,  #$gradient1 0%,#$gradient3 25%,#$gradient1 50%,#$gradient2 100%);
+//filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#$gradient3', endColorstr='#$gradient2',GradientType=0 );
+//border : 1px solid #369;
+}

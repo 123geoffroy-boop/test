@@ -1,0 +1,1407 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ttss.xsl"?>
+
+<timetable>
+<option combined="0" totalweeks="0" showemptydays="1" dayclass="reverse">
+<link href="p607474.xml" class="xml">Version HTML imprimable</link>
+<weeks>Semaines</weeks>
+<dates>Dates</dates>
+<week>Semaine</week>
+<date>Date</date>
+<all>Toutes les semaines</all>
+<notes>Remarques</notes>
+<id>ID</id>
+<eventname>Nom de l'événement</eventname>
+<selectwk>Sélectionner une semaine</selectwk>
+<day>Jour</day>
+<timeevent>Heure / événement</timeevent>
+<weekind>Semaine(s)</weekind>
+<details>Détails</details>
+<custom1>Custom 1</custom1>
+<custom2>Custom 2</custom2>
+<custom3>Custom 3</custom3>
+<footer>Publié 14/07/2023 05:07:07, par sandrine.geoffroy (Universite Toulouse III - Paul Sabatier)<br />Créé par CELCAT Web Publisher</footer>
+<subheading>Emploi du temps Étudiant - Le Gall-Sany Lana</subheading></option>
+<property />
+<span id="0" date="28/08/2023" rawix="1" rawlen="1">
+<description>Semaine 35, Semaine commençant le 28/08/2023</description>
+<title>35</title>
+<alleventweeks>YNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="1" date="04/09/2023" rawix="2" rawlen="1">
+<description>Semaine 36, Semaine commençant le 04/09/2023</description>
+<title>36</title>
+<alleventweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="2" date="11/09/2023" rawix="3" rawlen="1">
+<description>Semaine 37, Semaine commençant le 11/09/2023</description>
+<title>37</title>
+<alleventweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="3" date="18/09/2023" rawix="4" rawlen="1">
+<description>Semaine 38, Semaine commençant le 18/09/2023</description>
+<title>38</title>
+<alleventweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="4" date="25/09/2023" rawix="5" rawlen="1">
+<description>Semaine 39, Semaine commençant le 25/09/2023</description>
+<title>39</title>
+<alleventweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="5" date="02/10/2023" rawix="6" rawlen="1">
+<description>Semaine 40, Semaine commençant le 02/10/2023</description>
+<title>40</title>
+<alleventweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="6" date="09/10/2023" rawix="7" rawlen="1">
+<description>Semaine 41, Semaine commençant le 09/10/2023</description>
+<title>41</title>
+<alleventweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="7" date="16/10/2023" rawix="8" rawlen="1">
+<description>Semaine 42, Semaine commençant le 16/10/2023</description>
+<title>42</title>
+<alleventweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="8" date="23/10/2023" rawix="9" rawlen="1">
+<description>Semaine 43, Semaine commençant le 23/10/2023</description>
+<title>43</title>
+<alleventweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="9" date="30/10/2023" rawix="10" rawlen="1">
+<description>Semaine 44, Semaine commençant le 30/10/2023</description>
+<title>44</title>
+<alleventweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="10" date="06/11/2023" rawix="11" rawlen="1">
+<description>Semaine 45, Semaine commençant le 06/11/2023</description>
+<title>45</title>
+<alleventweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="11" date="13/11/2023" rawix="12" rawlen="1">
+<description>Semaine 46, Semaine commençant le 13/11/2023</description>
+<title>46</title>
+<alleventweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="12" date="20/11/2023" rawix="13" rawlen="1">
+<description>Semaine 47, Semaine commençant le 20/11/2023</description>
+<title>47</title>
+<alleventweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="13" date="27/11/2023" rawix="14" rawlen="1">
+<description>Semaine 48, Semaine commençant le 27/11/2023</description>
+<title>48</title>
+<alleventweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="14" date="04/12/2023" rawix="15" rawlen="1">
+<description>Semaine 49, Semaine commençant le 04/12/2023</description>
+<title>49</title>
+<alleventweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="15" date="11/12/2023" rawix="16" rawlen="1">
+<description>Semaine 50, Semaine commençant le 11/12/2023</description>
+<title>50</title>
+<alleventweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="16" date="18/12/2023" rawix="17" rawlen="1">
+<description>Semaine 51, Semaine commençant le 18/12/2023</description>
+<title>51</title>
+<alleventweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="17" date="25/12/2023" rawix="18" rawlen="1">
+<description>Semaine 52, Semaine commençant le 25/12/2023</description>
+<title>52</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="18" date="01/01/2024" rawix="19" rawlen="1">
+<description>Semaine 1, Semaine commençant le 01/01/2024</description>
+<title>1</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="19" date="08/01/2024" rawix="20" rawlen="1">
+<description>Semaine 2, Semaine commençant le 08/01/2024</description>
+<title>2</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="20" date="15/01/2024" rawix="21" rawlen="1">
+<description>Semaine 3, Semaine commençant le 15/01/2024</description>
+<title>3</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="21" date="22/01/2024" rawix="22" rawlen="1">
+<description>Semaine 4, Semaine commençant le 22/01/2024</description>
+<title>4</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="22" date="29/01/2024" rawix="23" rawlen="1">
+<description>Semaine 5, Semaine commençant le 29/01/2024</description>
+<title>5</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="23" date="05/02/2024" rawix="24" rawlen="1">
+<description>Semaine 6, Semaine commençant le 05/02/2024</description>
+<title>6</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="24" date="12/02/2024" rawix="25" rawlen="1">
+<description>Semaine 7, Semaine commençant le 12/02/2024</description>
+<title>7</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="25" date="19/02/2024" rawix="26" rawlen="1">
+<description>Semaine 8, Semaine commençant le 19/02/2024</description>
+<title>8</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="26" date="26/02/2024" rawix="27" rawlen="1">
+<description>Semaine 9, Semaine commençant le 26/02/2024</description>
+<title>9</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="27" date="04/03/2024" rawix="28" rawlen="1">
+<description>Semaine 10, Semaine commençant le 04/03/2024</description>
+<title>10</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="28" date="11/03/2024" rawix="29" rawlen="1">
+<description>Semaine 11, Semaine commençant le 11/03/2024</description>
+<title>11</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="29" date="18/03/2024" rawix="30" rawlen="1">
+<description>Semaine 12, Semaine commençant le 18/03/2024</description>
+<title>12</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="30" date="25/03/2024" rawix="31" rawlen="1">
+<description>Semaine 13, Semaine commençant le 25/03/2024</description>
+<title>13</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="31" date="01/04/2024" rawix="32" rawlen="1">
+<description>Semaine 14, Semaine commençant le 01/04/2024</description>
+<title>14</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="32" date="08/04/2024" rawix="33" rawlen="1">
+<description>Semaine 15, Semaine commençant le 08/04/2024</description>
+<title>15</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="33" date="15/04/2024" rawix="34" rawlen="1">
+<description>Semaine 16, Semaine commençant le 15/04/2024</description>
+<title>16</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="34" date="22/04/2024" rawix="35" rawlen="1">
+<description>Semaine 17, Semaine commençant le 22/04/2024</description>
+<title>17</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="35" date="29/04/2024" rawix="36" rawlen="1">
+<description>Semaine 18, Semaine commençant le 29/04/2024</description>
+<title>18</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="36" date="06/05/2024" rawix="37" rawlen="1">
+<description>Semaine 19, Semaine commençant le 06/05/2024</description>
+<title>19</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="37" date="13/05/2024" rawix="38" rawlen="1">
+<description>Semaine 20, Semaine commençant le 13/05/2024</description>
+<title>20</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="38" date="20/05/2024" rawix="39" rawlen="1">
+<description>Semaine 21, Semaine commençant le 20/05/2024</description>
+<title>21</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="39" date="27/05/2024" rawix="40" rawlen="1">
+<description>Semaine 22, Semaine commençant le 27/05/2024</description>
+<title>22</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="40" date="03/06/2024" rawix="41" rawlen="1">
+<description>Semaine 23, Semaine commençant le 03/06/2024</description>
+<title>23</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="41" date="10/06/2024" rawix="42" rawlen="1">
+<description>Semaine 24, Semaine commençant le 10/06/2024</description>
+<title>24</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="42" date="17/06/2024" rawix="43" rawlen="1">
+<description>Semaine 25, Semaine commençant le 17/06/2024</description>
+<title>25</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="43" date="24/06/2024" rawix="44" rawlen="1">
+<description>Semaine 26, Semaine commençant le 24/06/2024</description>
+<title>26</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="44" date="01/07/2024" rawix="45" rawlen="1">
+<description>Semaine 27, Semaine commençant le 01/07/2024</description>
+<title>27</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="45" date="08/07/2024" rawix="46" rawlen="1">
+<description>Semaine 28, Semaine commençant le 08/07/2024</description>
+<title>28</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="46" date="15/07/2024" rawix="47" rawlen="1">
+<description>Semaine 29, Semaine commençant le 15/07/2024</description>
+<title>29</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="47" date="22/07/2024" rawix="48" rawlen="1">
+<description>Semaine 30, Semaine commençant le 22/07/2024</description>
+<title>30</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="48" date="29/07/2024" rawix="49" rawlen="1">
+<description>Semaine 31, Semaine commençant le 29/07/2024</description>
+<title>31</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="49" date="05/08/2024" rawix="50" rawlen="1">
+<description>Semaine 32, Semaine commençant le 05/08/2024</description>
+<title>32</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="50" date="12/08/2024" rawix="51" rawlen="1">
+<description>Semaine 33, Semaine commençant le 12/08/2024</description>
+<title>33</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<span id="51" date="19/08/2024" rawix="52" rawlen="1">
+<description>Semaine 34, Semaine commençant le 19/08/2024</description>
+<title>34</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNY</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day>
+<day id="5">
+<name>samedi</name></day></span>
+<event id="589235" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589243" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Noël</notes></event>
+<event id="589250" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Nouvel AN</notes></event>
+<event id="589257" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589264" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Pâques</notes></event>
+<event id="589265" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589273" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589286" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Pentecôte</notes></event>
+<event id="589287" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589287" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589236" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589244" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589251" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589258" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589266" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589274" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589288" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589288" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589241" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Toussaint</notes></event>
+<event id="589245" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589252" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589259" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589267" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589275" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589282" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Fête du travail</notes></event>
+<event id="589283" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Victoire 1945</notes></event>
+<event id="589289" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589289" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589237" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589246" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589253" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589260" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589268" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589276" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589284" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Ascension</notes></event>
+<event id="589290" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589290" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589238" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589247" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589254" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589261" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589269" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589277" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589285" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589291" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589291" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589239" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589242" timesort="07302100" colour="BF7F7F" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>Armistice 1918</notes></event>
+<event id="589248" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589255" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589262" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589270" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589278" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources />
+<notes>congés</notes></event>
+<event id="589292" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event>
+<event id="589292" timesort="07302100" colour="92A296" global="1">
+<day>5</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</rawweeks>
+<resources />
+<notes>Début vacances d'été étudiant</notes></event></timetable>

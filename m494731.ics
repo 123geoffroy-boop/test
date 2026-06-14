@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220215T070000Z
+DTEND:20220215T083000Z
+UID:CELCAT -  Département Génie Civil (497052-24)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220308T070000Z
+DTEND:20220308T083000Z
+UID:CELCAT -  Département Génie Civil (497052-27)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220201T083000Z
+DTEND:20220201T100000Z
+UID:CELCAT -  Département Génie Civil (497053-22)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220215T083000Z
+DTEND:20220215T100000Z
+UID:CELCAT -  Département Génie Civil (497056-24)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220308T083000Z
+DTEND:20220308T100000Z
+UID:CELCAT -  Département Génie Civil (497056-27)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220201T100000Z
+DTEND:20220201T113000Z
+UID:CELCAT -  Département Génie Civil (497057-22)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220126T123000Z
+DTEND:20220126T140000Z
+UID:CELCAT -  Département Génie Civil (497058-21)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220126T153000Z
+DTEND:20220126T170000Z
+UID:CELCAT -  Département Génie Civil (497054-21)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220128T070000Z
+DTEND:20220128T083000Z
+UID:CELCAT -  Département Génie Civil (497055-21)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220211T070000Z
+DTEND:20220211T083000Z
+UID:CELCAT -  Département Génie Civil (497055-23)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220218T070000Z
+DTEND:20220218T083000Z
+UID:CELCAT -  Département Génie Civil (497055-24)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220225T070000Z
+DTEND:20220225T083000Z
+UID:CELCAT -  Département Génie Civil (497055-25)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220128T100000Z
+DTEND:20220128T113000Z
+UID:CELCAT -  Département Génie Civil (497059-21)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220211T100000Z
+DTEND:20220211T113000Z
+UID:CELCAT -  Département Génie Civil (497059-23)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220218T100000Z
+DTEND:20220218T113000Z
+UID:CELCAT -  Département Génie Civil (497059-24)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220225T100000Z
+DTEND:20220225T113000Z
+UID:CELCAT -  Département Génie Civil (497059-25)
+SUMMARY:CM - GC-S2_BC5_R2.13_Materiaux2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC5_R2.13_Materiaux2-CM\nPersonnel :
+ ESCADEILLAS Gilles\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

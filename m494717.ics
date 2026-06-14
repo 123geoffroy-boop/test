@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220215T070000Z
+DTEND:20220215T083000Z
+UID:CELCAT -  Département Génie Civil (496967-24)
+SUMMARY:CM - GC-S2_BC2_R2.7_TravauxPublics2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-CM\nGroupe :
+ GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220222T070000Z
+DTEND:20220222T083000Z
+UID:CELCAT -  Département Génie Civil (496967-25)
+SUMMARY:CM - GC-S2_BC2_R2.7_TravauxPublics2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-CM\nGroupe :
+ GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220308T070000Z
+DTEND:20220308T083000Z
+UID:CELCAT -  Département Génie Civil (496967-27)
+SUMMARY:CM - GC-S2_BC2_R2.7_TravauxPublics2-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-CM\nGroupe :
+ GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220215T100000Z
+DTEND:20220215T113000Z
+UID:CELCAT -  Département Génie Civil (496966-24)
+SUMMARY:CM - GC-S2_BC2_R2.7_TravauxPublics2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-CM\nGroupe :
+ GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220222T100000Z
+DTEND:20220222T113000Z
+UID:CELCAT -  Département Génie Civil (496966-25)
+SUMMARY:CM - GC-S2_BC2_R2.7_TravauxPublics2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-CM\nGroupe :
+ GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220308T100000Z
+DTEND:20220308T113000Z
+UID:CELCAT -  Département Génie Civil (496966-27)
+SUMMARY:CM - GC-S2_BC2_R2.7_TravauxPublics2-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC2_R2.7_TravauxPublics2-CM\nGroupe :
+ GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

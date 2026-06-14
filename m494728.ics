@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220218T070000Z
+DTEND:20220218T083000Z
+UID:CELCAT -  Département Génie Civil (497037-24)
+SUMMARY:CM - GC-S2_BC4_R2.11_ConduiteChantier-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.11_ConduiteChantier-CM\nPersonnel :
+ BALSSA Sandra\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220225T070000Z
+DTEND:20220225T083000Z
+UID:CELCAT -  Département Génie Civil (497037-25)
+SUMMARY:CM - GC-S2_BC4_R2.11_ConduiteChantier-CM\, GC-S2EFG
+LOCATION:Amphi Gustave Eiffel (Amphi 033)
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.11_ConduiteChantier-CM\nPersonnel :
+ BALSSA Sandra\nGroupe : GC-S2EFG\nSalle : Amphi Gustave Eiffel (Amphi 033)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220218T083000Z
+DTEND:20220218T100000Z
+UID:CELCAT -  Département Génie Civil (497036-24)
+SUMMARY:CM - GC-S2_BC4_R2.11_ConduiteChantier-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.11_ConduiteChantier-CM\nPersonnel :
+ BALSSA Sandra\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20220225T083000Z
+DTEND:20220225T100000Z
+UID:CELCAT -  Département Génie Civil (497036-25)
+SUMMARY:CM - GC-S2_BC4_R2.11_ConduiteChantier-CM\, GC-S2ABCD
+LOCATION:Amphi Ada Lovelace (Amphi 28)
+DESCRIPTION:Mati�re : GC-S2_BC4_R2.11_ConduiteChantier-CM\nPersonnel :
+ BALSSA Sandra\nGroupe : GC-S2ABCD\nSalle : Amphi Ada Lovelace (Amphi 28)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

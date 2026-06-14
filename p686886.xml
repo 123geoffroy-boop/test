@@ -1,0 +1,3605 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ttss.xsl"?>
+
+<timetable>
+<option combined="0" totalweeks="0" showemptydays="1" dayclass="reverse">
+<link href="p686886.xml" class="xml">Version HTML imprimable</link>
+<weeks>Semaines</weeks>
+<dates>Dates</dates>
+<week>Semaine</week>
+<date>Date</date>
+<all>Toutes les semaines</all>
+<notes>Remarques</notes>
+<id>ID</id>
+<eventname>Nom de l'événement</eventname>
+<selectwk>Sélectionner une semaine</selectwk>
+<day>Jour</day>
+<timeevent>Heure / événement</timeevent>
+<weekind>Semaine(s)</weekind>
+<details>Détails</details>
+<custom1>Custom 1</custom1>
+<custom2>Custom 2</custom2>
+<custom3>Custom 3</custom3>
+<footer>Publié 07/09/2024 06:15:42, par sandrine.geoffroy (Universite Toulouse III - Paul Sabatier)<br />Créé par CELCAT Web Publisher</footer>
+<subheading>Emploi du temps Étudiant - Gaillard Vuaille Valentin</subheading></option>
+<property />
+<span id="0" date="26/08/2024" rawix="1" rawlen="1">
+<description>Semaine 35, Semaine commençant le 26/08/2024</description>
+<title>35</title>
+<alleventweeks>YNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="1" date="02/09/2024" rawix="2" rawlen="1">
+<description>Semaine 36, Semaine commençant le 02/09/2024</description>
+<title>36</title>
+<alleventweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="2" date="09/09/2024" rawix="3" rawlen="1">
+<description>Semaine 37, Semaine commençant le 09/09/2024</description>
+<title>37</title>
+<alleventweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="3" date="16/09/2024" rawix="4" rawlen="1">
+<description>Semaine 38, Semaine commençant le 16/09/2024</description>
+<title>38</title>
+<alleventweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="4" date="23/09/2024" rawix="5" rawlen="1">
+<description>Semaine 39, Semaine commençant le 23/09/2024</description>
+<title>39</title>
+<alleventweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="5" date="30/09/2024" rawix="6" rawlen="1">
+<description>Semaine 40, Semaine commençant le 30/09/2024</description>
+<title>40</title>
+<alleventweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="6" date="07/10/2024" rawix="7" rawlen="1">
+<description>Semaine 41, Semaine commençant le 07/10/2024</description>
+<title>41</title>
+<alleventweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="7" date="14/10/2024" rawix="8" rawlen="1">
+<description>Semaine 42, Semaine commençant le 14/10/2024</description>
+<title>42</title>
+<alleventweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="8" date="21/10/2024" rawix="9" rawlen="1">
+<description>Semaine 43, Semaine commençant le 21/10/2024</description>
+<title>43</title>
+<alleventweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="9" date="28/10/2024" rawix="10" rawlen="1">
+<description>Semaine 44, Semaine commençant le 28/10/2024</description>
+<title>44</title>
+<alleventweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="10" date="04/11/2024" rawix="11" rawlen="1">
+<description>Semaine 45, Semaine commençant le 04/11/2024</description>
+<title>45</title>
+<alleventweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="11" date="11/11/2024" rawix="12" rawlen="1">
+<description>Semaine 46, Semaine commençant le 11/11/2024</description>
+<title>46</title>
+<alleventweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="12" date="18/11/2024" rawix="13" rawlen="1">
+<description>Semaine 47, Semaine commençant le 18/11/2024</description>
+<title>47</title>
+<alleventweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="13" date="25/11/2024" rawix="14" rawlen="1">
+<description>Semaine 48, Semaine commençant le 25/11/2024</description>
+<title>48</title>
+<alleventweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="14" date="02/12/2024" rawix="15" rawlen="1">
+<description>Semaine 49, Semaine commençant le 02/12/2024</description>
+<title>49</title>
+<alleventweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="15" date="09/12/2024" rawix="16" rawlen="1">
+<description>Semaine 50, Semaine commençant le 09/12/2024</description>
+<title>50</title>
+<alleventweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="16" date="16/12/2024" rawix="17" rawlen="1">
+<description>Semaine 51, Semaine commençant le 16/12/2024</description>
+<title>51</title>
+<alleventweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="17" date="23/12/2024" rawix="18" rawlen="1">
+<description>Semaine 52, Semaine commençant le 23/12/2024</description>
+<title>52</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="18" date="30/12/2024" rawix="19" rawlen="1">
+<description>Semaine 1, Semaine commençant le 30/12/2024</description>
+<title>1</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="19" date="06/01/2025" rawix="20" rawlen="1">
+<description>Semaine 2, Semaine commençant le 06/01/2025</description>
+<title>2</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="20" date="13/01/2025" rawix="21" rawlen="1">
+<description>Semaine 3, Semaine commençant le 13/01/2025</description>
+<title>3</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="21" date="20/01/2025" rawix="22" rawlen="1">
+<description>Semaine 4, Semaine commençant le 20/01/2025</description>
+<title>4</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="22" date="27/01/2025" rawix="23" rawlen="1">
+<description>Semaine 5, Semaine commençant le 27/01/2025</description>
+<title>5</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="23" date="03/02/2025" rawix="24" rawlen="1">
+<description>Semaine 6, Semaine commençant le 03/02/2025</description>
+<title>6</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="24" date="10/02/2025" rawix="25" rawlen="1">
+<description>Semaine 7, Semaine commençant le 10/02/2025</description>
+<title>7</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="25" date="17/02/2025" rawix="26" rawlen="1">
+<description>Semaine 8, Semaine commençant le 17/02/2025</description>
+<title>8</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="26" date="24/02/2025" rawix="27" rawlen="1">
+<description>Semaine 9, Semaine commençant le 24/02/2025</description>
+<title>9</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="27" date="03/03/2025" rawix="28" rawlen="1">
+<description>Semaine 10, Semaine commençant le 03/03/2025</description>
+<title>10</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="28" date="10/03/2025" rawix="29" rawlen="1">
+<description>Semaine 11, Semaine commençant le 10/03/2025</description>
+<title>11</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="29" date="17/03/2025" rawix="30" rawlen="1">
+<description>Semaine 12, Semaine commençant le 17/03/2025</description>
+<title>12</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="30" date="24/03/2025" rawix="31" rawlen="1">
+<description>Semaine 13, Semaine commençant le 24/03/2025</description>
+<title>13</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="31" date="31/03/2025" rawix="32" rawlen="1">
+<description>Semaine 14, Semaine commençant le 31/03/2025</description>
+<title>14</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="32" date="07/04/2025" rawix="33" rawlen="1">
+<description>Semaine 15, Semaine commençant le 07/04/2025</description>
+<title>15</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="33" date="14/04/2025" rawix="34" rawlen="1">
+<description>Semaine 16, Semaine commençant le 14/04/2025</description>
+<title>16</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="34" date="21/04/2025" rawix="35" rawlen="1">
+<description>Semaine 17, Semaine commençant le 21/04/2025</description>
+<title>17</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="35" date="28/04/2025" rawix="36" rawlen="1">
+<description>Semaine 18, Semaine commençant le 28/04/2025</description>
+<title>18</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="36" date="05/05/2025" rawix="37" rawlen="1">
+<description>Semaine 19, Semaine commençant le 05/05/2025</description>
+<title>19</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="37" date="12/05/2025" rawix="38" rawlen="1">
+<description>Semaine 20, Semaine commençant le 12/05/2025</description>
+<title>20</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="38" date="19/05/2025" rawix="39" rawlen="1">
+<description>Semaine 21, Semaine commençant le 19/05/2025</description>
+<title>21</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="39" date="26/05/2025" rawix="40" rawlen="1">
+<description>Semaine 22, Semaine commençant le 26/05/2025</description>
+<title>22</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="40" date="02/06/2025" rawix="41" rawlen="1">
+<description>Semaine 23, Semaine commençant le 02/06/2025</description>
+<title>23</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="41" date="09/06/2025" rawix="42" rawlen="1">
+<description>Semaine 24, Semaine commençant le 09/06/2025</description>
+<title>24</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="42" date="16/06/2025" rawix="43" rawlen="1">
+<description>Semaine 25, Semaine commençant le 16/06/2025</description>
+<title>25</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="43" date="23/06/2025" rawix="44" rawlen="1">
+<description>Semaine 26, Semaine commençant le 23/06/2025</description>
+<title>26</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="44" date="30/06/2025" rawix="45" rawlen="1">
+<description>Semaine 27, Semaine commençant le 30/06/2025</description>
+<title>27</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="45" date="07/07/2025" rawix="46" rawlen="1">
+<description>Semaine 28, Semaine commençant le 07/07/2025</description>
+<title>28</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="46" date="14/07/2025" rawix="47" rawlen="1">
+<description>Semaine 29, Semaine commençant le 14/07/2025</description>
+<title>29</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="47" date="21/07/2025" rawix="48" rawlen="1">
+<description>Semaine 30, Semaine commençant le 21/07/2025</description>
+<title>30</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="48" date="28/07/2025" rawix="49" rawlen="1">
+<description>Semaine 31, Semaine commençant le 28/07/2025</description>
+<title>31</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="49" date="04/08/2025" rawix="50" rawlen="1">
+<description>Semaine 32, Semaine commençant le 04/08/2025</description>
+<title>32</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="50" date="11/08/2025" rawix="51" rawlen="1">
+<description>Semaine 33, Semaine commençant le 11/08/2025</description>
+<title>33</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYN</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<span id="51" date="18/08/2025" rawix="52" rawlen="1">
+<description>Semaine 34, Semaine commençant le 18/08/2025</description>
+<title>34</title>
+<alleventweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNY</alleventweeks>
+<day id="0">
+<name>lundi</name></day>
+<day id="1">
+<name>mardi</name></day>
+<day id="2">
+<name>mercredi</name></day>
+<day id="3">
+<name>jeudi</name></day>
+<day id="4">
+<name>vendredi</name></day></span>
+<event id="657878" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657893" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657887" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657887" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657894" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657907" timesort="07302100" colour="92A296" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657908" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657913" timesort="07302100" colour="BF7F7F" global="1">
+<day>0</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="680070" timesort="08001000" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources>
+<notes>BOGGIONE</notes></event>
+<event id="683024" timesort="08001000" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>LE GUILLOU Agnes</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682510" timesort="08001000" colour="FFFFBF">
+<day>0</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="683045" timesort="08001000" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>LE GUILLOU Agnes</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682989" timesort="08001000" colour="BEEAFF">
+<day>0</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Droit des activités commerciales</item></module>
+<staff>
+<item>LE GARS Alexandre</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682523" timesort="08001000" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Portfolio-S3</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682534" timesort="08001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683229" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Ressources et culture numériques-3</item></module>
+<staff>
+<item>MORENO Gregory</item></staff>
+<room>
+<item>GMPTC-201 INFO</item></room></resources></event>
+<event id="683240" timesort="10001200" colour="FFFFBF">
+<day>0</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Ressources et culture numériques-3</item></module>
+<staff>
+<item>MORENO Gregory</item></staff>
+<room>
+<item>GMPTC-201 INFO</item></room></resources></event>
+<event id="680207" timesort="10001200" colour="BEEAFF">
+<day>0</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Environnement économique international</item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="680223" timesort="10001200" colour="BEEAFF">
+<day>0</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing et Stratégie  à l'international </item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="680223" timesort="10001200" colour="BEEAFF">
+<day>0</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing et Stratégie  à l'international </item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="680223" timesort="10001200" colour="BEEAFF">
+<day>0</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing et Stratégie  à l'international </item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682524" timesort="10001200" colour="FFD7B0">
+<day>0</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680196" timesort="10001200" colour="BEEAFF">
+<day>0</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Création d'entreprise</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="688739" timesort="10001200" colour="BEEAFF">
+<day>0</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Création d'entreprise</item></module>
+<staff>
+<item>MORENO Gregory</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="657737" timesort="14001500" colour="DFDFDF">
+<day>0</day>
+<prettytimes>14:00-15:00 Réunion</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:00</endtime>
+<category>Réunion</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Réunion</item></module>
+<staff>
+<item>MONNIER Nolwena</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources>
+<notes>Rentrée</notes></event>
+<event id="680169" timesort="14001600" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="683783" timesort="14001600" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Anglais appliqué au commerce-3</item></module>
+<staff>
+<item>PENNARUN Agnes</item></staff>
+<room>
+<item>GMPTC-315</item></room></resources></event>
+<event id="682404" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>PPP-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="680208" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Environnement économique international</item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682976" timesort="14001600" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Droit des activités commerciales</item></module>
+<staff>
+<item>LE GARS Alexandre</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="680218" timesort="14001600" colour="BEEAFF">
+<day>0</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing et Stratégie  à l'international </item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="680377" timesort="14001600" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Marketing B2B</item></module>
+<staff>
+<item>BOUCHARDY Isabelle</item></staff>
+<room>
+<item>GMPTC-302 TP</item></room></resources></event>
+<event id="682675" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>FERNANDEZ Florence</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682675" timesort="14001600" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>FERNANDEZ Florence</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680869" timesort="14001600" colour="FFFFBF">
+<day>0</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>LVB appliquée au commerce-3</item></module>
+<staff>
+<item>CANOVAS Anny</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="680202" timesort="14001530" colour="BF7FFF">
+<day>0</day>
+<prettytimes>14:00-15:30 Examen</prettytimes>
+<starttime>14:00</starttime>
+<endtime>15:30</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682535" timesort="14001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>14:00-18:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683298" timesort="16001800" colour="BEEAFF">
+<day>0</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Stratégie de marketing digital</item></module>
+<staff>
+<item>MONNIER Nolwena</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682501" timesort="16001800" colour="BEEAFF">
+<day>0</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682265" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>PPP-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682922" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Etudes marketing-3</item></module>
+<staff>
+<item>LAPEYRE Alexandre</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680212" timesort="16001800" colour="BEEAFF">
+<day>0</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Environnement économique international</item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="680187" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680317" timesort="16001800" colour="FFD7B0">
+<day>0</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="657879" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657888" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657888" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657895" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657903" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657903" timesort="07302100" colour="92A296" global="1">
+<day>1</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="671335" timesort="08001000" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>LE GUILLOU Agnes</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="683330" timesort="08001000" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Psychologie sociale du travail</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="682918" timesort="08001000" colour="BEEAFF">
+<day>1</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Etudes marketing-3</item></module>
+<staff>
+<item>LAPEYRE Alexandre</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="680071" timesort="08001000" colour="FFD7B0">
+<day>1</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>GMPTC-203</item></room></resources>
+<notes>BOGGIONE</notes></event>
+<event id="682671" timesort="08001000" colour="FFD7B0">
+<day>1</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>FERNANDEZ Florence</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680695" timesort="08001000" colour="FFD7B0">
+<day>1</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>LVB appliquée au commerce-3</item></module>
+<staff>
+<item>CANOVAS Anny</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682538" timesort="08001000" colour="FFFFBF">
+<day>1</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-315</item></room></resources></event>
+<event id="682539" timesort="08001000" colour="FFFFBF">
+<day>1</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="682516" timesort="09001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>09:00-12:00 TD</prettytimes>
+<starttime>09:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680438" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>LVB appliquée au commerce-3</item></module>
+<staff>
+<item>CANOVAS Anny</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680170" timesort="10001200" colour="BEEAFF">
+<day>1</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="680204" timesort="10001200" colour="BEEAFF">
+<day>1</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Environnement économique international</item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="683343" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Psychologie sociale du travail</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682936" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Etudes marketing-3</item></module>
+<staff>
+<item>LAPEYRE Alexandre</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680181" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682521" timesort="10001200" colour="FFFFBF">
+<day>1</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-301 TP</item></room></resources></event>
+<event id="680848" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>LVB appliquée au commerce-3</item></module>
+<staff>
+<item>CANOVAS Anny</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680201" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Création d'entreprise</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682468" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682473" timesort="10001200" colour="FFD7B0">
+<day>1</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682478" timesort="10001200" colour="FFFFBF">
+<day>1</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="688949" timesort="12001300" colour="BEEAFF">
+<day>1</day>
+<prettytimes>12:00-13:00 CM</prettytimes>
+<starttime>12:00</starttime>
+<endtime>13:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>MONNIER Nolwena</item>
+<item>ROLLAND Emilie</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="682517" timesort="13001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>13:00-16:00 TD</prettytimes>
+<starttime>13:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="657743" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Etudes Marketing 1</item></module>
+<staff>
+<item>LAPEYRE Alexandre</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="682999" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>LE GUILLOU Agnes</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="680203" timesort="14001600" colour="BEEAFF">
+<day>1</day>
+<prettytimes>14:00-16:00 CM</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Environnement économique international</item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="683337" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Psychologie sociale du travail</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683259" timesort="14001600" colour="FFFFBF">
+<day>1</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Ressources et culture numériques-3</item></module>
+<staff>
+<item>MORENO Gregory</item></staff>
+<room>
+<item>GMPTC-201 INFO</item></room></resources></event>
+<event id="683266" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Ressources et culture numériques-3</item></module>
+<staff>
+<item>MORENO Gregory</item></staff>
+<room>
+<item>GMPTC-201 INFO</item></room></resources></event>
+<event id="682985" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Droit des activités commerciales</item></module>
+<staff>
+<item>LE GARS Alexandre</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682964" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Etudes marketing-3</item></module>
+<staff>
+<item>LAPEYRE Alexandre</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682674" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>FERNANDEZ Florence</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680309" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680227" timesort="14001600" colour="FFD7B0">
+<day>1</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing et Stratégie  à l'international </item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680069" timesort="16001800" colour="BEEAFF">
+<day>1</day>
+<prettytimes>16:00-18:00 CM</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources>
+<notes>BOGGIONE</notes></event>
+<event id="680175" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>GMPTC-204</item></room></resources></event>
+<event id="682979" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Droit des activités commerciales</item></module>
+<staff>
+<item>LE GARS Alexandre</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683478" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>GMPTC-311</item></room></resources>
+<notes>BOGGIONE</notes></event>
+<event id="683479" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>GMPTC-211</item></room></resources>
+<notes>BOGGIONE</notes></event>
+<event id="680106" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680220" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing et Stratégie  à l'international </item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680315" timesort="16001800" colour="FFD7B0">
+<day>1</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Principes de la communication digitale</item></module>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680433" timesort="16001800" colour="FFFFBF">
+<day>1</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Marketing B2B</item></module>
+<staff>
+<item>BOUCHARDY Isabelle</item></staff>
+<room>
+<item>GMPTC-301 TP</item></room></resources></event>
+<event id="657880" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657891" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657892" timesort="07302100" colour="BF7F7F" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657896" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657904" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657904" timesort="07302100" colour="92A296" global="1">
+<day>2</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="683381" timesort="08001000" colour="FFD7B0">
+<day>2</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Techniques quantitatives et représentations-3</item></module>
+<staff>
+<item>SAINT PIERRE Philippe</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683020" timesort="08001000" colour="BEEAFF">
+<day>2</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>LE GUILLOU Agnes</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="683805" timesort="08001000" colour="FFFFBF">
+<day>2</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Anglais appliqué au commerce-3</item></module>
+<staff>
+<item>PENNARUN Agnes</item></staff>
+<room>
+<item>GMPTC-302 TP</item></room></resources></event>
+<event id="683405" timesort="08001000" colour="FFFFBF">
+<day>2</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Techniques quantitatives et représentations-3</item></module>
+<staff>
+<item>SAINT PIERRE Philippe</item></staff>
+<room>
+<item>GMPTC-315</item></room></resources></event>
+<event id="683278" timesort="10001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Anglais appliqué au commerce-3</item></module>
+<staff>
+<item>PENNARUN Agnes</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683367" timesort="10001200" colour="FFFFBF">
+<day>2</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Techniques quantitatives et représentations-3</item></module>
+<staff>
+<item>SAINT PIERRE Philippe</item></staff>
+<room>
+<item>GMPTC-311</item></room></resources></event>
+<event id="680356" timesort="10001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing B2B</item></module>
+<staff>
+<item>BOUCHARDY Isabelle</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680205" timesort="10001200" colour="BEEAFF">
+<day>2</day>
+<prettytimes>10:00-12:00 CM</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Environnement économique international</item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>Amphi Emile Baudot (Amphi AIP)</item></room></resources></event>
+<event id="680364" timesort="10001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing B2B</item></module>
+<staff>
+<item>BOUCHARDY Isabelle</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680179" timesort="10001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680697" timesort="10001200" colour="FFFFBF">
+<day>2</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>LVB appliquée au commerce-3</item></module>
+<staff>
+<item>CANOVAS Anny</item></staff>
+<room>
+<item>GMPTC-302 TP</item></room></resources></event>
+<event id="683841" timesort="10001200" colour="FFFFBF">
+<day>2</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Anglais appliqué au commerce-3</item></module>
+<staff>
+<item>PENNARUN Agnes</item></staff>
+<room>
+<item>GMPTC-301 TP</item></room></resources></event>
+<event id="680193" timesort="10001200" colour="FFD7B0">
+<day>2</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Tableau de bord commercial</item></module>
+<staff>
+<item>AGBODJO Serge</item></staff>
+<room>
+<item>GMPTC-214 50P</item></room></resources></event>
+<event id="680409" timesort="10001200" colour="FFFFBF">
+<day>2</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Marketing B2B</item></module>
+<staff>
+<item>BOUCHARDY Isabelle</item></staff>
+<room>
+<item>GMPTC-301 TP</item></room></resources></event>
+<event id="682456" timesort="10001200" colour="FFFFBF">
+<day>2</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>PPP-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="683361" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Techniques quantitatives et représentations-3</item></module>
+<staff>
+<item>SAINT PIERRE Philippe</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680250" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Stratégie de marketing digital</item></module>
+<staff>
+<item>BERNARD Laurent</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680253" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Stratégie de marketing digital</item></module>
+<staff>
+<item>BERNARD Laurent</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682919" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Etudes marketing-3</item></module>
+<staff>
+<item>LAPEYRE Alexandre</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680258" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Stratégie de marketing digital</item></module>
+<staff>
+<item>BERNARD Laurent</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680258" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Stratégie de marketing digital</item></module>
+<staff>
+<item>BERNARD Laurent</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680264" timesort="14001600" colour="FFD7B0">
+<day>2</day>
+<prettytimes>14:00-16:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Stratégie de marketing digital</item></module>
+<staff>
+<item>BERNARD Laurent</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680423" timesort="14001600" colour="FFFFBF">
+<day>2</day>
+<prettytimes>14:00-16:00 TP</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Marketing B2B</item></module>
+<staff>
+<item>BOUCHARDY Isabelle</item></staff>
+<room>
+<item>GMPTC-301 TP</item></room></resources></event>
+<event id="688740" timesort="14001600" colour="BF7FFF">
+<day>2</day>
+<prettytimes>14:00-16:00 Examen</prettytimes>
+<starttime>14:00</starttime>
+<endtime>16:00</endtime>
+<category>Examen</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Techniques quantitatives et représentations-3</item></module>
+<staff>
+<item>PLUCHARD Thierry</item></staff>
+<room>
+<item>Amphi Bernard Maris (Amphi BC60)</item></room></resources></event>
+<event id="682256" timesort="16001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>PPP-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680446" timesort="16001800" colour="FFFFBF">
+<day>2</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>LVB appliquée au commerce-3</item></module>
+<staff>
+<item>CANOVAS Anny</item></staff>
+<room>
+<item>GMPTC-301 TP</item></room></resources></event>
+<event id="680215" timesort="16001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Environnement économique international</item></module>
+<staff>
+<item>AMANN Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682955" timesort="16001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Etudes marketing-3</item></module>
+<staff>
+<item>LAPEYRE Alexandre</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682436" timesort="16001800" colour="FFD7B0">
+<day>2</day>
+<prettytimes>16:00-18:00 TD</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>PPP-3</item></module>
+<staff>
+<item>DAVID Bruno</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680883" timesort="16001800" colour="FFFFBF">
+<day>2</day>
+<prettytimes>16:00-18:00 TP</prettytimes>
+<starttime>16:00</starttime>
+<endtime>18:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>LVB appliquée au commerce-3</item></module>
+<staff>
+<item>CANOVAS Anny</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="657881" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657889" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657889" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657897" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657905" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657905" timesort="07302100" colour="92A296" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657909" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657910" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657911" timesort="07302100" colour="BF7F7F" global="1">
+<day>3</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="682507" timesort="08001000" colour="BEEAFF">
+<day>3</day>
+<prettytimes>08:00-10:00 CM</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC BUTi</item>
+<item>TC2DRC1</item>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Diagnostic commercial</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-206 65P</item></room></resources></event>
+<event id="683388" timesort="08001000" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Techniques quantitatives et représentations-3</item></module>
+<staff>
+<item>SAINT PIERRE Philippe</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="679811" timesort="08001200" colour="DFDFDF">
+<day>3</day>
+<prettytimes>08:00-12:00 Réunion</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>Réunion</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC1-PROMO</item>
+<item>TC2-PROMO</item></group></resources>
+<notes>Festival Journées Futures</notes></event>
+<event id="683813" timesort="08001200" colour="ECFFCD">
+<day>3</day>
+<prettytimes>08:00-12:00 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>BENVENUTI Patrick</item>
+<item>FALIERES Alice</item>
+<item>GARCIA Sylvie</item>
+<item>LE GUILLOU Agnes</item>
+<item>LESAGE Géraldine</item>
+<item>MONNIER Nolwena</item>
+<item>PENNARUN Agnes</item>
+<item>VIALARD Sarah</item></staff>
+<room>
+<item>GMPTC-107 50P</item>
+<item>GMPTC-110 50P</item>
+<item>GMPTC-113 60P</item>
+<item>GMPTC-307 TP</item>
+<item>GMPTC-315</item></room></resources></event>
+<event id="683814" timesort="08001200" colour="ECFFCD">
+<day>3</day>
+<prettytimes>08:00-12:00 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>BENVENUTI Patrick</item>
+<item>FALIERES Alice</item>
+<item>GARCIA Sylvie</item>
+<item>LE GUILLOU Agnes</item>
+<item>LESAGE Géraldine</item>
+<item>MONNIER Nolwena</item>
+<item>VIALARD Sarah</item></staff>
+<room>
+<item>GMPTC-107 50P</item>
+<item>GMPTC-110 50P</item>
+<item>GMPTC-113 60P</item>
+<item>GMPTC-306 TP</item>
+<item>GMPTC-307 TP</item>
+<item>GMPTC-315</item></room></resources></event>
+<event id="683814" timesort="08001200" colour="ECFFCD">
+<day>3</day>
+<prettytimes>08:00-12:00 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>BENVENUTI Patrick</item>
+<item>FALIERES Alice</item>
+<item>GARCIA Sylvie</item>
+<item>LE GUILLOU Agnes</item>
+<item>LESAGE Géraldine</item>
+<item>MONNIER Nolwena</item>
+<item>VIALARD Sarah</item></staff>
+<room>
+<item>GMPTC-107 50P</item>
+<item>GMPTC-110 50P</item>
+<item>GMPTC-113 60P</item>
+<item>GMPTC-306 TP</item>
+<item>GMPTC-307 TP</item>
+<item>GMPTC-315</item></room></resources></event>
+<event id="683814" timesort="08001200" colour="ECFFCD">
+<day>3</day>
+<prettytimes>08:00-12:00 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>BENVENUTI Patrick</item>
+<item>FALIERES Alice</item>
+<item>GARCIA Sylvie</item>
+<item>LE GUILLOU Agnes</item>
+<item>LESAGE Géraldine</item>
+<item>MONNIER Nolwena</item>
+<item>VIALARD Sarah</item></staff>
+<room>
+<item>GMPTC-107 50P</item>
+<item>GMPTC-110 50P</item>
+<item>GMPTC-113 60P</item>
+<item>GMPTC-306 TP</item>
+<item>GMPTC-307 TP</item>
+<item>GMPTC-315</item></room></resources></event>
+<event id="683814" timesort="08001200" colour="ECFFCD">
+<day>3</day>
+<prettytimes>08:00-12:00 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>BENVENUTI Patrick</item>
+<item>FALIERES Alice</item>
+<item>GARCIA Sylvie</item>
+<item>LE GUILLOU Agnes</item>
+<item>LESAGE Géraldine</item>
+<item>MONNIER Nolwena</item>
+<item>VIALARD Sarah</item></staff>
+<room>
+<item>GMPTC-107 50P</item>
+<item>GMPTC-110 50P</item>
+<item>GMPTC-113 60P</item>
+<item>GMPTC-306 TP</item>
+<item>GMPTC-307 TP</item>
+<item>GMPTC-315</item></room></resources></event>
+<event id="683814" timesort="08001200" colour="ECFFCD">
+<day>3</day>
+<prettytimes>08:00-12:00 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>BENVENUTI Patrick</item>
+<item>FALIERES Alice</item>
+<item>GARCIA Sylvie</item>
+<item>LE GUILLOU Agnes</item>
+<item>LESAGE Géraldine</item>
+<item>MONNIER Nolwena</item>
+<item>VIALARD Sarah</item></staff>
+<room>
+<item>GMPTC-107 50P</item>
+<item>GMPTC-110 50P</item>
+<item>GMPTC-113 60P</item>
+<item>GMPTC-306 TP</item>
+<item>GMPTC-307 TP</item>
+<item>GMPTC-315</item></room></resources></event>
+<event id="683814" timesort="08001200" colour="ECFFCD">
+<day>3</day>
+<prettytimes>08:00-12:00 SAE</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>SAE</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>SAE Projet Transverse-3</item></module>
+<staff>
+<item>BENVENUTI Patrick</item>
+<item>FALIERES Alice</item>
+<item>GARCIA Sylvie</item>
+<item>LE GUILLOU Agnes</item>
+<item>LESAGE Géraldine</item>
+<item>MONNIER Nolwena</item>
+<item>VIALARD Sarah</item></staff>
+<room>
+<item>GMPTC-107 50P</item>
+<item>GMPTC-110 50P</item>
+<item>GMPTC-113 60P</item>
+<item>GMPTC-306 TP</item>
+<item>GMPTC-307 TP</item>
+<item>GMPTC-315</item></room></resources></event>
+<event id="682670" timesort="08001200" colour="FFD7B0">
+<day>3</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Création d'entreprise</item></module>
+<staff>
+<item>FARGAL Veronique</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683779" timesort="10001200" colour="FFFFBF">
+<day>3</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Anglais appliqué au commerce-3</item></module>
+<staff>
+<item>PENNARUN Agnes</item></staff>
+<room>
+<item>GMPTC-302 TP</item></room></resources></event>
+<event id="682506" timesort="10001200" colour="FFD7B0">
+<day>3</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680351" timesort="13301800" colour="BEEAFF">
+<day>3</day>
+<prettytimes>13:30-18:00 CM</prettytimes>
+<starttime>13:30</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>BORLOZ Fabyenne</item>
+<item>FARGAL Veronique</item>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="682529" timesort="13301800" colour="BEEAFF">
+<day>3</day>
+<prettytimes>13:30-18:00 CM</prettytimes>
+<starttime>13:30</starttime>
+<endtime>18:00</endtime>
+<category>CM</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2-PROMO</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>FARGAL Veronique</item>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>Amphi Rosalind Franklin (Amphi BC52)</item></room></resources></event>
+<event id="682669" timesort="14001800" colour="FFD7B0">
+<day>3</day>
+<prettytimes>14:00-18:00 TD</prettytimes>
+<starttime>14:00</starttime>
+<endtime>18:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Création d'entreprise</item></module>
+<staff>
+<item>FARGAL Veronique</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="657882" timesort="07302100" colour="BF7F7F" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Ferié</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Ferié</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657890" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657890" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657898" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657906" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657906" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="657912" timesort="07302100" colour="92A296" global="1">
+<day>4</day>
+<prettytimes>07:30-21:00 Congés</prettytimes>
+<starttime>07:30</starttime>
+<endtime>21:00</endtime>
+<category>Congés</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNN</rawweeks>
+<resources /></event>
+<event id="682504" timesort="08001000" colour="FFD7B0">
+<day>4</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680893" timesort="08001000" colour="FFFFBF">
+<day>4</day>
+<prettytimes>08:00-10:00 TP</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>CARETTE Anne</item></staff>
+<room>
+<item>GMPTC-315</item></room></resources></event>
+<event id="682513" timesort="08001000" colour="FFD7B0">
+<day>4</day>
+<prettytimes>08:00-10:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>10:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Portfolio-S3</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682667" timesort="08001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>08:00-12:00 TD</prettytimes>
+<starttime>08:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Création d'entreprise</item></module>
+<staff>
+<item>FARGAL Veronique</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680887" timesort="10001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>CARETTE Anne</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682505" timesort="10001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Portfolio-S3</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680890" timesort="10001200" colour="FFFFBF">
+<day>4</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>CARETTE Anne</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="683341" timesort="10001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682509" timesort="10001200" colour="FFFFBF">
+<day>4</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-306 TP</item></room></resources></event>
+<event id="683357" timesort="10001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683357" timesort="10001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683356" timesort="10001200" colour="FFD7B0">
+<day>4</day>
+<prettytimes>10:00-12:00 TD</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Marketing Mix-2</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682519" timesort="10001200" colour="FFFFBF">
+<day>4</day>
+<prettytimes>10:00-12:00 TP</prettytimes>
+<starttime>10:00</starttime>
+<endtime>12:00</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event>
+<event id="680888" timesort="13301530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>CARETTE Anne</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="683334" timesort="13301530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Psychologie sociale du travail</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="679815" timesort="13301730" colour="FFFFFF">
+<day>4</day>
+<prettytimes>13:30-17:30 </prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category></category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC1-PROMO</item>
+<item>TC2-PROMO</item></group></resources>
+<notes>WEI</notes></event>
+<event id="683350" timesort="13301530" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-15:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>15:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>Psychologie sociale du travail</item></module>
+<staff>
+<item>RICCI Leila</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="682668" timesort="13301730" colour="FFD7B0">
+<day>4</day>
+<prettytimes>13:30-17:30 TD</prettytimes>
+<starttime>13:30</starttime>
+<endtime>17:30</endtime>
+<category>TD</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNNNNNNNNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2</item></group>
+<module>
+<item>SAE Création d'entreprise</item></module>
+<staff>
+<item>FARGAL Veronique</item></staff>
+<room>
+<item>GMPTC-110 50P</item></room></resources></event>
+<event id="680892" timesort="15301730" colour="FFFFBF">
+<day>4</day>
+<prettytimes>15:30-17:30 TP</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Expression Communication Culture-3</item></module>
+<staff>
+<item>CARETTE Anne</item></staff>
+<room>
+<item>GMPTC-315</item></room></resources></event>
+<event id="682515" timesort="15301730" colour="FFFFBF">
+<day>4</day>
+<prettytimes>15:30-17:30 TP</prettytimes>
+<starttime>15:30</starttime>
+<endtime>17:30</endtime>
+<category>TP</category>
+<prettyweeks></prettyweeks>
+<rawweeks>NNNNNNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</rawweeks>
+<resources>
+<group>
+<item>TC2DRC2.2</item></group>
+<module>
+<item>Entretien de vente</item></module>
+<staff>
+<item>GUALMINI Maite</item></staff>
+<room>
+<item>GMPTC-314</item></room></resources></event></timetable>

@@ -1,0 +1,2914 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211101T063000Z
+DTEND:20211101T210000Z
+UID:CELCAT -  Département Génie Civil (392728-9)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211220T063000Z
+DTEND:20211220T210000Z
+UID:CELCAT -  Département Génie Civil (392735-16)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211227T063000Z
+DTEND:20211227T210000Z
+UID:CELCAT -  Département Génie Civil (392735-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220228T063000Z
+DTEND:20220228T210000Z
+UID:CELCAT -  Département Génie Civil (450263-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220418T053000Z
+DTEND:20220418T200000Z
+UID:CELCAT -  Département Génie Civil (450270-33)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220425T053000Z
+DTEND:20220425T200000Z
+UID:CELCAT -  Département Génie Civil (450255-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220502T053000Z
+DTEND:20220502T200000Z
+UID:CELCAT -  Département Génie Civil (450258-35)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220606T053000Z
+DTEND:20220606T200000Z
+UID:CELCAT -  Département Génie Civil (450261-40)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210906T060000Z
+DTEND:20210906T080000Z
+UID:CELCAT -  Département Génie Civil (458261-1)
+SUMMARY:CM - Outils Logiciels\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\nGroupe
+ : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210913T060000Z
+DTEND:20210913T080000Z
+UID:CELCAT -  Département Génie Civil (458261-2)
+SUMMARY:CM - Elec. Num. Cplxe\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210927T060000Z
+DTEND:20210927T080000Z
+UID:CELCAT -  Département Génie Civil (458261-4)
+SUMMARY:CM - S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi
+ BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211004T060000Z
+DTEND:20211004T080000Z
+UID:CELCAT -  Département Génie Civil (473621-5)
+SUMMARY:CM - Info. Embarqu�e\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Info. Embarqu�e\nPersonnel : NOHE Regis\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211011T060000Z
+DTEND:20211011T080000Z
+UID:CELCAT -  Département Génie Civil (473621-6)
+SUMMARY:CM - Info. Embarqu�e\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Info. Embarqu�e\nPersonnel : NOHE Regis\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211018T060000Z
+DTEND:20211018T080000Z
+UID:CELCAT -  Département Génie Civil (473621-7)
+SUMMARY:CM - Info. Embarqu�e\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Info. Embarqu�e\nPersonnel : NOHE Regis\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211025T060000Z
+DTEND:20211025T080000Z
+UID:CELCAT -  Département Génie Civil (473622-8)
+SUMMARY:CM - Automatisme\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : FOUCHER Clement\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211108T070000Z
+DTEND:20211108T090000Z
+UID:CELCAT -  Département Génie Civil (473622-10)
+SUMMARY:CM - Automatisme\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : FOUCHER Clement\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211115T070000Z
+DTEND:20211115T090000Z
+UID:CELCAT -  Département Génie Civil (473622-11)
+SUMMARY:CM - Automatisme\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : FOUCHER Clement\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211122T070000Z
+DTEND:20211122T090000Z
+UID:CELCAT -  Département Génie Civil (473622-12)
+SUMMARY:CM - Automatisme\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : FOUCHER Clement\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211129T070000Z
+DTEND:20211129T090000Z
+UID:CELCAT -  Département Génie Civil (473622-13)
+SUMMARY:CM - Automatisme\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : FOUCHER Clement\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210906T080000Z
+DTEND:20210906T100000Z
+UID:CELCAT -  Département Génie Civil (480303-1)
+SUMMARY:CM - Syst�mes �lectroniques\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi
+ BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210913T080000Z
+DTEND:20210913T100000Z
+UID:CELCAT -  Département Génie Civil (480303-2)
+SUMMARY:CM - Syst�mes �lectroniques\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi
+ BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210927T080000Z
+DTEND:20210927T100000Z
+UID:CELCAT -  Département Génie Civil (480303-4)
+SUMMARY:CM - Syst�mes �lectroniques\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi
+ BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211004T080000Z
+DTEND:20211004T100000Z
+UID:CELCAT -  Département Génie Civil (480303-5)
+SUMMARY:CM - Energie\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Energie\nPersonnel : LAUR Jean-Pierre\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211011T080000Z
+DTEND:20211011T100000Z
+UID:CELCAT -  Département Génie Civil (480303-6)
+SUMMARY:CM - Energie\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Energie\nPersonnel : LAUR Jean-Pierre\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211018T080000Z
+DTEND:20211018T100000Z
+UID:CELCAT -  Département Génie Civil (480303-7)
+SUMMARY:CM - Energie\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Energie\nPersonnel : LAUR Jean-Pierre\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211025T080000Z
+DTEND:20211025T100000Z
+UID:CELCAT -  Département Génie Civil (480303-8)
+SUMMARY:CM - Energie\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Energie\nPersonnel : LAUR Jean-Pierre\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211115T090000Z
+DTEND:20211115T110000Z
+UID:CELCAT -  Département Génie Civil (480303-11)
+SUMMARY:CM - Outils Logiciels\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\nGroupe
+ : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211122T090000Z
+DTEND:20211122T110000Z
+UID:CELCAT -  Département Génie Civil (480303-12)
+SUMMARY:CM - T�l�com Num�rique\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : T�l�com Num�rique\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211129T090000Z
+DTEND:20211129T110000Z
+UID:CELCAT -  Département Génie Civil (480303-13)
+SUMMARY:CM - T�l�com Num�rique\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : T�l�com Num�rique\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211206T090000Z
+DTEND:20211206T110000Z
+UID:CELCAT -  Département Génie Civil (480303-14)
+SUMMARY:CM - T�l�com Num�rique\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : T�l�com Num�rique\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211213T090000Z
+DTEND:20211213T110000Z
+UID:CELCAT -  Département Génie Civil (480303-15)
+SUMMARY:CM - T�l�com Num�rique\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : T�l�com Num�rique\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211108T090000Z
+DTEND:20211108T110000Z
+UID:CELCAT -  Département Génie Civil (458142-10)
+SUMMARY:CM - Etudes et R�alisations\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220103T090000Z
+DTEND:20220103T110000Z
+UID:CELCAT -  Département Génie Civil (458078-18)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : DOS-SANTOS
+ Christophe\, GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210906T113000Z
+DTEND:20210906T133000Z
+UID:CELCAT -  Département Génie Civil (458264-1)
+SUMMARY:TD - Propagation\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210913T113000Z
+DTEND:20210913T133000Z
+UID:CELCAT -  Département Génie Civil (458056-2)
+SUMMARY:TD - Syst�mes �lectroniques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : ARDOUIN
+ Manuel\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210920T113000Z
+DTEND:20210920T133000Z
+UID:CELCAT -  Département Génie Civil (458056-3)
+SUMMARY:TD - Syst�mes �lectroniques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : ARDOUIN
+ Manuel\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210927T113000Z
+DTEND:20210927T133000Z
+UID:CELCAT -  Département Génie Civil (458056-4)
+SUMMARY:TD - Syst�mes �lectroniques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : ARDOUIN
+ Manuel\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211004T113000Z
+DTEND:20211004T133000Z
+UID:CELCAT -  Département Génie Civil (458056-5)
+SUMMARY:TD - Syst�mes �lectroniques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : ARDOUIN
+ Manuel\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211011T113000Z
+DTEND:20211011T133000Z
+UID:CELCAT -  Département Génie Civil (458056-6)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211018T113000Z
+DTEND:20211018T133000Z
+UID:CELCAT -  Département Génie Civil (458056-7)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211025T113000Z
+DTEND:20211025T133000Z
+UID:CELCAT -  Département Génie Civil (458056-8)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211108T123000Z
+DTEND:20211108T143000Z
+UID:CELCAT -  Département Génie Civil (458056-10)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211115T123000Z
+DTEND:20211115T143000Z
+UID:CELCAT -  Département Génie Civil (458056-11)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211122T123000Z
+DTEND:20211122T143000Z
+UID:CELCAT -  Département Génie Civil (458056-12)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211129T123000Z
+DTEND:20211129T143000Z
+UID:CELCAT -  Département Génie Civil (458056-13)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211206T123000Z
+DTEND:20211206T143000Z
+UID:CELCAT -  Département Génie Civil (458056-14)
+SUMMARY:TD - Energie\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Energie\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211213T123000Z
+DTEND:20211213T143000Z
+UID:CELCAT -  Département Génie Civil (458042-15)
+SUMMARY:TP - Energie\, S3_EN1
+LOCATION:TL1A_EN
+DESCRIPTION:Mati�re : Energie\nGroupe : S3_EN1\nSalle : TL1A_EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210906T133000Z
+DTEND:20210906T153000Z
+UID:CELCAT -  Département Génie Civil (458020-1)
+SUMMARY:TD - Automatique\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210913T133000Z
+DTEND:20210913T153000Z
+UID:CELCAT -  Département Génie Civil (458020-2)
+SUMMARY:TD - Automatique\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210920T133000Z
+DTEND:20210920T153000Z
+UID:CELCAT -  Département Génie Civil (458020-3)
+SUMMARY:TD - Automatique\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210927T133000Z
+DTEND:20210927T153000Z
+UID:CELCAT -  Département Génie Civil (458020-4)
+SUMMARY:TD - Automatique\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211004T133000Z
+DTEND:20211004T153000Z
+UID:CELCAT -  Département Génie Civil (458020-5)
+SUMMARY:TD - Automatique\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211011T133000Z
+DTEND:20211011T153000Z
+UID:CELCAT -  Département Génie Civil (458020-6)
+SUMMARY:TD - Automatique\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211018T133000Z
+DTEND:20211018T153000Z
+UID:CELCAT -  Département Génie Civil (458020-7)
+SUMMARY:TD - Automatique\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211025T133000Z
+DTEND:20211025T153000Z
+UID:CELCAT -  Département Génie Civil (458019-8)
+SUMMARY:TP - Automatique\, S3_EN1
+LOCATION:TL2AU
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\nSalle : TL2AU\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211108T143000Z
+DTEND:20211108T163000Z
+UID:CELCAT -  Département Génie Civil (458019-10)
+SUMMARY:TP - Automatique\, S3_EN1
+LOCATION:TL2AU
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\nSalle : TL2AU\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211122T143000Z
+DTEND:20211122T163000Z
+UID:CELCAT -  Département Génie Civil (458019-12)
+SUMMARY:TP - Energie\, S3_EN1
+LOCATION:TL1A_EN
+DESCRIPTION:Mati�re : Energie\nGroupe : S3_EN1\nSalle : TL1A_EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211129T143000Z
+DTEND:20211129T163000Z
+UID:CELCAT -  Département Génie Civil (458019-13)
+SUMMARY:TP - Energie\, S3_EN1
+LOCATION:TL1A_EN
+DESCRIPTION:Mati�re : Energie\nGroupe : S3_EN1\nSalle : TL1A_EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211206T143000Z
+DTEND:20211206T163000Z
+UID:CELCAT -  Département Génie Civil (458019-14)
+SUMMARY:TP - Energie\, S3_EN1
+LOCATION:TL1A_EN
+DESCRIPTION:Mati�re : Energie\nGroupe : S3_EN1\nSalle : TL1A_EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211213T143000Z
+DTEND:20211213T163000Z
+UID:CELCAT -  Département Génie Civil (458019-15)
+SUMMARY:TP - Energie\, S3_EN1
+LOCATION:TL1A_EN
+DESCRIPTION:Mati�re : Energie\nGroupe : S3_EN1\nSalle : TL1A_EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211115T143000Z
+DTEND:20211115T163000Z
+UID:CELCAT -  Département Génie Civil (458072-11)
+SUMMARY:TD - Math�matiques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210913T153000Z
+DTEND:20210913T173000Z
+UID:CELCAT -  Département Génie Civil (458267-2)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : DOS-SANTOS
+ Christophe\, GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210920T153000Z
+DTEND:20210920T173000Z
+UID:CELCAT -  Département Génie Civil (458267-3)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : DOS-SANTOS
+ Christophe\, GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211129T163000Z
+DTEND:20211129T183000Z
+UID:CELCAT -  Département Génie Civil (458080-13)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : DELAUZUN Damien\, FOUCHER
+ Clement\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211102T063000Z
+DTEND:20211102T210000Z
+UID:CELCAT -  Département Génie Civil (392730-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211221T063000Z
+DTEND:20211221T210000Z
+UID:CELCAT -  Département Génie Civil (392736-16)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211228T063000Z
+DTEND:20211228T210000Z
+UID:CELCAT -  Département Génie Civil (392736-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220301T063000Z
+DTEND:20220301T210000Z
+UID:CELCAT -  Département Génie Civil (450264-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220426T053000Z
+DTEND:20220426T200000Z
+UID:CELCAT -  Département Génie Civil (450256-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220503T053000Z
+DTEND:20220503T200000Z
+UID:CELCAT -  Département Génie Civil (450259-35)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210907T060000Z
+DTEND:20210907T080000Z
+UID:CELCAT -  Département Génie Civil (458277-1)
+SUMMARY:CM - Elec. Num. Cplxe\, S3_AU\, S3_EN
+LOCATION:Amphi Emile Baudot (Amphi AIP)
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Emile Baudot (Amphi AIP)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210914T060000Z
+DTEND:20210914T080000Z
+UID:CELCAT -  Département Génie Civil (458058-2)
+SUMMARY:CM - Propagation\, S3_EN
+LOCATION:GE15
+DESCRIPTION:Mati�re : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_EN\nSalle : GE15\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210921T060000Z
+DTEND:20210921T080000Z
+UID:CELCAT -  Département Génie Civil (458063-3)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210928T060000Z
+DTEND:20210928T080000Z
+UID:CELCAT -  Département Génie Civil (458280-4)
+SUMMARY:TD - Propagation\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211012T060000Z
+DTEND:20211012T080000Z
+UID:CELCAT -  Département Génie Civil (458071-6)
+SUMMARY:TP - Automatique\, S3_EN1
+LOCATION:TL2AU
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\nSalle : TL2AU\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211019T060000Z
+DTEND:20211019T080000Z
+UID:CELCAT -  Département Génie Civil (458071-7)
+SUMMARY:TP - Automatique\, S3_EN1
+LOCATION:TL2AU
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\nSalle : TL2AU\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211026T060000Z
+DTEND:20211026T080000Z
+UID:CELCAT -  Département Génie Civil (458071-8)
+SUMMARY:TP - Automatique\, S3_EN1
+LOCATION:TL2AU
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\nSalle : TL2AU\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211109T070000Z
+DTEND:20211109T090000Z
+UID:CELCAT -  Département Génie Civil (458071-10)
+SUMMARY:TP - Automatique\, S3_EN1
+LOCATION:TL2AU
+DESCRIPTION:Mati�re : Automatique\nGroupe : S3_EN1\nSalle : TL2AU\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210907T080000Z
+DTEND:20210907T100000Z
+UID:CELCAT -  Département Génie Civil (458054-1)
+SUMMARY:CM - Propagation\, S3_EN
+LOCATION:GE15
+DESCRIPTION:Mati�re : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_EN\nSalle : GE15\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210914T080000Z
+DTEND:20210914T100000Z
+UID:CELCAT -  Département Génie Civil (458281-2)
+SUMMARY:TD - Propagation\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210921T080000Z
+DTEND:20210921T100000Z
+UID:CELCAT -  Département Génie Civil (458281-3)
+SUMMARY:TD - Propagation\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211012T080000Z
+DTEND:20211012T100000Z
+UID:CELCAT -  Département Génie Civil (458281-6)
+SUMMARY:TD - Circuits Hyper\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211019T080000Z
+DTEND:20211019T100000Z
+UID:CELCAT -  Département Génie Civil (458281-7)
+SUMMARY:TD - Circuits Hyper\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211026T080000Z
+DTEND:20211026T100000Z
+UID:CELCAT -  Département Génie Civil (458281-8)
+SUMMARY:TD - Circuits Hyper\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211109T090000Z
+DTEND:20211109T110000Z
+UID:CELCAT -  Département Génie Civil (458281-10)
+SUMMARY:TD - Circuits Hyper\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211116T090000Z
+DTEND:20211116T110000Z
+UID:CELCAT -  Département Génie Civil (458281-11)
+SUMMARY:TD - Circuits Hyper\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211123T090000Z
+DTEND:20211123T110000Z
+UID:CELCAT -  Département Génie Civil (458281-12)
+SUMMARY:TD - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211130T090000Z
+DTEND:20211130T110000Z
+UID:CELCAT -  Département Génie Civil (458281-13)
+SUMMARY:TD - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211207T090000Z
+DTEND:20211207T110000Z
+UID:CELCAT -  Département Génie Civil (458281-14)
+SUMMARY:TD - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211214T090000Z
+DTEND:20211214T110000Z
+UID:CELCAT -  Département Génie Civil (458281-15)
+SUMMARY:TD - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220104T090000Z
+DTEND:20220104T110000Z
+UID:CELCAT -  Département Génie Civil (458281-18)
+SUMMARY:TD - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210928T080000Z
+DTEND:20210928T100000Z
+UID:CELCAT -  Département Génie Civil (458065-4)
+SUMMARY:TP - Syst�mes �lectroniques\, S3_EN1
+LOCATION:Objets Connect�s
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nGroupe : S3_EN1\nSalle :
+ Objets Connect�s\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211005T080000Z
+DTEND:20211005T100000Z
+UID:CELCAT -  Département Génie Civil (458065-5)
+SUMMARY:TP - Syst�mes �lectroniques\, S3_EN1
+LOCATION:Objets Connect�s
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nGroupe : S3_EN1\nSalle :
+ Objets Connect�s\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210907T113000Z
+DTEND:20210907T133000Z
+UID:CELCAT -  Département Génie Civil (458052-1)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210914T113000Z
+DTEND:20210914T153000Z
+UID:CELCAT -  Département Génie Civil (458017-2)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210921T113000Z
+DTEND:20210921T153000Z
+UID:CELCAT -  Département Génie Civil (458017-3)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210928T113000Z
+DTEND:20210928T153000Z
+UID:CELCAT -  Département Génie Civil (458017-4)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211005T113000Z
+DTEND:20211005T153000Z
+UID:CELCAT -  Département Génie Civil (458017-5)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211012T113000Z
+DTEND:20211012T153000Z
+UID:CELCAT -  Département Génie Civil (458017-6)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211019T113000Z
+DTEND:20211019T153000Z
+UID:CELCAT -  Département Génie Civil (458017-7)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211109T123000Z
+DTEND:20211109T163000Z
+UID:CELCAT -  Département Génie Civil (458017-10)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211116T123000Z
+DTEND:20211116T163000Z
+UID:CELCAT -  Département Génie Civil (458017-11)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211123T123000Z
+DTEND:20211123T163000Z
+UID:CELCAT -  Département Génie Civil (458017-12)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211130T123000Z
+DTEND:20211130T163000Z
+UID:CELCAT -  Département Génie Civil (458017-13)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211207T123000Z
+DTEND:20211207T163000Z
+UID:CELCAT -  Département Génie Civil (458017-14)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211214T123000Z
+DTEND:20211214T163000Z
+UID:CELCAT -  Département Génie Civil (458017-15)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220104T123000Z
+DTEND:20220104T163000Z
+UID:CELCAT -  Département Génie Civil (458017-18)
+SUMMARY:TP - Etudes et R�alisations\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : ARDOUIN Manuel\,
+ GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210907T133000Z
+DTEND:20210907T153000Z
+UID:CELCAT -  Département Génie Civil (458055-1)
+SUMMARY:TD - Syst�mes �lectroniques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : ARDOUIN
+ Manuel\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210928T153000Z
+DTEND:20210928T173000Z
+UID:CELCAT -  Département Génie Civil (458064-4)
+SUMMARY:TP - Propagation\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Propagation\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211005T153000Z
+DTEND:20211005T173000Z
+UID:CELCAT -  Département Génie Civil (458064-5)
+SUMMARY:TP - Propagation\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Propagation\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211103T063000Z
+DTEND:20211103T210000Z
+UID:CELCAT -  Département Génie Civil (450262-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211222T063000Z
+DTEND:20211222T210000Z
+UID:CELCAT -  Département Génie Civil (392737-16)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211229T063000Z
+DTEND:20211229T210000Z
+UID:CELCAT -  Département Génie Civil (392737-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220302T063000Z
+DTEND:20220302T210000Z
+UID:CELCAT -  Département Génie Civil (450265-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220427T053000Z
+DTEND:20220427T200000Z
+UID:CELCAT -  Département Génie Civil (392743-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220504T053000Z
+DTEND:20220504T200000Z
+UID:CELCAT -  Département Génie Civil (392743-35)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210901T060000Z
+DTEND:20210901T080000Z
+UID:CELCAT -  Département Génie Civil (458259-0)
+SUMMARY:CM - Elec. Num. Cplxe\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210908T060000Z
+DTEND:20210908T080000Z
+UID:CELCAT -  Département Génie Civil (458035-1)
+SUMMARY:TD - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : RAMMAL Rim\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210915T060000Z
+DTEND:20210915T080000Z
+UID:CELCAT -  Département Génie Civil (458035-2)
+SUMMARY:TD - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : RAMMAL Rim\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211006T060000Z
+DTEND:20211006T080000Z
+UID:CELCAT -  Département Génie Civil (458035-5)
+SUMMARY:TD - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : RAMMAL Rim\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211201T070000Z
+DTEND:20211201T090000Z
+UID:CELCAT -  Département Génie Civil (458035-13)
+SUMMARY:TD - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211208T070000Z
+DTEND:20211208T090000Z
+UID:CELCAT -  Département Génie Civil (458035-14)
+SUMMARY:TD - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211215T070000Z
+DTEND:20211215T090000Z
+UID:CELCAT -  Département Génie Civil (458035-15)
+SUMMARY:TD - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210922T060000Z
+DTEND:20210922T080000Z
+UID:CELCAT -  Département Génie Civil (458036-3)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\,
+ RAMMAL Rim\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210929T060000Z
+DTEND:20210929T080000Z
+UID:CELCAT -  Département Génie Civil (458036-4)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\,
+ RAMMAL Rim\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211013T060000Z
+DTEND:20211013T080000Z
+UID:CELCAT -  Département Génie Civil (458036-6)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\,
+ RAMMAL Rim\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211020T060000Z
+DTEND:20211020T080000Z
+UID:CELCAT -  Département Génie Civil (458036-7)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\,
+ RAMMAL Rim\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211027T060000Z
+DTEND:20211027T080000Z
+UID:CELCAT -  Département Génie Civil (458036-8)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\,
+ RAMMAL Rim\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211110T070000Z
+DTEND:20211110T090000Z
+UID:CELCAT -  Département Génie Civil (458036-10)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\,
+ RAMMAL Rim\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211117T070000Z
+DTEND:20211117T090000Z
+UID:CELCAT -  Département Génie Civil (458036-11)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211124T070000Z
+DTEND:20211124T090000Z
+UID:CELCAT -  Département Génie Civil (458036-12)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220105T070000Z
+DTEND:20220105T090000Z
+UID:CELCAT -  Département Génie Civil (458036-18)
+SUMMARY:TP - Outils Logiciels\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Outils Logiciels\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210901T080000Z
+DTEND:20210901T100000Z
+UID:CELCAT -  Département Génie Civil (458044-0)
+SUMMARY:R�union - R�union de rentr�e\, S3_EN
+LOCATION:GE15
+DESCRIPTION:Mati�re : R�union de rentr�e\nPersonnel : DUBUC David\,
+ GILLIARD Hugues\nGroupe : S3_EN\nSalle : GE15\nRemarques : R�union de rentr�e \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210908T080000Z
+DTEND:20210908T100000Z
+UID:CELCAT -  Département Génie Civil (458051-1)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : DELAUZUN
+ Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210915T080000Z
+DTEND:20210915T100000Z
+UID:CELCAT -  Département Génie Civil (458037-2)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210922T080000Z
+DTEND:20210922T100000Z
+UID:CELCAT -  Département Génie Civil (458037-3)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210929T080000Z
+DTEND:20210929T100000Z
+UID:CELCAT -  Département Génie Civil (458037-4)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211006T080000Z
+DTEND:20211006T100000Z
+UID:CELCAT -  Département Génie Civil (458037-5)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211013T080000Z
+DTEND:20211013T100000Z
+UID:CELCAT -  Département Génie Civil (458037-6)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211117T090000Z
+DTEND:20211117T110000Z
+UID:CELCAT -  Département Génie Civil (458037-11)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211124T090000Z
+DTEND:20211124T110000Z
+UID:CELCAT -  Département Génie Civil (458037-12)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211201T090000Z
+DTEND:20211201T110000Z
+UID:CELCAT -  Département Génie Civil (458037-13)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211208T090000Z
+DTEND:20211208T110000Z
+UID:CELCAT -  Département Génie Civil (458037-14)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211215T090000Z
+DTEND:20211215T110000Z
+UID:CELCAT -  Département Génie Civil (458037-15)
+SUMMARY:TP - Anglais\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Anglais\nPersonnel : BORDES Xanthe\, DOLGOVA
+ Larissa\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211020T080000Z
+DTEND:20211020T100000Z
+UID:CELCAT -  Département Génie Civil (458070-7)
+SUMMARY:TD - Info. Embarqu�e\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Info. Embarqu�e\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211027T080000Z
+DTEND:20211027T100000Z
+UID:CELCAT -  Département Génie Civil (473627-8)
+SUMMARY:CM - Circuits Hyper\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Circuits Hyper\nPersonnel : DUBUC David\nGroupe :
+ S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210901T113000Z
+DTEND:20210901T133000Z
+UID:CELCAT -  Département Génie Civil (458298-0)
+SUMMARY:TD - PPP\, S3_EN1
+LOCATION:GE06
+DESCRIPTION:Mati�re : PPP\nPersonnel : PAGNAC Brigitte\nGroupe :
+ S3_EN1\nSalle : GE06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210908T113000Z
+DTEND:20210908T133000Z
+UID:CELCAT -  Département Génie Civil (458298-1)
+SUMMARY:TD - PPP\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : PPP\nPersonnel : PAGNAC Brigitte\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210915T113000Z
+DTEND:20210915T133000Z
+UID:CELCAT -  Département Génie Civil (458298-2)
+SUMMARY:TD - PPP\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : PPP\nPersonnel : PAGNAC Brigitte\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210922T113000Z
+DTEND:20210922T133000Z
+UID:CELCAT -  Département Génie Civil (458298-3)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210929T113000Z
+DTEND:20210929T133000Z
+UID:CELCAT -  Département Génie Civil (458298-4)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211006T113000Z
+DTEND:20211006T133000Z
+UID:CELCAT -  Département Génie Civil (458298-5)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211013T113000Z
+DTEND:20211013T133000Z
+UID:CELCAT -  Département Génie Civil (458298-6)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211020T113000Z
+DTEND:20211020T133000Z
+UID:CELCAT -  Département Génie Civil (458298-7)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211110T123000Z
+DTEND:20211110T143000Z
+UID:CELCAT -  Département Génie Civil (458298-10)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211117T123000Z
+DTEND:20211117T143000Z
+UID:CELCAT -  Département Génie Civil (458298-11)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211124T123000Z
+DTEND:20211124T143000Z
+UID:CELCAT -  Département Génie Civil (458298-12)
+SUMMARY:TD - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211027T113000Z
+DTEND:20211027T133000Z
+UID:CELCAT -  Département Génie Civil (458284-8)
+SUMMARY:TD - Math�matiques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211201T123000Z
+DTEND:20211201T143000Z
+UID:CELCAT -  Département Génie Civil (458297-13)
+SUMMARY:TP - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211208T123000Z
+DTEND:20211208T143000Z
+UID:CELCAT -  Département Génie Civil (458297-14)
+SUMMARY:TP - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211215T123000Z
+DTEND:20211215T143000Z
+UID:CELCAT -  Département Génie Civil (458297-15)
+SUMMARY:TP - Culture et Com.\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Culture et Com.\nPersonnel : PAGNAC Brigitte\nGroupe
+ : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210915T133000Z
+DTEND:20210915T153000Z
+UID:CELCAT -  Département Génie Civil (458061-2)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210922T133000Z
+DTEND:20210922T153000Z
+UID:CELCAT -  Département Génie Civil (458030-3)
+SUMMARY:TP - Propagation\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Propagation\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210929T133000Z
+DTEND:20210929T153000Z
+UID:CELCAT -  Département Génie Civil (458030-4)
+SUMMARY:TP - Syst�mes �lectroniques\, S3_EN1
+LOCATION:Objets Connect�s
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nGroupe : S3_EN1\nSalle :
+ Objets Connect�s\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211006T133000Z
+DTEND:20211006T153000Z
+UID:CELCAT -  Département Génie Civil (458030-5)
+SUMMARY:TP - Syst�mes �lectroniques\, S3_EN1
+LOCATION:Objets Connect�s
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nGroupe : S3_EN1\nSalle :
+ Objets Connect�s\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211013T133000Z
+DTEND:20211013T153000Z
+UID:CELCAT -  Département Génie Civil (458030-6)
+SUMMARY:TP - Syst�mes �lectroniques\, S3_EN1
+LOCATION:Objets Connect�s
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nGroupe : S3_EN1\nSalle :
+ Objets Connect�s\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211020T133000Z
+DTEND:20211020T153000Z
+UID:CELCAT -  Département Génie Civil (458030-7)
+SUMMARY:TP - Syst�mes �lectroniques\, S3_EN1
+LOCATION:Objets Connect�s
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nGroupe : S3_EN1\nSalle :
+ Objets Connect�s\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211027T133000Z
+DTEND:20211027T153000Z
+UID:CELCAT -  Département Génie Civil (458030-8)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211110T143000Z
+DTEND:20211110T163000Z
+UID:CELCAT -  Département Génie Civil (458030-10)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211117T143000Z
+DTEND:20211117T163000Z
+UID:CELCAT -  Département Génie Civil (458030-11)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211124T143000Z
+DTEND:20211124T163000Z
+UID:CELCAT -  Département Génie Civil (458030-12)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211201T143000Z
+DTEND:20211201T163000Z
+UID:CELCAT -  Département Génie Civil (458030-13)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211208T143000Z
+DTEND:20211208T163000Z
+UID:CELCAT -  Département Génie Civil (458030-14)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211215T143000Z
+DTEND:20211215T163000Z
+UID:CELCAT -  Département Génie Civil (458030-15)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210901T140000Z
+DTEND:20210901T160000Z
+UID:CELCAT -  Département Génie Civil (458262-0)
+SUMMARY:CM - Syst�mes �lectroniques\, S3_AU\, S3_EN
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_AU\, S3_EN\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211104T063000Z
+DTEND:20211104T210000Z
+UID:CELCAT -  Département Génie Civil (392732-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211111T063000Z
+DTEND:20211111T210000Z
+UID:CELCAT -  Département Génie Civil (392723-10)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211223T063000Z
+DTEND:20211223T210000Z
+UID:CELCAT -  Département Génie Civil (392738-16)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211230T063000Z
+DTEND:20211230T210000Z
+UID:CELCAT -  Département Génie Civil (392738-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220303T063000Z
+DTEND:20220303T210000Z
+UID:CELCAT -  Département Génie Civil (450266-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220428T053000Z
+DTEND:20220428T200000Z
+UID:CELCAT -  Département Génie Civil (392744-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220505T053000Z
+DTEND:20220505T200000Z
+UID:CELCAT -  Département Génie Civil (392744-35)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220526T053000Z
+DTEND:20220526T200000Z
+UID:CELCAT -  Département Génie Civil (392719-38)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210902T060000Z
+DTEND:20210902T080000Z
+UID:CELCAT -  Département Génie Civil (458026-0)
+SUMMARY:CM - Propagation\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Propagation\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210923T060000Z
+DTEND:20210923T080000Z
+UID:CELCAT -  Département Génie Civil (458031-3)
+SUMMARY:TP - Propagation\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Propagation\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210930T060000Z
+DTEND:20210930T080000Z
+UID:CELCAT -  Département Génie Civil (458031-4)
+SUMMARY:TP - Propagation\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Propagation\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211007T060000Z
+DTEND:20211007T080000Z
+UID:CELCAT -  Département Génie Civil (458031-5)
+SUMMARY:TP - Propagation\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Propagation\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211014T060000Z
+DTEND:20211014T080000Z
+UID:CELCAT -  Département Génie Civil (458031-6)
+SUMMARY:TP - Propagation\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Propagation\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211021T060000Z
+DTEND:20211021T080000Z
+UID:CELCAT -  Département Génie Civil (458031-7)
+SUMMARY:TP - Syst�mes �lectroniques\, S3_EN1
+LOCATION:Objets Connect�s
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nGroupe : S3_EN1\nSalle :
+ Objets Connect�s\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211028T060000Z
+DTEND:20211028T080000Z
+UID:CELCAT -  Département Génie Civil (458031-8)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211111T070000Z
+DTEND:20211111T090000Z
+UID:CELCAT -  Département Génie Civil (458031-10)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211118T070000Z
+DTEND:20211118T090000Z
+UID:CELCAT -  Département Génie Civil (458031-11)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211125T070000Z
+DTEND:20211125T090000Z
+UID:CELCAT -  Département Génie Civil (458031-12)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211202T070000Z
+DTEND:20211202T090000Z
+UID:CELCAT -  Département Génie Civil (458031-13)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211209T070000Z
+DTEND:20211209T090000Z
+UID:CELCAT -  Département Génie Civil (458031-14)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211216T070000Z
+DTEND:20211216T090000Z
+UID:CELCAT -  Département Génie Civil (458031-15)
+SUMMARY:TP - Circuits Hyper\, S3_EN1
+LOCATION:TL2EN
+DESCRIPTION:Mati�re : Circuits Hyper\nGroupe : S3_EN1\nSalle : TL2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210902T080000Z
+DTEND:20210902T100000Z
+UID:CELCAT -  Département Génie Civil (458049-0)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:GE08
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_EN1\nSalle : GE08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210916T080000Z
+DTEND:20210916T100000Z
+UID:CELCAT -  Département Génie Civil (458024-2)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210923T080000Z
+DTEND:20210923T100000Z
+UID:CELCAT -  Département Génie Civil (458024-3)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210930T080000Z
+DTEND:20210930T100000Z
+UID:CELCAT -  Département Génie Civil (458024-4)
+SUMMARY:TD - Elec. Num. Cplxe\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211007T080000Z
+DTEND:20211007T100000Z
+UID:CELCAT -  Département Génie Civil (458024-5)
+SUMMARY:TD - Info. Embarqu�e\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Info. Embarqu�e\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211014T080000Z
+DTEND:20211014T100000Z
+UID:CELCAT -  Département Génie Civil (458024-6)
+SUMMARY:TD - Info. Embarqu�e\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Info. Embarqu�e\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211021T080000Z
+DTEND:20211021T100000Z
+UID:CELCAT -  Département Génie Civil (458024-7)
+SUMMARY:TD - Info. Embarqu�e\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Info. Embarqu�e\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211028T080000Z
+DTEND:20211028T100000Z
+UID:CELCAT -  Département Génie Civil (458024-8)
+SUMMARY:TD - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : DELAUZUN Damien\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211111T090000Z
+DTEND:20211111T110000Z
+UID:CELCAT -  Département Génie Civil (458024-10)
+SUMMARY:TD - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : DELAUZUN Damien\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211118T090000Z
+DTEND:20211118T110000Z
+UID:CELCAT -  Département Génie Civil (458024-11)
+SUMMARY:TD - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : DELAUZUN Damien\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211125T090000Z
+DTEND:20211125T110000Z
+UID:CELCAT -  Département Génie Civil (458024-12)
+SUMMARY:TD - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : DELAUZUN Damien\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211202T090000Z
+DTEND:20211202T110000Z
+UID:CELCAT -  Département Génie Civil (458024-13)
+SUMMARY:TD - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : DELAUZUN Damien\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211209T090000Z
+DTEND:20211209T110000Z
+UID:CELCAT -  Département Génie Civil (458023-14)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211216T090000Z
+DTEND:20211216T110000Z
+UID:CELCAT -  Département Génie Civil (458023-15)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210902T113000Z
+DTEND:20210902T133000Z
+UID:CELCAT -  Département Génie Civil (458257-0)
+SUMMARY:CM - Outils Logiciels\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Outils Logiciels\nPersonnel : BERNADY Gaelle\nGroupe
+ : S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210902T133000Z
+DTEND:20210902T153000Z
+UID:CELCAT -  Département Génie Civil (458260-0)
+SUMMARY:CM - Automatique\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatique\nPersonnel : ROUX Gilles\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211105T063000Z
+DTEND:20211105T210000Z
+UID:CELCAT -  Département Génie Civil (392733-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211224T063000Z
+DTEND:20211224T210000Z
+UID:CELCAT -  Département Génie Civil (392724-16)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211231T063000Z
+DTEND:20211231T210000Z
+UID:CELCAT -  Département Génie Civil (392725-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220304T063000Z
+DTEND:20220304T210000Z
+UID:CELCAT -  Département Génie Civil (450267-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220429T053000Z
+DTEND:20220429T200000Z
+UID:CELCAT -  Département Génie Civil (392746-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220506T053000Z
+DTEND:20220506T200000Z
+UID:CELCAT -  Département Génie Civil (392746-35)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220527T053000Z
+DTEND:20220527T200000Z
+UID:CELCAT -  Département Génie Civil (392720-38)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210903T060000Z
+DTEND:20210903T080000Z
+UID:CELCAT -  Département Génie Civil (458045-0)
+SUMMARY:TD - Syst�mes �lectroniques\, S3_EN1
+LOCATION:GE08
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : ARDOUIN
+ Manuel\nGroupe : S3_EN1\nSalle : GE08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210910T060000Z
+DTEND:20210910T080000Z
+UID:CELCAT -  Département Génie Civil (473342-1)
+SUMMARY:CM - Elec. Num. Cplxe\, S3_AU\, S3_EN
+LOCATION:
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_AU\, S3_EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210917T060000Z
+DTEND:20210917T080000Z
+UID:CELCAT -  Département Génie Civil (480302-2)
+SUMMARY:CM - Syst�mes �lectroniques\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Syst�mes �lectroniques\nPersonnel : DOS-SANTOS
+ Christophe\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi
+ BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211008T060000Z
+DTEND:20211008T080000Z
+UID:CELCAT -  Département Génie Civil (473628-5)
+SUMMARY:CM - Circuits Hyper\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Circuits Hyper\nPersonnel : DUBUC David\nGroupe :
+ S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211015T060000Z
+DTEND:20211015T080000Z
+UID:CELCAT -  Département Génie Civil (473628-6)
+SUMMARY:CM - Circuits Hyper\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Circuits Hyper\nPersonnel : DUBUC David\nGroupe :
+ S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211022T060000Z
+DTEND:20211022T080000Z
+UID:CELCAT -  Département Génie Civil (473628-7)
+SUMMARY:CM - Circuits Hyper\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Circuits Hyper\nPersonnel : DUBUC David\nGroupe :
+ S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211112T070000Z
+DTEND:20211112T090000Z
+UID:CELCAT -  Département Génie Civil (473968-10)
+SUMMARY:CM - Energie\, S3_AU\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Energie\nPersonnel : LAUR Jean-Pierre\nGroupe :
+ S3_AU\, S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211126T070000Z
+DTEND:20211126T090000Z
+UID:CELCAT -  Département Génie Civil (458077-12)
+SUMMARY:TP - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\, GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211203T070000Z
+DTEND:20211203T090000Z
+UID:CELCAT -  Département Génie Civil (458077-13)
+SUMMARY:TP - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\, GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211210T070000Z
+DTEND:20211210T090000Z
+UID:CELCAT -  Département Génie Civil (458077-14)
+SUMMARY:TP - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\, GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220107T070000Z
+DTEND:20220107T090000Z
+UID:CELCAT -  Département Génie Civil (458077-18)
+SUMMARY:TP - T�l�com Num�rique - BdB\, S3_EN1
+LOCATION:ER2EN
+DESCRIPTION:Mati�re : T�l�com Num�rique - BdB\nPersonnel : FOUCHER
+ Clement\, GILLIARD Hugues\nGroupe : S3_EN1\nSalle : ER2EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210903T080000Z
+DTEND:20210903T100000Z
+UID:CELCAT -  Département Génie Civil (458047-0)
+SUMMARY:TD - Propagation\, S3_EN1
+LOCATION:GE08
+DESCRIPTION:Mati�re : Propagation\nPersonnel : MOUTIER Frederic\nGroupe :
+ S3_EN1\nSalle : GE08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210910T080000Z
+DTEND:20210910T100000Z
+UID:CELCAT -  Département Génie Civil (458258-1)
+SUMMARY:CM - Automatique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatique\nPersonnel : ROUX Gilles\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210917T080000Z
+DTEND:20210917T100000Z
+UID:CELCAT -  Département Génie Civil (458258-2)
+SUMMARY:CM - Automatique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatique\nPersonnel : ROUX Gilles\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210924T080000Z
+DTEND:20210924T100000Z
+UID:CELCAT -  Département Génie Civil (458258-3)
+SUMMARY:CM - Automatique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatique\nPersonnel : ROUX Gilles\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211001T080000Z
+DTEND:20211001T100000Z
+UID:CELCAT -  Département Génie Civil (458258-4)
+SUMMARY:CM - Automatique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatique\nPersonnel : ROUX Gilles\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211008T080000Z
+DTEND:20211008T100000Z
+UID:CELCAT -  Département Génie Civil (458258-5)
+SUMMARY:CM - Automatique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatique\nPersonnel : ROUX Gilles\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211015T080000Z
+DTEND:20211015T100000Z
+UID:CELCAT -  Département Génie Civil (458258-6)
+SUMMARY:CM - Automatique\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Automatique\nPersonnel : ROUX Gilles\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211022T080000Z
+DTEND:20211022T100000Z
+UID:CELCAT -  Département Génie Civil (458258-7)
+SUMMARY:CM - Math�matiques\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211029T080000Z
+DTEND:20211029T100000Z
+UID:CELCAT -  Département Génie Civil (458258-8)
+SUMMARY:CM - Math�matiques\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211112T090000Z
+DTEND:20211112T110000Z
+UID:CELCAT -  Département Génie Civil (458258-10)
+SUMMARY:CM - Math�matiques\, S3
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211119T090000Z
+DTEND:20211119T110000Z
+UID:CELCAT -  Département Génie Civil (458041-11)
+SUMMARY:TD - Math�matiques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211126T090000Z
+DTEND:20211126T110000Z
+UID:CELCAT -  Département Génie Civil (458041-12)
+SUMMARY:TD - Math�matiques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211203T090000Z
+DTEND:20211203T110000Z
+UID:CELCAT -  Département Génie Civil (458041-13)
+SUMMARY:TD - Math�matiques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211210T090000Z
+DTEND:20211210T110000Z
+UID:CELCAT -  Département Génie Civil (458041-14)
+SUMMARY:TD - Math�matiques\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Math�matiques\nPersonnel : BARI Alain\nGroupe :
+ S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210903T113000Z
+DTEND:20210903T133000Z
+UID:CELCAT -  Département Génie Civil (473341-0)
+SUMMARY:CM - Elec. Num. Cplxe\, S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Mati�re : Elec. Num. Cplxe\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210910T113000Z
+DTEND:20210910T133000Z
+UID:CELCAT -  Département Génie Civil (458057-1)
+SUMMARY:CM - Etudes et R�alisations\, S3_EN
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Etudes et R�alisations\nPersonnel : GILLIARD
+ Hugues\nGroupe : S3_EN\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211001T113000Z
+DTEND:20211001T133000Z
+UID:CELCAT -  Département Génie Civil (458282-4)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211008T113000Z
+DTEND:20211008T133000Z
+UID:CELCAT -  Département Génie Civil (458282-5)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211015T113000Z
+DTEND:20211015T133000Z
+UID:CELCAT -  Département Génie Civil (458282-6)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211022T113000Z
+DTEND:20211022T133000Z
+UID:CELCAT -  Département Génie Civil (458282-7)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211029T113000Z
+DTEND:20211029T133000Z
+UID:CELCAT -  Département Génie Civil (458282-8)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211112T123000Z
+DTEND:20211112T143000Z
+UID:CELCAT -  Département Génie Civil (458282-10)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211119T123000Z
+DTEND:20211119T143000Z
+UID:CELCAT -  Département Génie Civil (458282-11)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211126T123000Z
+DTEND:20211126T143000Z
+UID:CELCAT -  Département Génie Civil (458282-12)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211203T123000Z
+DTEND:20211203T143000Z
+UID:CELCAT -  Département Génie Civil (458282-13)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211210T123000Z
+DTEND:20211210T143000Z
+UID:CELCAT -  Département Génie Civil (458282-14)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211217T123000Z
+DTEND:20211217T143000Z
+UID:CELCAT -  Département Génie Civil (458282-15)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220107T123000Z
+DTEND:20220107T143000Z
+UID:CELCAT -  Département Génie Civil (458282-18)
+SUMMARY:Examen - S3_AU\, S3_EN
+LOCATION:Amphi Bernard Maris (Amphi BC60)\, Amphi Rosalind Franklin (Amphi
+ BC52)
+DESCRIPTION:Groupe : S3_AU\, S3_EN\nSalle : Amphi Bernard Maris (Amphi
+ BC60)\, Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20210903T133000Z
+DTEND:20210903T153000Z
+UID:CELCAT -  Département Génie Civil (458027-0)
+SUMMARY:CM - Propagation\, S3_AU\, S3_EN
+LOCATION:
+DESCRIPTION:Mati�re : Propagation\nPersonnel : COUSTURIAN Claude\nGroupe :
+ S3_AU\, S3_EN\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211029T133000Z
+DTEND:20211029T153000Z
+UID:CELCAT -  Département Génie Civil (458073-8)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211112T143000Z
+DTEND:20211112T163000Z
+UID:CELCAT -  Département Génie Civil (458073-10)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211119T143000Z
+DTEND:20211119T163000Z
+UID:CELCAT -  Département Génie Civil (458073-11)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211126T143000Z
+DTEND:20211126T163000Z
+UID:CELCAT -  Département Génie Civil (458073-12)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211203T143000Z
+DTEND:20211203T163000Z
+UID:CELCAT -  Département Génie Civil (458073-13)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211210T143000Z
+DTEND:20211210T163000Z
+UID:CELCAT -  Département Génie Civil (458073-14)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211217T143000Z
+DTEND:20211217T163000Z
+UID:CELCAT -  Département Génie Civil (458073-15)
+SUMMARY:TP - Automatisme\, S3_EN1
+LOCATION:
+DESCRIPTION:Mati�re : Automatisme\nPersonnel : COMBETTES Stephanie\,
+ DELAUZUN Damien\nGroupe : S3_EN1\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211106T063000Z
+DTEND:20211106T210000Z
+UID:CELCAT -  Département Génie Civil (392734-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20211225T063000Z
+DTEND:20211225T210000Z
+UID:CELCAT -  Département Génie Civil (392739-16)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220101T063000Z
+DTEND:20220101T210000Z
+UID:CELCAT -  Département Génie Civil (392739-17)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220305T063000Z
+DTEND:20220305T210000Z
+UID:CELCAT -  Département Génie Civil (450268-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220430T053000Z
+DTEND:20220430T200000Z
+UID:CELCAT -  Département Génie Civil (392726-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125000Z
+DTSTART:20220507T053000Z
+DTEND:20220507T200000Z
+UID:CELCAT -  Département Génie Civil (392727-35)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

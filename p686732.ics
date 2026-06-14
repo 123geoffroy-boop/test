@@ -1,0 +1,2827 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241028T063000Z
+DTEND:20241028T200000Z
+UID:CELCAT -  Département Génie Civil (657878-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241111T063000Z
+DTEND:20241111T200000Z
+UID:CELCAT -  Département Génie Civil (657893-11)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241223T063000Z
+DTEND:20241223T200000Z
+UID:CELCAT -  Département Génie Civil (657887-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241230T063000Z
+DTEND:20241230T200000Z
+UID:CELCAT -  Département Génie Civil (657887-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250224T063000Z
+DTEND:20250224T200000Z
+UID:CELCAT -  Département Génie Civil (657894-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250414T053000Z
+DTEND:20250414T190000Z
+UID:CELCAT -  Département Génie Civil (657907-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250421T053000Z
+DTEND:20250421T190000Z
+UID:CELCAT -  Département Génie Civil (657908-34)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250609T053000Z
+DTEND:20250609T190000Z
+UID:CELCAT -  Département Génie Civil (657913-41)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240909T060000Z
+DTEND:20240909T080000Z
+UID:CELCAT -  Département Génie Civil (672142-2)
+SUMMARY:CM - Integration Robotique\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240923T060000Z
+DTEND:20240923T080000Z
+UID:CELCAT -  Département Génie Civil (672224-4)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240930T060000Z
+DTEND:20240930T080000Z
+UID:CELCAT -  Département Génie Civil (672239-5)
+SUMMARY:TD - Vie de l'Entreprise\, S5_AII1
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5_AII1\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241007T060000Z
+DTEND:20241007T080000Z
+UID:CELCAT -  Département Génie Civil (672239-6)
+SUMMARY:TD - Vie de l'Entreprise\, S5_AII1
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5_AII1\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241104T070000Z
+DTEND:20241104T090000Z
+UID:CELCAT -  Département Génie Civil (679370-10)
+SUMMARY:CM - Base de Donn�es\, S5
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Base de Donn�es\nPersonnel : MEDJIAH Samir\nGroupe :
+ S5\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241118T070000Z
+DTEND:20241118T090000Z
+UID:CELCAT -  Département Génie Civil (679499-12)
+SUMMARY:CM - R�seaux et Supervision Avanc�s\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241125T070000Z
+DTEND:20241125T090000Z
+UID:CELCAT -  Département Génie Civil (679541-13)
+SUMMARY:TD - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241202T070000Z
+DTEND:20241202T090000Z
+UID:CELCAT -  Département Génie Civil (679585-14)
+SUMMARY:TD - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240826T070000Z
+DTEND:20240826T100000Z
+UID:CELCAT -  Département Génie Civil (680095-0)
+SUMMARY:TD - Remise � Niveau Automatismes\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Automatismes\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240902T070000Z
+DTEND:20240902T080000Z
+UID:CELCAT -  Département Génie Civil (671379-1)
+SUMMARY:R�union - RENTREE\, S5
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Mati�re : RENTREE\nPersonnel : COUSTURIAN Claude\, GUIOCHET
+ Jeremie\nGroupe : S5\nSalle : Amphi Bernard Maris (Amphi BC60)\nRemarques
+ : Amphi pr�t� par TC � GEII le 5 juillet \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240916T070000Z
+DTEND:20240916T090000Z
+UID:CELCAT -  Département Génie Civil (672183-3)
+SUMMARY:CM - Robotique Avanc�e\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : MUJICA Martin\nGroupe
+ : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241209T080000Z
+DTEND:20241209T110000Z
+UID:CELCAT -  Département Génie Civil (679617-15)
+SUMMARY:CM - SAE AII IIoT\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240902T080000Z
+DTEND:20240902T100000Z
+UID:CELCAT -  Département Génie Civil (672116-1)
+SUMMARY:CM - Programmation Orient�e Objet\, S5
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : GUIOCHET
+ Jeremie\nGroupe : S5\nSalle : Amphi Bernard Maris (Amphi BC60)\nRemarques
+ : Amphi pr�t� par TC � GEII le 5 juillet \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240909T080000Z
+DTEND:20240909T100000Z
+UID:CELCAT -  Département Génie Civil (672184-2)
+SUMMARY:TD - Programmation Orient�e Objet\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : COMBETTES
+ Stephanie\nGroupe : S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240923T080000Z
+DTEND:20240923T100000Z
+UID:CELCAT -  Département Génie Civil (672227-4)
+SUMMARY:TP - Robotique Avanc�e\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : DE MATTEIS Ludovic\,
+ Intervenant GEII 1\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240930T080000Z
+DTEND:20240930T100000Z
+UID:CELCAT -  Département Génie Civil (683578-5)
+SUMMARY:TP - Programmation Orient�e Objet\, S5_AII1
+LOCATION:TP Informatique Embarqu�e (E03)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : COMBETTES
+ Stephanie\, GUIOCHET Jeremie\nGroupe : S5_AII1\nSalle : TP Informatique
+ Embarqu�e (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241007T080000Z
+DTEND:20241007T100000Z
+UID:CELCAT -  Département Génie Civil (683579-6)
+SUMMARY:TP - Programmation Orient�e Objet\, S5_AII1
+LOCATION:TP Informatique Embarqu�e (E03)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : COMBETTES
+ Stephanie\, Intervenant GEII 3\nGroupe : S5_AII1\nSalle : TP
+ Informatique Embarqu�e (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241118T090000Z
+DTEND:20241118T110000Z
+UID:CELCAT -  Département Génie Civil (679500-12)
+SUMMARY:CM - Vision Industrielle\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241125T090000Z
+DTEND:20241125T110000Z
+UID:CELCAT -  Département Génie Civil (679544-13)
+SUMMARY:TD - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241202T090000Z
+DTEND:20241202T110000Z
+UID:CELCAT -  Département Génie Civil (679588-14)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241216T090000Z
+DTEND:20241216T110000Z
+UID:CELCAT -  Département Génie Civil (680147-16)
+SUMMARY:CM - SAE AII Vision\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250106T090000Z
+DTEND:20250106T110000Z
+UID:CELCAT -  Département Génie Civil (680160-19)
+SUMMARY:TD - SAE AII Vision\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241104T093000Z
+DTEND:20241104T103000Z
+UID:CELCAT -  Département Génie Civil (679375-10)
+SUMMARY:CM - Projet Personnel et Professionnel\, S5
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : Projet Personnel et Professionnel\nPersonnel :
+ BOURDIN Sylvie\nGroupe : S5\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240826T113000Z
+DTEND:20240826T153000Z
+UID:CELCAT -  Département Génie Civil (680096-0)
+SUMMARY:TD - Remise � Niveau Automatismes\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Automatismes\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240902T113000Z
+DTEND:20240902T133000Z
+UID:CELCAT -  Département Génie Civil (672117-1)
+SUMMARY:TD - Outils math�matique et logiciels\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel : MUJICA
+ Martin\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240909T113000Z
+DTEND:20240909T133000Z
+UID:CELCAT -  Département Génie Civil (672180-2)
+SUMMARY:TP - Outils math�matique et logiciels\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ Intervenant GEII 2\, MUJICA Martin\nGroupe : S5_AII1\nSalle : TP Automatismes
+ (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240916T113000Z
+DTEND:20240916T133000Z
+UID:CELCAT -  Département Génie Civil (672181-3)
+SUMMARY:TP - Outils math�matique et logiciels\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ Intervenant GEII 2\, MUJICA Martin\nGroupe : S5_AII1\nSalle : TP Automatismes
+ (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240923T113000Z
+DTEND:20240923T133000Z
+UID:CELCAT -  Département Génie Civil (672182-4)
+SUMMARY:TP - Outils math�matique et logiciels\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ BERNADY Gaelle\, ROUX Gilles\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240930T113000Z
+DTEND:20240930T133000Z
+UID:CELCAT -  Département Génie Civil (672275-5)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nPersonnel : MUJICA Martin\nGroupe :
+ S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241007T113000Z
+DTEND:20241007T133000Z
+UID:CELCAT -  Département Génie Civil (672276-6)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241104T123000Z
+DTEND:20241104T143000Z
+UID:CELCAT -  Département Génie Civil (679377-10)
+SUMMARY:CM - Vision Industrielle\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241118T123000Z
+DTEND:20241118T143000Z
+UID:CELCAT -  Département Génie Civil (679517-12)
+SUMMARY:TD - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241125T123000Z
+DTEND:20241125T153000Z
+UID:CELCAT -  Département Génie Civil (679570-13)
+SUMMARY:CM - SAE AII Vision\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241202T123000Z
+DTEND:20241202T143000Z
+UID:CELCAT -  Département Génie Civil (679589-14)
+SUMMARY:TP - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241209T123000Z
+DTEND:20241209T143000Z
+UID:CELCAT -  Département Génie Civil (679618-15)
+SUMMARY:TD - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241216T123000Z
+DTEND:20241216T143000Z
+UID:CELCAT -  Département Génie Civil (680151-16)
+SUMMARY:TD - SAE AII Vision\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250106T123000Z
+DTEND:20250106T143000Z
+UID:CELCAT -  Département Génie Civil (680161-19)
+SUMMARY:TP - SAE AII Vision\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240902T133000Z
+DTEND:20240902T153000Z
+UID:CELCAT -  Département Génie Civil (672119-1)
+SUMMARY:TD - Programmation Orient�e Objet\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240909T133000Z
+DTEND:20240909T153000Z
+UID:CELCAT -  Département Génie Civil (672147-2)
+SUMMARY:CM - Maintenance\, S5
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Mati�re : Maintenance\nPersonnel : GONZAGA Alain\nGroupe :
+ S5\nSalle : Amphi Bernard Maris (Amphi BC60)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240916T133000Z
+DTEND:20240916T153000Z
+UID:CELCAT -  Département Génie Civil (672185-3)
+SUMMARY:TD - Programmation Orient�e Objet\, S5_AII1
+LOCATION:B04
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5_AII1\nSalle : B04\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240923T133000Z
+DTEND:20240923T153000Z
+UID:CELCAT -  Département Génie Civil (672186-4)
+SUMMARY:TD - Programmation Orient�e Objet\, S5_AII1
+LOCATION:B04
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : GUIOCHET
+ Jeremie\nGroupe : S5_AII1\nSalle : B04\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240930T133000Z
+DTEND:20240930T153000Z
+UID:CELCAT -  Département Génie Civil (672253-5)
+SUMMARY:TP - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nPersonnel : MUJICA Martin\nGroupe :
+ S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241007T133000Z
+DTEND:20241007T153000Z
+UID:CELCAT -  Département Génie Civil (672274-6)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241104T143000Z
+DTEND:20241104T163000Z
+UID:CELCAT -  Département Génie Civil (679378-10)
+SUMMARY:TD - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241118T143000Z
+DTEND:20241118T163000Z
+UID:CELCAT -  Département Génie Civil (679502-12)
+SUMMARY:TD - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241202T143000Z
+DTEND:20241202T163000Z
+UID:CELCAT -  Département Génie Civil (679591-14)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241209T143000Z
+DTEND:20241209T163000Z
+UID:CELCAT -  Département Génie Civil (679620-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241216T143000Z
+DTEND:20241216T163000Z
+UID:CELCAT -  Département Génie Civil (680152-16)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241029T063000Z
+DTEND:20241029T200000Z
+UID:CELCAT -  Département Génie Civil (657879-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241224T063000Z
+DTEND:20241224T200000Z
+UID:CELCAT -  Département Génie Civil (657888-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241231T063000Z
+DTEND:20241231T200000Z
+UID:CELCAT -  Département Génie Civil (657888-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250225T063000Z
+DTEND:20250225T200000Z
+UID:CELCAT -  Département Génie Civil (657895-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250415T053000Z
+DTEND:20250415T190000Z
+UID:CELCAT -  Département Génie Civil (657903-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250422T053000Z
+DTEND:20250422T190000Z
+UID:CELCAT -  Département Génie Civil (657903-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240827T060000Z
+DTEND:20240827T100000Z
+UID:CELCAT -  Département Génie Civil (680097-0)
+SUMMARY:TD - Remise � Niveau Robotique S5\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Robotique S5\nPersonnel : MUJICA
+ Martin\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240903T060000Z
+DTEND:20240903T080000Z
+UID:CELCAT -  Département Génie Civil (672121-1)
+SUMMARY:CM - Robotique Avanc�e\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : MUJICA Martin\nGroupe
+ : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240917T060000Z
+DTEND:20240917T080000Z
+UID:CELCAT -  Département Génie Civil (672148-3)
+SUMMARY:TD - Vie de l'Entreprise\, S5_AII1
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5_AII1\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240924T060000Z
+DTEND:20240924T080000Z
+UID:CELCAT -  Département Génie Civil (672148-4)
+SUMMARY:TD - Vie de l'Entreprise\, S5_AII1
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5_AII1\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241008T060000Z
+DTEND:20241008T080000Z
+UID:CELCAT -  Département Génie Civil (672230-6)
+SUMMARY:CM - SAE AII SRI\, S5_AII
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nPersonnel : GONZAGA Alain\, MUJICA
+ Martin\nGroupe : S5_AII\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241105T070000Z
+DTEND:20241105T090000Z
+UID:CELCAT -  Département Génie Civil (679385-10)
+SUMMARY:TD - Base de Donn�es\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Base de Donn�es\nPersonnel : MEDJIAH Samir\nGroupe :
+ S5_AII1\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241112T070000Z
+DTEND:20241112T090000Z
+UID:CELCAT -  Département Génie Civil (679449-11)
+SUMMARY:CM - R�seaux et Supervision Avanc�s\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241126T070000Z
+DTEND:20241126T090000Z
+UID:CELCAT -  Département Génie Civil (679557-13)
+SUMMARY:TD - Vie de l'Entreprise\, S5_AII1
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5_AII1\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241203T070000Z
+DTEND:20241203T090000Z
+UID:CELCAT -  Département Génie Civil (679593-14)
+SUMMARY:TD - Vie de l'Entreprise\, S5
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241210T070000Z
+DTEND:20241210T090000Z
+UID:CELCAT -  Département Génie Civil (679593-15)
+SUMMARY:TD - Vie de l'Entreprise\, S5
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241217T070000Z
+DTEND:20241217T090000Z
+UID:CELCAT -  Département Génie Civil (679593-16)
+SUMMARY:TD - Vie de l'Entreprise\, S5
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250107T070000Z
+DTEND:20250107T090000Z
+UID:CELCAT -  Département Génie Civil (679593-19)
+SUMMARY:TD - Vie de l'Entreprise\, S5
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241001T070000Z
+DTEND:20241001T080000Z
+UID:CELCAT -  Département Génie Civil (672243-5)
+SUMMARY:CM - PORTFOLIO\, S5_AII\, S5_ESE
+LOCATION:Amphi Rosalind Franklin (Amphi BC52)
+DESCRIPTION:Mati�re : PORTFOLIO\nPersonnel : BOURDIN Sylvie\nGroupe :
+ S5_AII\, S5_ESE\nSalle : Amphi Rosalind Franklin (Amphi BC52)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240903T080000Z
+DTEND:20240903T100000Z
+UID:CELCAT -  Département Génie Civil (672122-1)
+SUMMARY:CM - Integration Robotique\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240910T080000Z
+DTEND:20240910T100000Z
+UID:CELCAT -  Département Génie Civil (672152-2)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240917T080000Z
+DTEND:20240917T100000Z
+UID:CELCAT -  Département Génie Civil (672191-3)
+SUMMARY:TD - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP Syst�mes
+ Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240924T080000Z
+DTEND:20240924T100000Z
+UID:CELCAT -  Département Génie Civil (672228-4)
+SUMMARY:TP - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : DE MATTEIS Ludovic\,
+ Intervenant GEII 1\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241001T080000Z
+DTEND:20241001T100000Z
+UID:CELCAT -  Département Génie Civil (679405-5)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : TP Robotique
+ (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241008T080000Z
+DTEND:20241008T100000Z
+UID:CELCAT -  Département Génie Civil (679337-6)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241105T090000Z
+DTEND:20241105T110000Z
+UID:CELCAT -  Département Génie Civil (679383-10)
+SUMMARY:TD - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241112T090000Z
+DTEND:20241112T110000Z
+UID:CELCAT -  Département Génie Civil (679471-11)
+SUMMARY:CM - Vision Industrielle\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241126T090000Z
+DTEND:20241126T110000Z
+UID:CELCAT -  Département Génie Civil (679545-13)
+SUMMARY:TP - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : GONZAGA
+ Alain\, MEDJIAH Samir\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241203T090000Z
+DTEND:20241203T110000Z
+UID:CELCAT -  Département Génie Civil (679594-14)
+SUMMARY:CM - SAE AII IIoT\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241210T090000Z
+DTEND:20241210T110000Z
+UID:CELCAT -  Département Génie Civil (679628-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241217T090000Z
+DTEND:20241217T110000Z
+UID:CELCAT -  Département Génie Civil (680153-16)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250107T090000Z
+DTEND:20250107T110000Z
+UID:CELCAT -  Département Génie Civil (680162-19)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240827T113000Z
+DTEND:20240827T153000Z
+UID:CELCAT -  Département Génie Civil (680098-0)
+SUMMARY:TD - Remise � Niveau Robotique S5\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Robotique S5\nPersonnel :
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240903T113000Z
+DTEND:20240903T133000Z
+UID:CELCAT -  Département Génie Civil (672123-1)
+SUMMARY:TD - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : MUJICA Martin\nGroupe
+ : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240910T113000Z
+DTEND:20240910T133000Z
+UID:CELCAT -  Département Génie Civil (672154-2)
+SUMMARY:CM - Robotique Avanc�e\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : MUJICA Martin\nGroupe
+ : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240917T113000Z
+DTEND:20240917T133000Z
+UID:CELCAT -  Département Génie Civil (672192-3)
+SUMMARY:TD - Outils math�matique et logiciels\, S5_AII1
+LOCATION:TP Cmd. de Syst�mes (A01)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ Intervenant GEII 2\nGroupe : S5_AII1\nSalle : TP Cmd. de Syst�mes (A01)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240924T113000Z
+DTEND:20240924T133000Z
+UID:CELCAT -  Département Génie Civil (683595-4)
+SUMMARY:TD - Culture et Communication\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Culture et Communication\nPersonnel : CIESLAK
+ Veronique\nGroupe : S5_AII1\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241001T113000Z
+DTEND:20241001T133000Z
+UID:CELCAT -  Département Génie Civil (672254-5)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241008T113000Z
+DTEND:20241008T133000Z
+UID:CELCAT -  Département Génie Civil (679341-6)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241015T113000Z
+DTEND:20241015T133000Z
+UID:CELCAT -  Département Génie Civil (680124-7)
+SUMMARY:TD - Vie de l'Entreprise\, S5_AII1\, S5_AII2
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5_AII1\, S5_AII2\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241022T113000Z
+DTEND:20241022T133000Z
+UID:CELCAT -  Département Génie Civil (680124-8)
+SUMMARY:TD - Vie de l'Entreprise\, S5_AII1\, S5_AII2
+LOCATION:A09
+DESCRIPTION:Mati�re : Vie de l'Entreprise\nPersonnel : HARDY
+ Virginie\nGroupe : S5_AII1\, S5_AII2\nSalle : A09\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241105T123000Z
+DTEND:20241105T143000Z
+UID:CELCAT -  Département Génie Civil (679387-10)
+SUMMARY:CM - R�seaux et Supervision Avanc�s\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241112T123000Z
+DTEND:20241112T143000Z
+UID:CELCAT -  Département Génie Civil (679473-11)
+SUMMARY:TD - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241126T123000Z
+DTEND:20241126T143000Z
+UID:CELCAT -  Département Génie Civil (679554-13)
+SUMMARY:TD - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241203T123000Z
+DTEND:20241203T143000Z
+UID:CELCAT -  Département Génie Civil (679597-14)
+SUMMARY:TD - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241210T123000Z
+DTEND:20241210T143000Z
+UID:CELCAT -  Département Génie Civil (679622-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241217T123000Z
+DTEND:20241217T143000Z
+UID:CELCAT -  Département Génie Civil (680154-16)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250107T123000Z
+DTEND:20250107T143000Z
+UID:CELCAT -  Département Génie Civil (680163-19)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240903T133000Z
+DTEND:20240903T153000Z
+UID:CELCAT -  Département Génie Civil (672125-1)
+SUMMARY:TD - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP Syst�mes Industriels
+ (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240910T133000Z
+DTEND:20240910T153000Z
+UID:CELCAT -  Département Génie Civil (672350-2)
+SUMMARY:CM - Integration Robotique\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240917T133000Z
+DTEND:20240917T153000Z
+UID:CELCAT -  Département Génie Civil (672195-3)
+SUMMARY:TD - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : DE MATTEIS
+ Ludovic\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240924T133000Z
+DTEND:20240924T153000Z
+UID:CELCAT -  Département Génie Civil (672354-4)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241001T133000Z
+DTEND:20241001T153000Z
+UID:CELCAT -  Département Génie Civil (672249-5)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nPersonnel : GONZAGA Alain\nGroupe :
+ S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241008T133000Z
+DTEND:20241008T153000Z
+UID:CELCAT -  Département Génie Civil (679340-6)
+SUMMARY:TP - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241112T143000Z
+DTEND:20241112T163000Z
+UID:CELCAT -  Département Génie Civil (679462-11)
+SUMMARY:TD - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241119T143000Z
+DTEND:20241119T163000Z
+UID:CELCAT -  Département Génie Civil (679519-12)
+SUMMARY:TD - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241203T143000Z
+DTEND:20241203T163000Z
+UID:CELCAT -  Département Génie Civil (679595-14)
+SUMMARY:TP - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241210T143000Z
+DTEND:20241210T163000Z
+UID:CELCAT -  Département Génie Civil (679621-15)
+SUMMARY:TD - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241030T063000Z
+DTEND:20241030T200000Z
+UID:CELCAT -  Département Génie Civil (657880-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241225T063000Z
+DTEND:20241225T200000Z
+UID:CELCAT -  Département Génie Civil (657891-17)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250101T063000Z
+DTEND:20250101T200000Z
+UID:CELCAT -  Département Génie Civil (657892-18)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250226T063000Z
+DTEND:20250226T200000Z
+UID:CELCAT -  Département Génie Civil (657896-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250416T053000Z
+DTEND:20250416T190000Z
+UID:CELCAT -  Département Génie Civil (657904-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250423T053000Z
+DTEND:20250423T190000Z
+UID:CELCAT -  Département Génie Civil (657904-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240904T060000Z
+DTEND:20240904T080000Z
+UID:CELCAT -  Département Génie Civil (672127-1)
+SUMMARY:TP - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : DE MATTEIS Ludovic\,
+ MUJICA Martin\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240911T060000Z
+DTEND:20240911T080000Z
+UID:CELCAT -  Département Génie Civil (672358-2)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240918T060000Z
+DTEND:20240918T080000Z
+UID:CELCAT -  Département Génie Civil (672197-3)
+SUMMARY:TP - Robotique Avanc�e\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : DE MATTEIS Ludovic\,
+ Intervenant GEII 1\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240925T060000Z
+DTEND:20240925T080000Z
+UID:CELCAT -  Département Génie Civil (672233-4)
+SUMMARY:TD - Programmation Orient�e Objet\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241002T060000Z
+DTEND:20241002T080000Z
+UID:CELCAT -  Département Génie Civil (679412-5)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241009T060000Z
+DTEND:20241009T080000Z
+UID:CELCAT -  Département Génie Civil (679346-6)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241106T070000Z
+DTEND:20241106T090000Z
+UID:CELCAT -  Département Génie Civil (679390-10)
+SUMMARY:TP - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241113T070000Z
+DTEND:20241113T090000Z
+UID:CELCAT -  Département Génie Civil (679476-11)
+SUMMARY:TD - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241120T070000Z
+DTEND:20241120T090000Z
+UID:CELCAT -  Département Génie Civil (679522-12)
+SUMMARY:TP - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241127T070000Z
+DTEND:20241127T090000Z
+UID:CELCAT -  Département Génie Civil (679555-13)
+SUMMARY:TP - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241204T070000Z
+DTEND:20241204T090000Z
+UID:CELCAT -  Département Génie Civil (679599-14)
+SUMMARY:TD - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241211T070000Z
+DTEND:20241211T090000Z
+UID:CELCAT -  Département Génie Civil (679623-15)
+SUMMARY:TP - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240828T070000Z
+DTEND:20240828T080000Z
+UID:CELCAT -  Département Génie Civil (680100-0)
+SUMMARY:TD - Remise � Niveau Automatismes\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Automatismes\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240904T080000Z
+DTEND:20240904T100000Z
+UID:CELCAT -  Département Génie Civil (672129-1)
+SUMMARY:TP - Programmation Orient�e Objet\, S5_AII1
+LOCATION:TP Informatique Embarqu�e (E03)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel :
+ Intervenant GEII 3\, MUJICA Martin\nGroupe : S5_AII1\nSalle : TP Informatique
+ Embarqu�e (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240911T080000Z
+DTEND:20240911T100000Z
+UID:CELCAT -  Département Génie Civil (672156-2)
+SUMMARY:TD - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : DE MATTEIS
+ Ludovic\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240918T080000Z
+DTEND:20240918T100000Z
+UID:CELCAT -  Département Génie Civil (672203-3)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240925T080000Z
+DTEND:20240925T100000Z
+UID:CELCAT -  Département Génie Civil (672198-4)
+SUMMARY:TP - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : DE MATTEIS Ludovic\,
+ MUJICA Martin\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241002T080000Z
+DTEND:20241002T100000Z
+UID:CELCAT -  Département Génie Civil (679413-5)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nPersonnel : MUJICA Martin\nGroupe :
+ S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241009T080000Z
+DTEND:20241009T100000Z
+UID:CELCAT -  Département Génie Civil (679347-6)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241106T090000Z
+DTEND:20241106T110000Z
+UID:CELCAT -  Département Génie Civil (679397-10)
+SUMMARY:TD - Projet Personnel et Professionnel\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Projet Personnel et Professionnel\nPersonnel :
+ BOURDIN Sylvie\nGroupe : S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241127T090000Z
+DTEND:20241127T110000Z
+UID:CELCAT -  Département Génie Civil (679571-13)
+SUMMARY:TP - Projet Personnel et Professionnel\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Projet Personnel et Professionnel\nPersonnel :
+ BACHIR Leila\, BOURDIN Sylvie\nGroupe : S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241204T090000Z
+DTEND:20241204T110000Z
+UID:CELCAT -  Département Génie Civil (679571-14)
+SUMMARY:TP - Projet Personnel et Professionnel\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Projet Personnel et Professionnel\nPersonnel :
+ BACHIR Leila\, BOURDIN Sylvie\nGroupe : S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241211T090000Z
+DTEND:20241211T110000Z
+UID:CELCAT -  Département Génie Civil (679629-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241218T090000Z
+DTEND:20241218T110000Z
+UID:CELCAT -  Département Génie Civil (680155-16)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250108T090000Z
+DTEND:20250108T110000Z
+UID:CELCAT -  Département Génie Civil (680164-19)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240828T113000Z
+DTEND:20240828T153000Z
+UID:CELCAT -  Département Génie Civil (680099-0)
+SUMMARY:TD - Remise � Niveau Automatismes\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Automatismes\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240904T113000Z
+DTEND:20240904T133000Z
+UID:CELCAT -  Département Génie Civil (672130-1)
+SUMMARY:TD - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240911T113000Z
+DTEND:20240911T133000Z
+UID:CELCAT -  Département Génie Civil (672130-2)
+SUMMARY:TD - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240918T113000Z
+DTEND:20240918T133000Z
+UID:CELCAT -  Département Génie Civil (672130-3)
+SUMMARY:TD - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240925T113000Z
+DTEND:20240925T133000Z
+UID:CELCAT -  Département Génie Civil (672130-4)
+SUMMARY:TD - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241009T113000Z
+DTEND:20241009T133000Z
+UID:CELCAT -  Département Génie Civil (679349-6)
+SUMMARY:TP - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241106T123000Z
+DTEND:20241106T143000Z
+UID:CELCAT -  Département Génie Civil (679421-10)
+SUMMARY:TD - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241113T123000Z
+DTEND:20241113T143000Z
+UID:CELCAT -  Département Génie Civil (679461-11)
+SUMMARY:TP - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241120T123000Z
+DTEND:20241120T143000Z
+UID:CELCAT -  Département Génie Civil (679461-12)
+SUMMARY:TP - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241127T123000Z
+DTEND:20241127T143000Z
+UID:CELCAT -  Département Génie Civil (679461-13)
+SUMMARY:TP - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241204T123000Z
+DTEND:20241204T143000Z
+UID:CELCAT -  Département Génie Civil (679604-14)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:TP Informatique Embarqu�e (E03)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : TP
+ Informatique Embarqu�e (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241211T123000Z
+DTEND:20241211T143000Z
+UID:CELCAT -  Département Génie Civil (679624-15)
+SUMMARY:TP - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241218T123000Z
+DTEND:20241218T143000Z
+UID:CELCAT -  Département Génie Civil (680156-16)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250108T123000Z
+DTEND:20250108T143000Z
+UID:CELCAT -  Département Génie Civil (680165-19)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240904T133000Z
+DTEND:20240904T153000Z
+UID:CELCAT -  Département Génie Civil (672132-1)
+SUMMARY:TD - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP Syst�mes Industriels
+ (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240911T133000Z
+DTEND:20240911T153000Z
+UID:CELCAT -  Département Génie Civil (672160-2)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240918T133000Z
+DTEND:20240918T153000Z
+UID:CELCAT -  Département Génie Civil (672204-3)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240925T133000Z
+DTEND:20240925T153000Z
+UID:CELCAT -  Département Génie Civil (672234-4)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241002T133000Z
+DTEND:20241002T153000Z
+UID:CELCAT -  Département Génie Civil (672252-5)
+SUMMARY: - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241009T133000Z
+DTEND:20241009T153000Z
+UID:CELCAT -  Département Génie Civil (679350-6)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241106T143000Z
+DTEND:20241106T163000Z
+UID:CELCAT -  Département Génie Civil (679460-10)
+SUMMARY:TP - Anglais\, S5_AII1
+LOCATION:Labo Langues GEII (A04)
+DESCRIPTION:Mati�re : Anglais\nPersonnel : CHATAIN Caroline\nGroupe :
+ S5_AII1\nSalle : Labo Langues GEII (A04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241113T143000Z
+DTEND:20241113T163000Z
+UID:CELCAT -  Département Génie Civil (679463-11)
+SUMMARY:TP - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241120T143000Z
+DTEND:20241120T163000Z
+UID:CELCAT -  Département Génie Civil (679524-12)
+SUMMARY:TP - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241127T143000Z
+DTEND:20241127T163000Z
+UID:CELCAT -  Département Génie Civil (679573-13)
+SUMMARY:TD - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241204T143000Z
+DTEND:20241204T163000Z
+UID:CELCAT -  Département Génie Civil (679601-14)
+SUMMARY:TP - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241211T143000Z
+DTEND:20241211T163000Z
+UID:CELCAT -  Département Génie Civil (679630-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241003T053000Z
+DTEND:20241003T190000Z
+UID:CELCAT -  Département Génie Civil (669591-5)
+SUMMARY:Atelier - journ�e campus en transition\, S1\, S3\, S5
+LOCATION:
+DESCRIPTION:Mati�re : journ�e campus en transition\nGroupe : S1\, S3\, S5\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241031T063000Z
+DTEND:20241031T200000Z
+UID:CELCAT -  Département Génie Civil (657881-9)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241226T063000Z
+DTEND:20241226T200000Z
+UID:CELCAT -  Département Génie Civil (657889-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250102T063000Z
+DTEND:20250102T200000Z
+UID:CELCAT -  Département Génie Civil (657889-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250227T063000Z
+DTEND:20250227T200000Z
+UID:CELCAT -  Département Génie Civil (657897-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250417T053000Z
+DTEND:20250417T190000Z
+UID:CELCAT -  Département Génie Civil (657905-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250424T053000Z
+DTEND:20250424T190000Z
+UID:CELCAT -  Département Génie Civil (657905-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250501T053000Z
+DTEND:20250501T190000Z
+UID:CELCAT -  Département Génie Civil (657909-35)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250508T053000Z
+DTEND:20250508T190000Z
+UID:CELCAT -  Département Génie Civil (657910-36)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250529T053000Z
+DTEND:20250529T190000Z
+UID:CELCAT -  Département Génie Civil (657911-39)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240905T060000Z
+DTEND:20240905T080000Z
+UID:CELCAT -  Département Génie Civil (672206-1)
+SUMMARY:TD - Outils math�matique et logiciels\, S5_AII1
+LOCATION:Info 3 (F02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ BERNADY Gaelle\nGroupe : S5_AII1\nSalle : Info 3 (F02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240912T060000Z
+DTEND:20240912T080000Z
+UID:CELCAT -  Département Génie Civil (672207-2)
+SUMMARY:TD - Outils math�matique et logiciels\, S5_AII1
+LOCATION:Info 3 (F02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ BERNADY Gaelle\nGroupe : S5_AII1\nSalle : Info 3 (F02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240919T060000Z
+DTEND:20240919T080000Z
+UID:CELCAT -  Département Génie Civil (672209-3)
+SUMMARY:TD - Outils math�matique et logiciels\, S5_AII1
+LOCATION:Info 3 (F02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ BERNADY Gaelle\nGroupe : S5_AII1\nSalle : Info 3 (F02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241010T060000Z
+DTEND:20241010T080000Z
+UID:CELCAT -  Département Génie Civil (679352-6)
+SUMMARY:TP - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241114T070000Z
+DTEND:20241114T090000Z
+UID:CELCAT -  Département Génie Civil (679485-11)
+SUMMARY:TD - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241121T070000Z
+DTEND:20241121T090000Z
+UID:CELCAT -  Département Génie Civil (679525-12)
+SUMMARY:TP - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241128T070000Z
+DTEND:20241128T090000Z
+UID:CELCAT -  Département Génie Civil (679576-13)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241205T070000Z
+DTEND:20241205T090000Z
+UID:CELCAT -  Département Génie Civil (679605-14)
+SUMMARY:TD - SAE AII IIoT\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241212T070000Z
+DTEND:20241212T090000Z
+UID:CELCAT -  Département Génie Civil (679631-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241219T070000Z
+DTEND:20241219T090000Z
+UID:CELCAT -  Département Génie Civil (680158-16)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240829T070000Z
+DTEND:20240829T100000Z
+UID:CELCAT -  Département Génie Civil (680101-0)
+SUMMARY:TD - Remise � Niveau Robotique S5\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Robotique S5\nPersonnel : MUJICA
+ Martin\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240905T080000Z
+DTEND:20240905T100000Z
+UID:CELCAT -  Département Génie Civil (672348-1)
+SUMMARY:TD - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA
+ Alain\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP Syst�mes Industriels
+ (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240912T080000Z
+DTEND:20240912T100000Z
+UID:CELCAT -  Département Génie Civil (683593-2)
+SUMMARY:TD - Culture et Communication\, S5_AII1
+LOCATION:A06
+DESCRIPTION:Mati�re : Culture et Communication\nPersonnel : CIESLAK
+ Veronique\nGroupe : S5_AII1\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240919T080000Z
+DTEND:20240919T100000Z
+UID:CELCAT -  Département Génie Civil (683594-3)
+SUMMARY:TD - Culture et Communication\, S5_AII1
+LOCATION:A06
+DESCRIPTION:Mati�re : Culture et Communication\nPersonnel : CIESLAK
+ Veronique\nGroupe : S5_AII1\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240926T080000Z
+DTEND:20240926T100000Z
+UID:CELCAT -  Département Génie Civil (672208-4)
+SUMMARY:TP - Outils math�matique et logiciels\, S5_AII1
+LOCATION:Info 3 (F02)
+DESCRIPTION:Mati�re : Outils math�matique et logiciels\nPersonnel :
+ BERNADY Gaelle\, ROUX Gilles\nGroupe : S5_AII1\nSalle : Info 3 (F02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241010T080000Z
+DTEND:20241010T100000Z
+UID:CELCAT -  Département Génie Civil (679354-6)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241107T090000Z
+DTEND:20241107T110000Z
+UID:CELCAT -  Département Génie Civil (679434-10)
+SUMMARY:TD - Culture et Communication\, S5_AII1
+LOCATION:A06
+DESCRIPTION:Mati�re : Culture et Communication\nPersonnel : CIESLAK
+ Veronique\nGroupe : S5_AII1\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241114T090000Z
+DTEND:20241114T110000Z
+UID:CELCAT -  Département Génie Civil (683587-11)
+SUMMARY:TP - Culture et Communication\, S5_AII1
+LOCATION:A06
+DESCRIPTION:Mati�re : Culture et Communication\nPersonnel : BACHIR Leila\,
+ CIESLAK Veronique\nGroupe : S5_AII1\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241121T090000Z
+DTEND:20241121T110000Z
+UID:CELCAT -  Département Génie Civil (683588-12)
+SUMMARY:TP - Culture et Communication\, S5_AII1
+LOCATION:A06
+DESCRIPTION:Mati�re : Culture et Communication\nPersonnel : BACHIR Leila\,
+ CIESLAK Veronique\nGroupe : S5_AII1\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241128T090000Z
+DTEND:20241128T110000Z
+UID:CELCAT -  Département Génie Civil (683589-13)
+SUMMARY:TD - Culture et Communication\, S5_AII1
+LOCATION:A06
+DESCRIPTION:Mati�re : Culture et Communication\nPersonnel : CIESLAK
+ Veronique\nGroupe : S5_AII1\nSalle : A06\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241205T090000Z
+DTEND:20241205T110000Z
+UID:CELCAT -  Département Génie Civil (679606-14)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241212T090000Z
+DTEND:20241212T110000Z
+UID:CELCAT -  Département Génie Civil (679625-15)
+SUMMARY:TD - SAE AII IIoT\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241219T090000Z
+DTEND:20241219T110000Z
+UID:CELCAT -  Département Génie Civil (680157-16)
+SUMMARY:TD - SAE AII Vision\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250109T090000Z
+DTEND:20250109T110000Z
+UID:CELCAT -  Département Génie Civil (680166-19)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241212T104500Z
+DTEND:20241212T113000Z
+UID:CELCAT -  Département Génie Civil (680290-15)
+SUMMARY:R�union - pres_choix_coloration_S6\, S5_AII\, S5_ESE
+LOCATION:A05\, B07
+DESCRIPTION:Mati�re : pres_choix_coloration_S6\nPersonnel : BOURENNANE
+ Abdelhakim\, COUSTURIAN Claude\, DUBUC David\, FOUCHER Clement\, GILLIARD
+ Hugues\, GONZAGA Alain\, GUIOCHET Jeremie\, MOUTIER Frederic\, NOHE
+ Regis\, PEYTRAL-RIEU Olivia\, ROUX Gilles\nGroupe : S5_AII\, S5_ESE\nSalle :
+ A05\, B07\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240829T113000Z
+DTEND:20240829T153000Z
+UID:CELCAT -  Département Génie Civil (679961-0)
+SUMMARY:TD - Remise � Niveau Info S5\, S5_AII\, S5_ESE
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Remise � Niveau Info S5\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5_AII\, S5_ESE\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241114T123000Z
+DTEND:20241114T143000Z
+UID:CELCAT -  Département Génie Civil (679466-11)
+SUMMARY:TD - Base de Donn�es\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Base de Donn�es\nPersonnel : MEDJIAH Samir\nGroupe :
+ S5_AII1\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241114T143000Z
+DTEND:20241114T163000Z
+UID:CELCAT -  Département Génie Civil (679493-11)
+SUMMARY:TP - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241101T063000Z
+DTEND:20241101T200000Z
+UID:CELCAT -  Département Génie Civil (657882-9)
+SUMMARY:Feri� - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241227T063000Z
+DTEND:20241227T200000Z
+UID:CELCAT -  Département Génie Civil (657890-17)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250103T063000Z
+DTEND:20250103T200000Z
+UID:CELCAT -  Département Génie Civil (657890-18)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250228T063000Z
+DTEND:20250228T200000Z
+UID:CELCAT -  Département Génie Civil (657898-26)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250418T053000Z
+DTEND:20250418T190000Z
+UID:CELCAT -  Département Génie Civil (657906-33)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250425T053000Z
+DTEND:20250425T190000Z
+UID:CELCAT -  Département Génie Civil (657906-34)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250530T053000Z
+DTEND:20250530T190000Z
+UID:CELCAT -  Département Génie Civil (657912-39)
+SUMMARY:Cong�s - 
+LOCATION:
+DESCRIPTION:
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240913T060000Z
+DTEND:20240913T080000Z
+UID:CELCAT -  Département Génie Civil (672196-2)
+SUMMARY:TP - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : ADJEL Mohamed\,
+ Intervenant GEII 1\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240920T060000Z
+DTEND:20240920T080000Z
+UID:CELCAT -  Département Génie Civil (672218-3)
+SUMMARY:TP - Programmation Orient�e Objet\, S5_AII1
+LOCATION:TP Informatique Embarqu�e (E03)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel :
+ Intervenant GEII 3\, MEDJIAH Samir\nGroupe : S5_AII1\nSalle : TP Informatique
+ Embarqu�e (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240927T060000Z
+DTEND:20240927T080000Z
+UID:CELCAT -  Département Génie Civil (672356-4)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:Info 1 (E01)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : Info 1 (E01)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241004T060000Z
+DTEND:20241004T080000Z
+UID:CELCAT -  Département Génie Civil (672255-5)
+SUMMARY:TP - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241011T060000Z
+DTEND:20241011T080000Z
+UID:CELCAT -  Département Génie Civil (679355-6)
+SUMMARY:TP - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241108T070000Z
+DTEND:20241108T090000Z
+UID:CELCAT -  Département Génie Civil (679439-10)
+SUMMARY:TP - Base de Donn�es\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Base de Donn�es\nPersonnel : COMBETTES
+ Stephanie\nGroupe : S5_AII1\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241115T070000Z
+DTEND:20241115T090000Z
+UID:CELCAT -  Département Génie Civil (679439-11)
+SUMMARY:TP - Base de Donn�es\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Base de Donn�es\nPersonnel : COMBETTES
+ Stephanie\nGroupe : S5_AII1\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241122T070000Z
+DTEND:20241122T090000Z
+UID:CELCAT -  Département Génie Civil (679439-12)
+SUMMARY:TP - Base de Donn�es\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Base de Donn�es\nPersonnel : COMBETTES
+ Stephanie\nGroupe : S5_AII1\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241129T070000Z
+DTEND:20241129T090000Z
+UID:CELCAT -  Département Génie Civil (679578-13)
+SUMMARY:TP - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241206T070000Z
+DTEND:20241206T090000Z
+UID:CELCAT -  Département Génie Civil (679614-14)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241213T070000Z
+DTEND:20241213T090000Z
+UID:CELCAT -  Département Génie Civil (679632-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250110T070000Z
+DTEND:20250110T090000Z
+UID:CELCAT -  Département Génie Civil (680168-19)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240830T070000Z
+DTEND:20240830T100000Z
+UID:CELCAT -  Département Génie Civil (680102-0)
+SUMMARY:TD - Remise � Niveau Robotique S5\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : Remise � Niveau Robotique S5\nPersonnel :
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240906T080000Z
+DTEND:20240906T100000Z
+UID:CELCAT -  Département Génie Civil (672138-1)
+SUMMARY:TP - Robotique Avanc�e\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Robotique Avanc�e\nPersonnel : ADJEL Mohamed\, DE
+ MATTEIS Ludovic\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240913T080000Z
+DTEND:20240913T100000Z
+UID:CELCAT -  Département Génie Civil (672217-2)
+SUMMARY:TP - Programmation Orient�e Objet\, S5_AII1
+LOCATION:TP Informatique Embarqu�e (E03)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel :
+ Intervenant GEII 3\, LATU Philippe\nGroupe : S5_AII1\nSalle : TP Informatique
+ Embarqu�e (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240920T080000Z
+DTEND:20240920T100000Z
+UID:CELCAT -  Département Génie Civil (672220-3)
+SUMMARY:TD - Maintenance\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Maintenance\nPersonnel : GONZAGA Alain\nGroupe :
+ S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240927T080000Z
+DTEND:20240927T100000Z
+UID:CELCAT -  Département Génie Civil (672232-4)
+SUMMARY:CM - SAE AII SRI\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : SAE AII SRI\nPersonnel : GONZAGA Alain\, MUJICA
+ Martin\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241004T080000Z
+DTEND:20241004T100000Z
+UID:CELCAT -  Département Génie Civil (672256-5)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241011T080000Z
+DTEND:20241011T100000Z
+UID:CELCAT -  Département Génie Civil (679362-6)
+SUMMARY:TD - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241108T090000Z
+DTEND:20241108T110000Z
+UID:CELCAT -  Département Génie Civil (679446-10)
+SUMMARY:TP - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241115T090000Z
+DTEND:20241115T110000Z
+UID:CELCAT -  Département Génie Civil (679494-11)
+SUMMARY:TP - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241122T090000Z
+DTEND:20241122T110000Z
+UID:CELCAT -  Département Génie Civil (679528-12)
+SUMMARY:TP - Vision Industrielle\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : Vision Industrielle\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241129T090000Z
+DTEND:20241129T110000Z
+UID:CELCAT -  Département Génie Civil (679580-13)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241206T090000Z
+DTEND:20241206T110000Z
+UID:CELCAT -  Département Génie Civil (679613-14)
+SUMMARY:TP - SAE AII IIoT\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241213T090000Z
+DTEND:20241213T110000Z
+UID:CELCAT -  Département Génie Civil (679626-15)
+SUMMARY:TP - SAE AII IIoT\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241220T090000Z
+DTEND:20241220T110000Z
+UID:CELCAT -  Département Génie Civil (680159-16)
+SUMMARY:travail libre - SAE AII Vision\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII Vision\nGroupe : S5_AII1\nSalle : TP
+ Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20250110T090000Z
+DTEND:20250110T110000Z
+UID:CELCAT -  Département Génie Civil (680167-19)
+SUMMARY:TP - SAE AII Vision\, S5_AII
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : SAE AII Vision\nPersonnel : VANDEPORTAELE
+ Bertrand\nGroupe : S5_AII\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240830T113000Z
+DTEND:20240830T153000Z
+UID:CELCAT -  Département Génie Civil (679964-0)
+SUMMARY:TD - Remise � Niveau Info S5\, S5_AII\, S5_ESE
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : Remise � Niveau Info S5\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5_AII\, S5_ESE\nSalle : Info 2 (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240906T113000Z
+DTEND:20240906T133000Z
+UID:CELCAT -  Département Génie Civil (672141-1)
+SUMMARY:CM - Programmation Orient�e Objet\, S5
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : GUIOCHET
+ Jeremie\nGroupe : S5\nSalle : Amphi Bernard Maris (Amphi BC60)\nRemarques
+ : Amphi pr�t� par TC � GEII le 5 juillet \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240913T113000Z
+DTEND:20240913T133000Z
+UID:CELCAT -  Département Génie Civil (672173-2)
+SUMMARY:CM - Programmation Orient�e Objet\, S5
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5\nSalle : Amphi Bernard Maris (Amphi BC60)\nRemarques :
+ Amphi pr�t� par TC � GEII le 5 juillet \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240920T113000Z
+DTEND:20240920T133000Z
+UID:CELCAT -  Département Génie Civil (672173-3)
+SUMMARY:CM - Programmation Orient�e Objet\, S5
+LOCATION:Amphi Bernard Maris (Amphi BC60)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : MEDJIAH
+ Samir\nGroupe : S5\nSalle : Amphi Bernard Maris (Amphi BC60)\nRemarques :
+ Amphi pr�t� par TC � GEII le 5 juillet \n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240927T113000Z
+DTEND:20240927T133000Z
+UID:CELCAT -  Département Génie Civil (672219-4)
+SUMMARY:TP - Programmation Orient�e Objet\, S5_AII1
+LOCATION:TP Informatique Embarqu�e (E03)
+DESCRIPTION:Mati�re : Programmation Orient�e Objet\nPersonnel : MUJICA
+ Martin\nGroupe : S5_AII1\nSalle : TP Informatique Embarqu�e (E03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241004T113000Z
+DTEND:20241004T133000Z
+UID:CELCAT -  Département Génie Civil (672258-5)
+SUMMARY:TP - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241011T113000Z
+DTEND:20241011T143000Z
+UID:CELCAT -  Département Génie Civil (679361-6)
+SUMMARY:CM - SAE AII SRI\, S5_AII
+LOCATION:GE_MFJA_AI
+DESCRIPTION:Mati�re : SAE AII SRI\nPersonnel : GONZAGA Alain\nGroupe :
+ S5_AII\nSalle : GE_MFJA_AI\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241108T123000Z
+DTEND:20241108T143000Z
+UID:CELCAT -  Département Génie Civil (679444-10)
+SUMMARY:CM - R�seaux et Supervision Avanc�s\, S5_AII
+LOCATION:A05
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : LATU
+ Philippe\nGroupe : S5_AII\nSalle : A05\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241122T123000Z
+DTEND:20241122T143000Z
+UID:CELCAT -  Département Génie Civil (679530-12)
+SUMMARY:TP - R�seaux et Supervision Avanc�s\, S5_AII1
+LOCATION:TP Robotique (C04)
+DESCRIPTION:Mati�re : R�seaux et Supervision Avanc�s\nPersonnel : GONZAGA
+ Alain\, MEDJIAH Samir\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241206T123000Z
+DTEND:20241206T143000Z
+UID:CELCAT -  Département Génie Civil (679615-14)
+SUMMARY:TP - SAE AII IIoT\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241213T123000Z
+DTEND:20241213T143000Z
+UID:CELCAT -  Département Génie Civil (679633-15)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240913T133000Z
+DTEND:20240913T153000Z
+UID:CELCAT -  Département Génie Civil (672172-2)
+SUMMARY:TP - Integration Robotique\, S5_AII1
+LOCATION:TP Robotique (C04)\, TP Syst�mes Industriels (C03)
+DESCRIPTION:Mati�re : Integration Robotique\nPersonnel : GONZAGA Alain\,
+ VANDEPORTAELE Bertrand\nGroupe : S5_AII1\nSalle : TP Robotique (C04)\, TP
+ Syst�mes Industriels (C03)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20240920T133000Z
+DTEND:20240920T143000Z
+UID:CELCAT -  Département Génie Civil (672222-3)
+SUMMARY:TD - Maintenance\, S5_AII1
+LOCATION:A08
+DESCRIPTION:Mati�re : Maintenance\nPersonnel : GONZAGA Alain\nGroupe :
+ S5_AII1\nSalle : A08\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241004T133000Z
+DTEND:20241004T153000Z
+UID:CELCAT -  Département Génie Civil (672257-5)
+SUMMARY:travail libre - SAE AII SRI\, S5_AII1
+LOCATION:GE_MFJA_TD
+DESCRIPTION:Mati�re : SAE AII SRI\nGroupe : S5_AII1\nSalle : GE_MFJA_TD\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241206T143000Z
+DTEND:20241206T163000Z
+UID:CELCAT -  Département Génie Civil (679616-14)
+SUMMARY:travail libre - SAE AII IIoT\, S5_AII1
+LOCATION:Info 2 (E02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nGroupe : S5_AII1\nSalle : Info 2
+ (E02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260614T125200Z
+DTSTART:20241213T143000Z
+DTEND:20241213T163000Z
+UID:CELCAT -  Département Génie Civil (679627-15)
+SUMMARY:TP - SAE AII IIoT\, S5_AII1
+LOCATION:TP Automatismes (C02)
+DESCRIPTION:Mati�re : SAE AII IIoT\nPersonnel : LATU Philippe\nGroupe :
+ S5_AII1\nSalle : TP Automatismes (C02)\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR

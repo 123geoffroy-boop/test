@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME: Département Génie Civil
+BEGIN:VEVENT
+DTSTAMP:20260614T124700Z
+DTSTART:20211217T091500Z
+DTEND:20211217T101500Z
+UID:CELCAT -  Département Génie Civil (480367-15)
+SUMMARY:Examen - GC-S1_BC5_R1.15_FCB-CM\, GC-S1
+LOCATION:Salle Examen Technopolis
+DESCRIPTION:Mati�re : GC-S1_BC5_R1.15_FCB-CM\nPersonnel : BERNARD
+ Caroline\nGroupe : GC-S1\nSalle : Salle Examen Technopolis\n
+CATEGORIES:CELCAT Timetabler (vcal) -  Département Génie Civil
+END:VEVENT
+END:VCALENDAR
